@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=2.0" />
+  <link rel="stylesheet" href="styles.css?v=2.1" />
 </head>
 <body>
   <!-- Cinta animada superior -->
@@ -48,7 +48,7 @@
     </div>
   </div>
 
-  <!-- Encabezado fijo -->
+  <!-- Encabezado fijo con secciones desplegables -->
   <header class="site-header" id="siteHeader">
     <div class="container site-header__inner">
       <a class="brand-link" href="#inicio" aria-label="MangoStore Inicio">
@@ -56,8 +56,22 @@
       </a>
 
       <nav class="header-nav" aria-label="Navegación principal">
-        <a href="#categorias">Categorías</a>
-        <a href="#combos">Combos</a>
+        <div class="nav-dropdown" data-dropdown="categories">
+          <button type="button" class="nav-dropdown__trigger" aria-expanded="false" aria-haspopup="true">
+            <span>Categorías</span>
+            <svg class="nav-caret" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="nav-dropdown__menu nav-dropdown__menu--wide" id="desktopCatDropdown"></div>
+        </div>
+
+        <div class="nav-dropdown" data-dropdown="combos">
+          <button type="button" class="nav-dropdown__trigger" aria-expanded="false" aria-haspopup="true">
+            <span>Combos</span>
+            <svg class="nav-caret" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="nav-dropdown__menu" id="desktopComboDropdown"></div>
+        </div>
+
         <a id="navCatalogLink" href="#catalogo">Catálogo (60)</a>
         <a href="#como-comprar">Cómo comprar</a>
       </nav>
@@ -78,6 +92,64 @@
           <span class="cart-trigger__label">Mi Pedido</span>
           <span id="headerCartCount" class="cart-trigger__count">0</span>
         </button>
+        <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-label="Abrir menú de secciones" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <svg class="menu-icon-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="menu-icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú desplegable móvil con secciones en acordeón -->
+    <div id="mobileNavDrawer" class="mobile-nav" aria-hidden="true">
+      <div class="container mobile-nav__inner">
+        <div class="mobile-acc is-open">
+          <button type="button" class="mobile-acc__head" aria-expanded="true">
+            <span>Departamentos y Categorías</span>
+            <svg class="nav-caret" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="mobile-acc__body">
+            <div id="mobileCatList" class="mobile-cat-grid"></div>
+          </div>
+        </div>
+
+        <div class="mobile-acc">
+          <button type="button" class="mobile-acc__head" aria-expanded="false">
+            <span id="mobileCombosAccLabel">Combos Oficiales (7)</span>
+            <svg class="nav-caret" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="mobile-acc__body">
+            <div id="mobileComboList" class="mobile-combo-list"></div>
+          </div>
+        </div>
+
+        <div class="mobile-acc">
+          <button type="button" class="mobile-acc__head" aria-expanded="false">
+            <span>Atajos Rápidos</span>
+            <svg class="nav-caret" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="mobile-acc__body">
+            <div class="mobile-shortcuts">
+              <button type="button" class="mobile-shortcut-chip" data-action="shortcut-under15">Ofertas hasta $15</button>
+              <button type="button" class="mobile-shortcut-chip" data-action="shortcut-savings">Mayor descuento</button>
+              <button type="button" class="mobile-shortcut-chip" data-action="jump-category" data-cat="oficina-gamer">Zona Gaming</button>
+              <button type="button" class="mobile-shortcut-chip" data-action="jump-category" data-cat="luz-apagones">Equipos Anti-Apagón</button>
+              <a class="mobile-shortcut-chip" href="#como-comprar" data-close-mobile>Cómo comprar</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="mobile-nav__footer">
+          <a class="btn btn--lime btn--sm btn--full" href="https://wa.me/584146470072?text=Hola%20MangoStore%2C%20vengo%20de%20mangostore.net%20y%20quiero%20consultar." target="_blank" rel="noopener noreferrer">
+            Escribir directo por WhatsApp
+          </a>
+        </div>
       </div>
     </div>
   </header>
@@ -394,6 +466,6 @@
     </div>
   </aside>
 
-  <script src="app.js?v=2.0"></script>
+  <script src="app.js?v=2.1"></script>
 </body>
 </html>

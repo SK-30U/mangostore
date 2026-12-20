@@ -1109,8 +1109,116 @@ function jumpToCategory(slug) {
   if (section) section.scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
+function renderHeaderMenus() {
+  const desktopCat = document.getElementById("desktopCatDropdown");
+  const mobileCat = document.getElementById("mobileCatList");
+  const desktopCombo = document.getElementById("desktopComboDropdown");
+  const mobileCombo = document.getElementById("mobileComboList");
+  const mobileComboLbl = document.getElementById("mobileCombosAccLabel");
+
+  if (mobileComboLbl) {
+    mobileComboLbl.textContent = `Combos Oficiales (${COMBOS.length})`;
+  }
+
+  if (desktopCat) {
+    desktopCat.innerHTML = `
+      <div class="dd-grid">
+        ${CATEGORY_META.map((cat) => {
+          const cnt = PRODUCTS.filter((p) => p.category === cat.slug).length;
+          return `
+            <button type="button" class="dd-item" data-action="jump-category" data-cat="${cat.slug}">
+              <img class="dd-item__img" src="${cat.image}" alt="${cat.label}" />
+              <span class="dd-item__body">
+                <span class="dd-item__title">${cat.label} (${cnt})</span>
+                <span class="dd-item__sub">${cat.tagline}</span>
+              </span>
+            </button>
+          `;
+        }).join("")}
+      </div>
+      <div class="dd-footer">
+        <button type="button" class="dd-footer__link" data-action="shortcut-under15">Hasta $15</button>
+        <button type="button" class="dd-footer__link" data-action="shortcut-savings">Mayor descuento</button>
+        <button type="button" class="dd-footer__link" data-action="reset-filters">Ver los ${PRODUCTS.length} artículos →</button>
+      </div>
+    `;
+  }
+
+  if (mobileCat) {
+    mobileCat.innerHTML = CATEGORY_META.map((cat) => {
+      const cnt = PRODUCTS.filter((p) => p.category === cat.slug).length;
+      return `
+        <button type="button" class="mobile-cat-item" data-action="jump-category" data-cat="${cat.slug}">
+          <img src="${cat.image}" alt="${cat.label}" />
+          <div>
+            <strong>${cat.label}</strong>
+            <span>${cnt} artículos</span>
+          </div>
+        </button>
+      `;
+    }).join("");
+  }
+
+  if (desktopCombo) {
+    desktopCombo.innerHTML = `
+      <div class="dd-list">
+        ${COMBOS.map((cb) => {
+          const save = cb.oldPrice - cb.price;
+          return `
+            <button type="button" class="dd-item" data-action="jump-combos">
+              <img class="dd-item__img" src="${cb.images[0]}" alt="${cb.name}" />
+              <span class="dd-item__body">
+                <span class="dd-item__title">${cb.name}</span>
+                <span class="dd-item__sub">${save > 0 ? `Ahorras $${save} vs mercado` : cb.badge}</span>
+              </span>
+              <span class="dd-item__price">$${cb.price}</span>
+            </button>
+          `;
+        }).join("")}
+      </div>
+    `;
+  }
+
+  if (mobileCombo) {
+    mobileCombo.innerHTML = COMBOS.map(
+      (cb) => `
+      <button type="button" class="mobile-combo-item" data-action="jump-combos">
+        <strong>${cb.name}</strong>
+        <span>$${cb.price}</span>
+      </button>
+    `
+    ).join("");
+  }
+}
+
+function closeDesktopDropdowns() {
+  document.querySelectorAll(".nav-dropdown.is-open").forEach((dd) => {
+    dd.classList.remove("is-open");
+    dd.querySelector(".nav-dropdown__trigger")?.setAttribute("aria-expanded", "false");
+  });
+}
+
+function closeMobileNav() {
+  const drawer = document.getElementById("mobileNavDrawer");
+  const btn = document.getElementById("mobileMenuBtn");
+  if (drawer) {
+    drawer.classList.remove("is-open");
+    drawer.setAttribute("aria-hidden", "true");
+  }
+  if (btn) {
+    btn.classList.remove("is-open");
+    btn.setAttribute("aria-expanded", "false");
+  }
+}
+
+function closeAllHeaderMenus() {
+  closeDesktopDropdowns();
+  closeMobileNav();
+}
+
 function renderAll() {
   updateDynamicCounters();
+  renderHeaderMenus();
   renderHeroShowcase();
   renderCategoryExplorer();
   renderCombos();
@@ -1120,6 +1228,7 @@ function renderAll() {
 
 function openDrawer() {
   closeQuickView();
+  closeAllHeaderMenus();
   document.getElementById("cartToast")?.classList.remove("is-visible");
   clearTimeout(toastTimer);
   document.getElementById("drawerBackdrop").classList.add("is-open");
@@ -1179,6 +1288,49 @@ document.addEventListener("DOMContentLoaded", () => {
     { passive: true }
   );
 
+  // Desplegables de escritorio (clic y cierre fuera)
+  document.querySelectorAll(".nav-dropdown").forEach((dd) => {
+    const trigger = dd.querySelector(".nav-dropdown__trigger");
+    if (!trigger) return;
+    trigger.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const willOpen = !dd.classList.contains("is-open");
+      closeDesktopDropdowns();
+      if (willOpen) {
+        dd.classList.add("is-open");
+        trigger.setAttribute("aria-expanded", "true");
+      }
+    });
+  });
+
+  // Botón hamburguesa móvil + acordeones desplegables
+  const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+  const mobileNavDrawer = document.getElementById("mobileNavDrawer");
+  if (mobileMenuBtn && mobileNavDrawer) {
+    mobileMenuBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const willOpen = !mobileNavDrawer.classList.contains("is-open");
+      mobileNavDrawer.classList.toggle("is-open", willOpen);
+      mobileNavDrawer.setAttribute("aria-hidden", String(!willOpen));
+      mobileMenuBtn.classList.toggle("is-open", willOpen);
+      mobileMenuBtn.setAttribute("aria-expanded", String(willOpen));
+    });
+  }
+
+  document.querySelectorAll(".mobile-acc__head").forEach((head) => {
+    head.addEventListener("click", () => {
+      const acc = head.closest(".mobile-acc");
+      if (!acc) return;
+      const willOpen = !acc.classList.contains("is-open");
+      acc.classList.toggle("is-open", willOpen);
+      head.setAttribute("aria-expanded", String(willOpen));
+    });
+  });
+
+  document.querySelectorAll("[data-close-mobile]").forEach((el) => {
+    el.addEventListener("click", closeMobileNav);
+  });
+
   const heroStage = document.querySelector(".hero__stage");
   if (heroStage) {
     heroStage.addEventListener("mouseenter", () => clearInterval(spotlightTimer));
@@ -1198,6 +1350,9 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   document.body.addEventListener("click", (e) => {
+    if (!e.target.closest(".nav-dropdown")) {
+      closeDesktopDropdowns();
+    }
     const btn = e.target.closest("[data-action]");
     if (!btn) return;
     const action = btn.dataset.action;
@@ -1219,8 +1374,37 @@ document.addEventListener("DOMContentLoaded", () => {
       state.spotlightIndex = Number(btn.dataset.index) || 0;
       renderHeroShowcase();
     } else if (action === "jump-category") {
+      closeAllHeaderMenus();
       jumpToCategory(btn.dataset.cat || "all");
+    } else if (action === "jump-combos") {
+      closeAllHeaderMenus();
+      document.getElementById("combos")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    } else if (action === "shortcut-under15") {
+      closeAllHeaderMenus();
+      state.category = "all";
+      state.priceBand = "under15";
+      state.sort = "price-asc";
+      document.getElementById("sortSelect").value = "price-asc";
+      document.querySelectorAll(".price-chip").forEach((el) => {
+        el.classList.toggle("is-active", el.dataset.price === "under15");
+      });
+      updateDynamicCounters();
+      renderProducts();
+      document.getElementById("catalogo")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    } else if (action === "shortcut-savings") {
+      closeAllHeaderMenus();
+      state.category = "all";
+      state.priceBand = "all";
+      state.sort = "savings";
+      document.getElementById("sortSelect").value = "savings";
+      document.querySelectorAll(".price-chip").forEach((el) => {
+        el.classList.toggle("is-active", el.dataset.price === "all");
+      });
+      updateDynamicCounters();
+      renderProducts();
+      document.getElementById("catalogo")?.scrollIntoView({ behavior: "smooth", block: "start" });
     } else if (action === "reset-filters") {
+      closeAllHeaderMenus();
       jumpToCategory("all");
     }
   });
@@ -1260,6 +1444,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   document.getElementById("headerSearchBtn")?.addEventListener("click", () => {
+    closeAllHeaderMenus();
     setTimeout(() => searchInput.focus(), 350);
   });
 
@@ -1297,9 +1482,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
+      closeAllHeaderMenus();
       closeQuickView();
       closeDrawer();
     }
   });
 });
+
 
