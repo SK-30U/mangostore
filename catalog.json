@@ -1,6 +1,6 @@
 {
-  "schemaVersion": "1.2.0",
-  "generatedAt": "2026-12-20T20:14:45Z",
+  "schemaVersion": "1.3.0",
+  "generatedAt": "2026-12-20T21:34:11Z",
   "catalogUrl": "https://mangostore.net/",
   "whatsappNumber": "584146470072",
   "heroSpotlight": [
@@ -151,6 +151,26 @@
         "Aro de Luz LED 26 cm con Trípode ($14)",
         "Micrófonos Inalámbricos Solapa Dual ($13)",
         "Graba Reels, clases y ventas con audio e imagen pro ($27 → $24)"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "combo-setup-gamer-rgb",
+      "sku": "CB-07",
+      "name": "Combo Setup Gamer RGB 3 en 1",
+      "badge": "Nuevo · Gamer",
+      "badgeType": "green",
+      "price": 39,
+      "oldPrice": 74,
+      "featured": false,
+      "images": [
+        "assets/products/prod_combo_gamer_rgb.webp",
+        "assets/products/prod_audifonos_gamer_rgb.webp"
+      ],
+      "items": [
+        "Combo Teclado y Mouse Gamer RGB ($17)",
+        "Audífonos Diadema Gamer RGB con Micrófono ($19)",
+        "Mousepad Gamer XL LED RGB 80×30 cm ($12) · Llevas $48 por $39"
       ],
       "inStock": true
     }
@@ -985,6 +1005,134 @@
       "points": [
         "Batería recargable USB-C y 3 niveles de intensidad",
         "Regalo estrella para papás, oficina y descanso en casa"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-control-ps5",
+      "sku": "MS-53",
+      "name": "Control Inalámbrico PS5 DualSense Original (Blanco)",
+      "category": "oficina-gamer",
+      "categoryLabel": "Oficina y Gamer",
+      "price": 78,
+      "marketPrice": 95,
+      "image": "assets/products/prod_control_ps5.webp",
+      "summary": "Control inalámbrico original DualSense para PlayStation 5 y PC con retroalimentación háptica, gatillos adaptativos y micrófono integrado.",
+      "points": [
+        "Compatible con PS5, PC, Mac y dispositivos móviles vía Bluetooth o USB-C",
+        "Batería interna recargable y conector de audífonos de 3,5 mm"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-control-ps4",
+      "sku": "MS-54",
+      "name": "Control Inalámbrico PS4 DualShock 4 (Negro)",
+      "category": "oficina-gamer",
+      "categoryLabel": "Oficina y Gamer",
+      "price": 22,
+      "marketPrice": 32,
+      "image": "assets/products/prod_control_ps4.webp",
+      "summary": "Control inalámbrico para PlayStation 4 y PC con panel táctil, barra de luz LED, vibración doble y conector de audífonos de 3,5 mm.",
+      "points": [
+        "Conexión Bluetooth estable para PS4, PC y teléfonos Android",
+        "Excelente relación calidad-precio para partidas locales de dos jugadores"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-control-xbox",
+      "sku": "MS-55",
+      "name": "Control Inalámbrico Xbox Series X|S (Negro Carbón · Xbox y PC)",
+      "category": "oficina-gamer",
+      "categoryLabel": "Oficina y Gamer",
+      "price": 68,
+      "marketPrice": 85,
+      "image": "assets/products/prod_control_xbox.webp",
+      "summary": "Control inalámbrico oficial Xbox Series X|S con agarre texturizado, cruceta híbrida de alta precisión y emparejamiento rápido Bluetooth.",
+      "points": [
+        "Compatible con Xbox Series X|S, Xbox One, Windows PC, Android e iOS",
+        "Botón dedicado Compartir y entrada directa de audífonos de 3,5 mm"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-base-carga-ps5",
+      "sku": "MS-56",
+      "name": "Base Cargadora Doble para Controles PS5 (Indicador LED)",
+      "category": "oficina-gamer",
+      "categoryLabel": "Oficina y Gamer",
+      "price": 16,
+      "marketPrice": 24,
+      "image": "assets/products/prod_base_carga_ps5.webp",
+      "summary": "Carga dos controles DualSense de PS5 al mismo tiempo sin ocupar puertos frontales de la consola, con indicador LED frontal de estado.",
+      "points": [
+        "Carga rápida por pines inferiores: solo apoya el control y empieza a cargar",
+        "Incluye cable trenzado USB-C a USB-A y mantiene tu zona de juego ordenada"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-audifonos-gamer-rgb",
+      "sku": "MS-57",
+      "name": "Audífonos Diadema Gamer RGB con Micrófono (PS4 / PS5 / Xbox / PC)",
+      "category": "oficina-gamer",
+      "categoryLabel": "Oficina y Gamer",
+      "price": 19,
+      "marketPrice": 29,
+      "image": "assets/products/prod_audifonos_gamer_rgb.webp",
+      "summary": "Diadema gamer acolchada con sonido envolvente, micrófono articulado con filtro de espuma y aros iluminados LED RGB en ambas copas.",
+      "points": [
+        "Conector universal 3,5 mm de 4 polos (audio + micrófono) para PS4, PS5, Xbox y PC",
+        "Conector USB-A dedicado para encender la iluminación LED RGB"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-mousepad-xl-rgb",
+      "sku": "MS-58",
+      "name": "Mousepad Gamer XL Antideslizante con Borde LED RGB (80 × 30 cm)",
+      "category": "oficina-gamer",
+      "categoryLabel": "Oficina y Gamer",
+      "price": 12,
+      "marketPrice": 19,
+      "image": "assets/products/prod_mousepad_xl_rgb.webp",
+      "summary": "Alfombrilla panorámica de 80 × 30 cm para teclado y mouse con superficie microtexturizada, base de goma antideslizante y borde LED RGB.",
+      "points": [
+        "Botón físico integrado para alternar colores fijos y efectos RGB",
+        "Borde reforzado resistente y conexión directa USB-A sin programas"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-base-enfriadora-rgb",
+      "sku": "MS-59",
+      "name": "Base Enfriadora RGB con 5 Ventiladores para Laptop Gamer (Hasta 17\")",
+      "category": "oficina-gamer",
+      "categoryLabel": "Oficina y Gamer",
+      "price": 18,
+      "marketPrice": 28,
+      "image": "assets/products/prod_base_enfriadora_rgb.webp",
+      "summary": "Protege tu laptop del calor venezolano con 5 ventiladores silenciosos iluminados, rejilla metálica, soporte ergonómico y tiras laterales RGB.",
+      "points": [
+        "Panel frontal de control (encendido, velocidad -/+ y modo RGB) con 2 topes antideslizantes",
+        "Compatible con laptops de 12\" a 17\" e incluye cable de alimentación USB-A"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-consola-r36s",
+      "sku": "MS-60",
+      "name": "Consola Portátil Retro R36S (Pantalla 3,5\" IPS · +15.000 Juegos)",
+      "category": "oficina-gamer",
+      "categoryLabel": "Oficina y Gamer",
+      "price": 42,
+      "marketPrice": 58,
+      "image": "assets/products/prod_consola_r36s.webp",
+      "summary": "Consola portátil viral con carcasa translúcida, pantalla IPS nítida de 3,5 pulgadas, doble joystick analógico y más de 15.000 clásicos integrados.",
+      "points": [
+        "Emula PS1, PSP, Nintendo 64, Super Nintendo, Game Boy Advance y Arcade",
+        "Batería recargable USB-C de larga duración ideal para viajes y apagones"
       ],
       "inStock": true
     }
