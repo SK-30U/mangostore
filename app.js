@@ -2,25 +2,25 @@ const WHATSAPP_NUMBER = "584146470072";
 
 const HERO_SPOTLIGHT = [
   {
+    id: "prod-fire-tv",
+    label: "Fire TV Stick 4K",
+    price: 38,
+    marketPrice: 51,
+    image: "assets/products/prod_fire_tv_4k.webp"
+  },
+  {
+    id: "prod-tablet-alcatel",
+    label: "Tablet Alcatel 7\"",
+    price: 48,
+    marketPrice: 58,
+    image: "assets/products/prod_tablet_kids.webp"
+  },
+  {
     id: "prod-echo-pop",
     label: "Alexa Echo Pop",
     price: 39,
     marketPrice: 55,
     image: "assets/products/prod_echo_pop.webp"
-  },
-  {
-    id: "prod-tablet-kids",
-    label: "Tablet Kids 7\"",
-    price: 59,
-    marketPrice: 80,
-    image: "assets/products/prod_tablet_kids.webp"
-  },
-  {
-    id: "prod-fire-tv",
-    label: "Fire TV Stick 4K",
-    price: 45,
-    marketPrice: 60,
-    image: "assets/products/prod_fire_tv_4k.webp"
   },
   {
     id: "prod-ups",
@@ -34,6 +34,7 @@ const HERO_SPOTLIGHT = [
 const COMBOS = [
   {
     id: "combo-alexa",
+    sku: "CB-01",
     name: "Combo Casa Smart Alexa",
     badge: "Favorito Smart",
     badgeType: "green",
@@ -49,6 +50,7 @@ const COMBOS = [
   },
   {
     id: "combo-casa",
+    sku: "CB-02",
     name: "Combo Casa Práctica",
     badge: "Desde $25",
     badgeType: "yellow",
@@ -59,14 +61,31 @@ const COMBOS = [
     items: [
       "Cámara Inalámbrica tipo Bombillo 360°",
       "Dispensador Eléctrico de Agua",
-      "Cable USB-C reforzado de regalo"
+      "Cable USB-C reforzado incluido"
+    ]
+  },
+  {
+    id: "combo-apple",
+    sku: "CB-03",
+    name: "Combo Carga Apple Original",
+    badge: "Stock Real MCBO",
+    badgeType: "orange",
+    price: 35,
+    oldPrice: 44,
+    featured: false,
+    images: ["assets/products/prod_cargador_35w.webp", "assets/products/prod_powerbank.webp"],
+    items: [
+      "Cargador Apple 20W USB-C Original",
+      "Cable Apple USB-C a Lightning 1 m Original",
+      "Protege la batería de tu iPhone"
     ]
   },
   {
     id: "combo-apagon",
+    sku: "CB-04",
     name: "Combo Anti-Apagón Pro",
     badge: "Más buscado",
-    badgeType: "orange",
+    badgeType: "green",
     price: 30,
     oldPrice: 44,
     featured: false,
@@ -76,28 +95,91 @@ const COMBOS = [
       "Mini Ventilador Turbo recargable",
       "Internet activo y aire fresco sin luz"
     ]
-  },
-  {
-    id: "combo-regalo",
-    name: "Combo Regalo Tech",
-    badge: "Ahorro real",
-    badgeType: "green",
-    price: 29,
-    oldPrice: 44,
-    featured: false,
-    images: ["assets/products/prod_smartwatch.webp", "assets/products/prod_redmi_buds.webp"],
-    items: [
-      "Reloj Inteligente Ultra (llamadas)",
-      "Audífonos Inalámbricos Bluetooth",
-      "Regalo completo por menos de $30"
-    ]
   }
 ];
 
 const PRODUCTS = [
+  // Tablets y TV (5 — precios reales calibrados contra @somostiendas911, Sigma y GoStore)
+  {
+    id: "prod-fire-tv",
+    sku: "MS-01",
+    name: "Amazon Fire TV Stick 4K (3ra Generación)",
+    category: "tablets-tv",
+    categoryLabel: "Tablets y TV",
+    price: 38,
+    marketPrice: 51,
+    image: "assets/products/prod_fire_tv_4k.webp",
+    summary: "Convierte cualquier televisor en Smart TV 4K rápida con control remoto por voz Alexa.",
+    points: [
+      "Compatible con Netflix, YouTube, Disney+, Prime y más",
+      "Precio real por debajo de tiendas tradicionales ($51–$72)"
+    ]
+  },
+  {
+    id: "prod-android-tv",
+    sku: "MS-02",
+    name: "Android TV Stick 4K Ultra HD",
+    category: "tablets-tv",
+    categoryLabel: "Tablets y TV",
+    price: 31,
+    marketPrice: 38,
+    image: "assets/products/prod_fire_tv_4k.webp",
+    summary: "Opción económica en resolución 4K con Google Play Store y control remoto incluido.",
+    points: [
+      "Conexión Wi-Fi doble banda y puerto HDMI directo",
+      "Ideal para darle nueva vida a cualquier televisor"
+    ]
+  },
+  {
+    id: "prod-tablet-alcatel",
+    sku: "MS-03",
+    name: "Tablet Alcatel Tab 7\" (32 GB · Android)",
+    category: "tablets-tv",
+    categoryLabel: "Tablets y TV",
+    price: 48,
+    marketPrice: 58,
+    image: "assets/products/prod_tablet_kids.webp",
+    summary: "Tablet compacta con soporte trasero integrado, ideal para niños, tareas y videos.",
+    points: [
+      "32 GB de almacenamiento, Wi-Fi y doble cámara",
+      "La opción más económica y confiable bajo $50"
+    ]
+  },
+  {
+    id: "prod-tablet-kids",
+    sku: "MS-04",
+    name: "Tablet 7\" + Cover Protector (32 GB / 8 GB RAM)",
+    category: "tablets-tv",
+    categoryLabel: "Tablets y TV",
+    price: 60,
+    marketPrice: 75,
+    image: "assets/products/prod_tablet_kids.webp",
+    summary: "Procesador Octa Core, Android, Wi-Fi, Bluetooth y estuche protector incluido.",
+    points: [
+      "Lista para tareas escolares, YouTube Kids y juegos",
+      "Estuche resistente con soporte tipo atril incluido"
+    ]
+  },
+  {
+    id: "prod-tablet-10",
+    sku: "MS-05",
+    name: "Tablet Dialn S10 10\" LTE (64 GB / 4 GB RAM + Estuche)",
+    category: "tablets-tv",
+    categoryLabel: "Tablets y TV",
+    price: 104,
+    marketPrice: 130,
+    image: "assets/products/prod_tablet_10.webp",
+    summary: "Pantalla grande 10\" HD, Android 13, batería de 5.000 mAh, chip celular LTE y estuche.",
+    points: [
+      "Funciona con Wi-Fi o con tarjeta SIM de datos móviles",
+      "Estuche protector incluido y doble cámara de 8 MP"
+    ]
+  },
+
   // Alexa y Hogar Smart (4)
   {
     id: "prod-echo-pop",
+    sku: "MS-06",
     name: "Amazon Echo Pop con Alexa",
     category: "alexa-smart",
     categoryLabel: "Alexa y Smart",
@@ -112,6 +194,7 @@ const PRODUCTS = [
   },
   {
     id: "prod-echo-dot-5",
+    sku: "MS-07",
     name: "Amazon Echo Dot 5ta Generación (Alexa)",
     category: "alexa-smart",
     categoryLabel: "Alexa y Smart",
@@ -126,6 +209,7 @@ const PRODUCTS = [
   },
   {
     id: "prod-bombillo-smart",
+    sku: "MS-08",
     name: "Bombillo Inteligente Wi-Fi RGB (Alexa)",
     category: "alexa-smart",
     categoryLabel: "Alexa y Smart",
@@ -140,6 +224,7 @@ const PRODUCTS = [
   },
   {
     id: "prod-cam",
+    sku: "MS-09",
     name: "Cámara Inalámbrica tipo Bombillo 360°",
     category: "alexa-smart",
     categoryLabel: "Alexa y Smart",
@@ -153,57 +238,14 @@ const PRODUCTS = [
     ]
   },
 
-  // Tablets y TV (3)
-  {
-    id: "prod-tablet-kids",
-    name: "Tablet Infantil 7\" Kids (Funda Antigolpes)",
-    category: "tablets-tv",
-    categoryLabel: "Tablets y TV",
-    price: 59,
-    marketPrice: 80,
-    image: "assets/products/prod_tablet_kids.webp",
-    summary: "Tablet educativa con estuche protector grueso con asa, control parental y Wi-Fi.",
-    points: [
-      "Lista para tareas escolares, YouTube Kids y juegos",
-      "Estuche resistente a caídas con soporte trasero"
-    ]
-  },
-  {
-    id: "prod-tablet-10",
-    name: "Tablet Android 10\" Full HD (4 GB / 64 GB)",
-    category: "tablets-tv",
-    categoryLabel: "Tablets y TV",
-    price: 89,
-    marketPrice: 120,
-    image: "assets/products/prod_tablet_10.webp",
-    summary: "Pantalla grande Full HD ideal para estudio, clases virtuales, películas y trabajo.",
-    points: [
-      "Memoria expandible y batería para toda la jornada",
-      "Compatible con aplicaciones de Google Play Store"
-    ]
-  },
-  {
-    id: "prod-fire-tv",
-    name: "Amazon Fire TV Stick 4K (Control Alexa)",
-    category: "tablets-tv",
-    categoryLabel: "Tablets y TV",
-    price: 45,
-    marketPrice: 60,
-    image: "assets/products/prod_fire_tv_4k.webp",
-    summary: "Convierte cualquier televisor en Smart TV rápida en resolución 4K con control de voz.",
-    points: [
-      "Incluye control remoto con botón de Alexa y volumen TV",
-      "Compatible con Netflix, YouTube, Disney+, Prime y más"
-    ]
-  },
-
   // Audio y Relojes (3)
   {
     id: "prod-redmi-buds",
-    name: "Audífonos Inalámbricos Bluetooth (Tipo Redmi Buds)",
+    sku: "MS-10",
+    name: "Audífonos Inalámbricos Bluetooth (Estuche Carga)",
     category: "audio-relojes",
     categoryLabel: "Audio y Relojes",
-    price: 15,
+    price: 14,
     marketPrice: 22,
     image: "assets/products/prod_redmi_buds.webp",
     summary: "Ligeros, cómodos y con estuche de carga portátil para música y llamadas claras.",
@@ -214,6 +256,7 @@ const PRODUCTS = [
   },
   {
     id: "prod-smartwatch",
+    sku: "MS-11",
     name: "Reloj Inteligente Ultra (Llamadas y WhatsApp)",
     category: "audio-relojes",
     categoryLabel: "Audio y Relojes",
@@ -228,11 +271,12 @@ const PRODUCTS = [
   },
   {
     id: "prod-corneta-bt",
+    sku: "MS-12",
     name: "Corneta Portátil Bluetooth Resistente al Agua",
     category: "audio-relojes",
     categoryLabel: "Audio y Relojes",
-    price: 17,
-    marketPrice: 26,
+    price: 15,
+    marketPrice: 24,
     image: "assets/products/prod_corneta_bt.webp",
     summary: "Sonido potente en tamaño compacto con cordón para llevar a casa, playa o piscina.",
     points: [
@@ -241,9 +285,10 @@ const PRODUCTS = [
     ]
   },
 
-  // Luz y Apagones (4)
+  // Luz, Carga y Apagones (4)
   {
     id: "prod-ups",
+    sku: "MS-13",
     name: "Mini UPS para Fibra Óptica (hasta 8 horas)",
     category: "luz-apagones",
     categoryLabel: "Luz y Apagones",
@@ -258,6 +303,7 @@ const PRODUCTS = [
   },
   {
     id: "prod-powerbank",
+    sku: "MS-14",
     name: "Batería Portátil (Power Bank) 20.000 mAh",
     category: "luz-apagones",
     categoryLabel: "Luz y Apagones",
@@ -272,6 +318,7 @@ const PRODUCTS = [
   },
   {
     id: "prod-fan",
+    sku: "MS-15",
     name: "Mini Ventilador Turbo Recargable con Pantalla",
     category: "luz-apagones",
     categoryLabel: "Luz y Apagones",
@@ -285,23 +332,25 @@ const PRODUCTS = [
     ]
   },
   {
-    id: "prod-cargador-35w",
-    name: "Kit Cargador Rápido 35W + Cable USB-C Reforzado",
+    id: "prod-cargador-apple",
+    sku: "MS-16",
+    name: "Cargador Apple 20W USB-C Original",
     category: "luz-apagones",
     categoryLabel: "Luz y Apagones",
-    price: 9,
-    marketPrice: 15,
+    price: 18,
+    marketPrice: 23,
     image: "assets/products/prod_cargador_35w.webp",
-    summary: "Cubo doble puerto de carga rápida con cable trenzado de alta resistencia.",
+    summary: "Adaptador original Apple de carga rápida 20W para iPhone y iPad (disponible con cable).",
     points: [
-      "Protección contra sobrecargas y subidas de voltaje",
-      "Ideal para cargar rápido antes de cualquier corte"
+      "Carga rápida segura que cuida la salud de tu batería",
+      "Llévatelo en combo con Cable Apple Original por $35"
     ]
   },
 
   // Gadgets y Regalos (4)
   {
     id: "prod-gamestick",
+    sku: "MS-17",
     name: "Consola Game Stick 4K Retro (2 Controles)",
     category: "gadgets-regalos",
     categoryLabel: "Gadgets y Regalos",
@@ -316,6 +365,7 @@ const PRODUCTS = [
   },
   {
     id: "prod-astro",
+    sku: "MS-18",
     name: "Proyector Astronauta de Galaxia",
     category: "gadgets-regalos",
     categoryLabel: "Gadgets y Regalos",
@@ -330,6 +380,7 @@ const PRODUCTS = [
   },
   {
     id: "prod-g63",
+    sku: "MS-19",
     name: "Lámpara Corneta Inteligente G63",
     category: "gadgets-regalos",
     categoryLabel: "Gadgets y Regalos",
@@ -344,6 +395,7 @@ const PRODUCTS = [
   },
   {
     id: "prod-agua",
+    sku: "MS-20",
     name: "Dispensador Eléctrico Recargable de Agua",
     category: "gadgets-regalos",
     categoryLabel: "Gadgets y Regalos",
@@ -359,8 +411,8 @@ const PRODUCTS = [
 ];
 
 const ALL_ITEMS = [
-  ...COMBOS.map((c) => ({ id: c.id, name: c.name, price: c.price, isCombo: true })),
-  ...PRODUCTS.map((p) => ({ id: p.id, name: p.name, price: p.price, isCombo: false }))
+  ...COMBOS.map((c) => ({ id: c.id, sku: c.sku, name: c.name, price: c.price, isCombo: true })),
+  ...PRODUCTS.map((p) => ({ id: p.id, sku: p.sku, name: p.name, price: p.price, isCombo: false }))
 ];
 
 const state = {
@@ -406,7 +458,7 @@ function buildWhatsAppUrl(entries, subtotal) {
   if (entries.length > 0) {
     lines.push("");
     entries.forEach((item) => {
-      lines.push(`• ${item.qty}x ${item.name} ($${item.price * item.qty})`);
+      lines.push(`• ${item.qty}x [${item.sku}] ${item.name} ($${item.price * item.qty})`);
     });
     lines.push("");
     lines.push(`Total estimado: $${subtotal}`);
@@ -415,7 +467,7 @@ function buildWhatsAppUrl(entries, subtotal) {
       lines.push(`Ciudad / Zona: ${state.city.trim()}`);
     }
     lines.push("");
-    lines.push("¿Me confirman disponibilidad y métodos de pago?");
+    lines.push("¿Me confirman disponibilidad y métodos de pago (divisas o bolívares)?");
   } else {
     lines.push("Quisiera información de los productos y combos disponibles.");
   }
@@ -466,8 +518,8 @@ function renderCombos() {
             <span class="badge badge--yellow">Ahorras $${combo.oldPrice - combo.price}</span>
           </div>
           <div class="combo-card__thumbs">
-            <img src="${combo.images[0]}" alt="${combo.name} artículo 1" loading="lazy" />
-            <img src="${combo.images[1]}" alt="${combo.name} artículo 2" loading="lazy" />
+            <img src="${combo.images[0]}" alt="${combo.name} artículo 1" />
+            <img src="${combo.images[1]}" alt="${combo.name} artículo 2" />
           </div>
           <h3 class="combo-card__title">${combo.name}</h3>
           <ul class="combo-card__items">
@@ -498,6 +550,7 @@ function renderProducts() {
     const matchQuery =
       !q ||
       p.name.toLowerCase().includes(q) ||
+      p.sku.toLowerCase().includes(q) ||
       p.summary.toLowerCase().includes(q) ||
       p.categoryLabel.toLowerCase().includes(q);
     return matchCat && matchQuery;
@@ -530,8 +583,8 @@ function renderProducts() {
       return `
         <article class="product-card">
           <div class="product-card__media">
-            <img src="${p.image}" alt="${p.name}" loading="lazy" />
-            <span class="product-card__tag">${p.categoryLabel}</span>
+            <img src="${p.image}" alt="${p.name}" />
+            <span class="product-card__tag">${p.sku} · ${p.categoryLabel}</span>
             ${saveAmt > 0 ? `<span class="product-card__saving">-${Math.round((saveAmt / p.marketPrice) * 100)}% vs mercado</span>` : ""}
           </div>
           <div class="product-card__body">
@@ -584,14 +637,14 @@ function renderCartUI() {
 
   const list = document.getElementById("cartItemsList");
   if (entries.length === 0) {
-    list.innerHTML = `<div class="cart-empty">Tu carrito está vacío. Agrega un combo o elige cualquiera de los 18 productos del catálogo.</div>`;
+    list.innerHTML = `<div class="cart-empty">Tu carrito está vacío. Agrega un combo o elige cualquiera de los 20 productos del catálogo.</div>`;
   } else {
     list.innerHTML = entries
       .map(
         (item) => `
       <div class="cart-item">
         <div class="cart-item__info">
-          <p class="cart-item__name">${item.name}</p>
+          <p class="cart-item__name">[${item.sku}] ${item.name}</p>
           <span class="cart-item__price">$${item.price} c/u · Subtotal: $${item.price * item.qty}</span>
         </div>
         <div class="qty-stepper">
