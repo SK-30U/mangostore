@@ -68,7 +68,7 @@ const COMBOS = [
     id: "combo-apple",
     sku: "CB-03",
     name: "Combo Carga Apple Original",
-    badge: "Stock Real MCBO",
+    badge: "Original Apple",
     badgeType: "orange",
     price: 35,
     oldPrice: 44,
@@ -99,7 +99,7 @@ const COMBOS = [
 ];
 
 const PRODUCTS = [
-  // Tablets y TV (5 — precios reales calibrados contra @somostiendas911, Sigma y GoStore)
+  // Tablets y TV (5 — calibrados contra @somostiendas911, Sigma y GoStore)
   {
     id: "prod-fire-tv",
     sku: "MS-01",
@@ -112,7 +112,7 @@ const PRODUCTS = [
     summary: "Convierte cualquier televisor en Smart TV 4K rápida con control remoto por voz Alexa.",
     points: [
       "Compatible con Netflix, YouTube, Disney+, Prime y más",
-      "Precio real por debajo de tiendas tradicionales ($51–$72)"
+      "Hasta $34 menos que en tiendas tradicionales ($51–$72)"
     ]
   },
   {
