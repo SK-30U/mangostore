@@ -428,8 +428,8 @@ let PRODUCTS = [
 let ALL_ITEMS = [];
 function rebuildAllItems() {
   ALL_ITEMS = [
-    ...COMBOS.map((c) => ({ id: c.id, sku: c.sku, name: c.name, price: c.price, isCombo: true })),
-    ...PRODUCTS.map((p) => ({ id: p.id, sku: p.sku, name: p.name, price: p.price, isCombo: false }))
+    ...COMBOS.map((c) => ({ id: c.id, sku: c.sku, name: c.name, price: c.price, isCombo: true, inStock: c.inStock !== false })),
+    ...PRODUCTS.map((p) => ({ id: p.id, sku: p.sku, name: p.name, price: p.price, isCombo: false, inStock: p.inStock !== false }))
   ];
 }
 rebuildAllItems();
@@ -487,6 +487,8 @@ function getCartTotals() {
 }
 
 function addToCart(id, delta = 1) {
+  const item = getItemById(id);
+  if (delta > 0 && item && item.inStock === false) return;
   const next = (state.cart[id] || 0) + delta;
   if (next <= 0) {
     delete state.cart[id];
@@ -546,8 +548,10 @@ function renderCombos() {
   const grid = document.getElementById("combosGrid");
   grid.innerHTML = COMBOS.map((combo) => {
     const qty = state.cart[combo.id] || 0;
-    const actionControl =
-      qty > 0
+    const agotado = combo.inStock === false;
+    const actionControl = agotado
+      ? `<button type="button" class="btn btn--secondary btn--sm" disabled style="opacity:.55;cursor:not-allowed">Agotado</button>`
+      : qty > 0
         ? `<div class="qty-stepper" aria-label="Cantidad de ${combo.name}">
              <button type="button" data-action="dec" data-id="${combo.id}" aria-label="Restar">−</button>
              <span>${qty}</span>
@@ -615,9 +619,11 @@ function renderProducts() {
   grid.innerHTML = filtered
     .map((p) => {
       const qty = state.cart[p.id] || 0;
+      const agotado = p.inStock === false;
       const saveAmt = p.marketPrice - p.price;
-      const control =
-        qty > 0
+      const control = agotado
+        ? `<button type="button" class="btn btn--secondary btn--sm" disabled style="opacity:.55;cursor:not-allowed">Agotado</button>`
+        : qty > 0
           ? `<div class="qty-stepper" aria-label="Cantidad de ${p.name}">
                <button type="button" data-action="dec" data-id="${p.id}" aria-label="Restar">−</button>
                <span>${qty}</span>
@@ -626,11 +632,11 @@ function renderProducts() {
           : `<button type="button" class="btn btn--primary btn--sm" data-action="inc" data-id="${p.id}">+ Agregar</button>`;
 
       return `
-        <article class="product-card">
+        <article class="product-card"${agotado ? ' style="opacity:.72"' : ""}>
           <div class="product-card__media">
             <img src="${p.image}" alt="${p.name}" />
-            <span class="product-card__tag">${p.sku} · ${p.categoryLabel}</span>
-            ${saveAmt > 0 ? `<span class="product-card__saving">-${Math.round((saveAmt / p.marketPrice) * 100)}% vs mercado</span>` : ""}
+            <span class="product-card__tag">${p.sku} · ${p.categoryLabel}${!agotado && p.badge ? ` · ${p.badge}` : ""}</span>
+            ${agotado ? `<span class="product-card__saving" style="background:#dc2626;color:#fff">Agotado</span>` : saveAmt > 0 ? `<span class="product-card__saving">-${Math.round((saveAmt / p.marketPrice) * 100)}% vs mercado</span>` : ""}
           </div>
           <div class="product-card__body">
             <h3 class="product-card__title">${p.name}</h3>

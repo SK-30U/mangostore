@@ -1,0 +1,456 @@
+{
+  "schemaVersion": "1.1.0",
+  "generatedAt": "2026-12-20T19:01:00.575Z",
+  "catalogUrl": "https://mangostore.net/",
+  "whatsappNumber": "584146470072",
+  "heroSpotlight": [
+    {
+      "id": "prod-fire-tv",
+      "label": "Fire TV Stick 4K",
+      "price": 38,
+      "marketPrice": 51,
+      "image": "assets/products/prod_fire_tv_4k.webp"
+    },
+    {
+      "id": "prod-tablet-alcatel",
+      "label": "Tablet Alcatel 7\"",
+      "price": 48,
+      "marketPrice": 58,
+      "image": "assets/products/prod_tablet_alcatel_7.webp"
+    },
+    {
+      "id": "prod-echo-pop",
+      "label": "Alexa Echo Pop",
+      "price": 39,
+      "marketPrice": 55,
+      "image": "assets/products/prod_echo_pop.webp"
+    },
+    {
+      "id": "prod-ups",
+      "label": "Mini UPS 8 horas",
+      "price": 21,
+      "marketPrice": 29,
+      "image": "assets/products/prod_mini_ups.webp"
+    }
+  ],
+  "combos": [
+    {
+      "id": "combo-alexa",
+      "sku": "CB-01",
+      "name": "Combo Casa Smart Alexa",
+      "badge": "Favorito Smart",
+      "badgeType": "green",
+      "price": 45,
+      "oldPrice": 68,
+      "featured": true,
+      "images": [
+        "assets/products/prod_echo_pop.webp",
+        "assets/products/prod_bombillo_smart.webp"
+      ],
+      "items": [
+        "Amazon Echo Pop con asistente Alexa",
+        "Bombillo Inteligente Wi-Fi RGB",
+        "Ahorro real sobre precios individuales ($47 → $45)"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "combo-casa",
+      "sku": "CB-02",
+      "name": "Combo Casa Práctica 3 en 1",
+      "badge": "Ahorro Real $25",
+      "badgeType": "yellow",
+      "price": 25,
+      "oldPrice": 44,
+      "featured": false,
+      "images": [
+        "assets/products/prod_bulb_cam.webp",
+        "assets/products/prod_dispensador_agua.webp"
+      ],
+      "items": [
+        "Cámara Inalámbrica tipo Bombillo 360° ($14)",
+        "Dispensador Eléctrico de Agua ($7)",
+        "Bombillo Inteligente Wi-Fi RGB ($8) · Llevas $29 por $25"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "combo-apple",
+      "sku": "CB-03",
+      "name": "Combo Carga Apple Original",
+      "badge": "Original Apple",
+      "badgeType": "orange",
+      "price": 35,
+      "oldPrice": 44,
+      "featured": false,
+      "images": [
+        "assets/products/prod_apple_20w_solo.webp",
+        "assets/products/prod_apple_cable_solo.webp"
+      ],
+      "items": [
+        "Cargador Apple 20W USB-C Original",
+        "Cable Apple USB-C a Lightning 1 m Original",
+        "Protege la salud de la batería de tu iPhone"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "combo-apagon",
+      "sku": "CB-04",
+      "name": "Combo Anti-Apagón Pro",
+      "badge": "Más buscado",
+      "badgeType": "green",
+      "price": 30,
+      "oldPrice": 45,
+      "featured": false,
+      "images": [
+        "assets/products/prod_mini_ups.webp",
+        "assets/products/prod_mini_fan.webp"
+      ],
+      "items": [
+        "Mini UPS fibra óptica (hasta 8 horas)",
+        "Mini Ventilador Turbo recargable",
+        "Internet activo y aire fresco sin luz ($32 → $30)"
+      ],
+      "inStock": true
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-fire-tv",
+      "sku": "MS-01",
+      "name": "Amazon Fire TV Stick 4K (3ra Generación)",
+      "category": "tablets-tv",
+      "categoryLabel": "Tablets y TV",
+      "price": 38,
+      "marketPrice": 51,
+      "image": "assets/products/prod_fire_tv_4k.webp",
+      "summary": "Convierte cualquier televisor en Smart TV 4K rápida con control remoto por voz Alexa.",
+      "points": [
+        "Compatible con Netflix, YouTube, Disney+, Prime y más",
+        "Hasta $34 menos que en tiendas tradicionales ($51–$72)"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-android-tv",
+      "sku": "MS-02",
+      "name": "Android TV Stick 4K Ultra HD",
+      "category": "tablets-tv",
+      "categoryLabel": "Tablets y TV",
+      "price": 31,
+      "marketPrice": 38,
+      "image": "assets/products/prod_android_tv_stick.webp",
+      "summary": "Opción económica en resolución 4K con Google Play Store y control remoto incluido.",
+      "points": [
+        "Conexión Wi-Fi doble banda y puerto HDMI directo",
+        "Ideal para darle nueva vida a cualquier televisor"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-tablet-alcatel",
+      "sku": "MS-03",
+      "name": "Tablet Alcatel Tab 7\" (32 GB · Android)",
+      "category": "tablets-tv",
+      "categoryLabel": "Tablets y TV",
+      "price": 48,
+      "marketPrice": 58,
+      "image": "assets/products/prod_tablet_alcatel_7.webp",
+      "summary": "Tablet compacta con soporte trasero integrado, ideal para niños, tareas y videos.",
+      "points": [
+        "32 GB de almacenamiento, Wi-Fi y doble cámara",
+        "La opción más económica y confiable bajo $50"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-tablet-kids",
+      "sku": "MS-04",
+      "name": "Tablet 7\" + Cover Protector (32 GB / 8 GB RAM)",
+      "category": "tablets-tv",
+      "categoryLabel": "Tablets y TV",
+      "price": 60,
+      "marketPrice": 75,
+      "image": "assets/products/prod_tablet_kids.webp",
+      "summary": "Procesador Octa Core, Android, Wi-Fi, Bluetooth y estuche protector incluido.",
+      "points": [
+        "Lista para tareas escolares, YouTube Kids y juegos",
+        "Estuche resistente con soporte tipo atril incluido"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-tablet-10",
+      "sku": "MS-05",
+      "name": "Tablet Dialn S10 10\" LTE (64 GB / 4 GB RAM + Estuche)",
+      "category": "tablets-tv",
+      "categoryLabel": "Tablets y TV",
+      "price": 104,
+      "marketPrice": 130,
+      "image": "assets/products/prod_tablet_10.webp",
+      "summary": "Pantalla grande 10\" HD, Android 13, batería de 5.000 mAh, ranura SIM celular LTE (no solo Wi-Fi) y estuche.",
+      "points": [
+        "Funciona con Wi-Fi o con tarjeta SIM de datos móviles LTE",
+        "Estuche protector incluido y doble cámara de 8 MP"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-echo-pop",
+      "sku": "MS-06",
+      "name": "Amazon Echo Pop con Alexa",
+      "category": "alexa-smart",
+      "categoryLabel": "Alexa y Smart",
+      "price": 39,
+      "marketPrice": 55,
+      "image": "assets/products/prod_echo_pop.webp",
+      "summary": "Corneta inteligente compacta con control por voz en español y conexión Bluetooth.",
+      "points": [
+        "Pide música, alarmas, recordatorios y noticias por voz",
+        "Controla bombillos y enchufes inteligentes en casa"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-echo-dot-5",
+      "sku": "MS-07",
+      "name": "Amazon Echo Dot 5ta Generación (Alexa)",
+      "category": "alexa-smart",
+      "categoryLabel": "Alexa y Smart",
+      "price": 55,
+      "marketPrice": 69,
+      "image": "assets/products/prod_echo_dot_5.webp",
+      "summary": "Sonido más potente con bajos profundos y sensor de temperatura integrado.",
+      "points": [
+        "Voces más claras y audio envolvente para sala o cuarto",
+        "Compatible con rutinas automáticas del hogar"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-bombillo-smart",
+      "sku": "MS-08",
+      "name": "Bombillo Inteligente Wi-Fi RGB (Alexa)",
+      "category": "alexa-smart",
+      "categoryLabel": "Alexa y Smart",
+      "price": 8,
+      "marketPrice": 13,
+      "image": "assets/products/prod_bombillo_smart.webp",
+      "summary": "Enciende, apaga y cambia colores desde el teléfono o con tu voz usando Alexa.",
+      "points": [
+        "Luz blanca cálida, fría y 16 millones de colores",
+        "Se conecta directo al Wi-Fi sin concentradores extra"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-cam",
+      "sku": "MS-09",
+      "name": "Cámara Inalámbrica tipo Bombillo 360°",
+      "category": "alexa-smart",
+      "categoryLabel": "Alexa y Smart",
+      "price": 14,
+      "marketPrice": 20,
+      "image": "assets/products/prod_bulb_cam.webp",
+      "summary": "Vigila entrada, patio o cuarto desde tu celular sin técnicos ni taladros.",
+      "points": [
+        "Se enrosca en cualquier sócate estándar en 1 minuto",
+        "Visión nocturna, alertas al teléfono y audio en vivo"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-redmi-buds",
+      "sku": "MS-10",
+      "name": "Audífonos Inalámbricos Bluetooth (Estuche Carga)",
+      "category": "audio-relojes",
+      "categoryLabel": "Audio y Relojes",
+      "price": 10,
+      "marketPrice": 18,
+      "image": "assets/products/prod_redmi_buds.webp",
+      "summary": "Ligeros, cómodos y con estuche de carga portátil para música y llamadas claras.",
+      "points": [
+        "Precio agresivo de lanzamiento para música y llamadas",
+        "Emparejamiento rápido con Android y iPhone"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-smartwatch",
+      "sku": "MS-11",
+      "name": "Reloj Inteligente Ultra (Llamadas y WhatsApp)",
+      "category": "audio-relojes",
+      "categoryLabel": "Audio y Relojes",
+      "price": 18,
+      "marketPrice": 28,
+      "image": "assets/products/prod_smartwatch.webp",
+      "summary": "Pantalla grande brillante con recepción de llamadas, notificaciones y modos deportivos.",
+      "points": [
+        "Lee mensajes de WhatsApp y contesta desde la muñeca",
+        "Correa de silicona intercambiable y carga magnética"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-corneta-bt",
+      "sku": "MS-12",
+      "name": "Corneta Portátil Bluetooth Resistente al Agua",
+      "category": "audio-relojes",
+      "categoryLabel": "Audio y Relojes",
+      "price": 13,
+      "marketPrice": 22,
+      "image": "assets/products/prod_corneta_bt.webp",
+      "summary": "Sonido potente en tamaño compacto con cordón para llevar a casa, playa o piscina.",
+      "points": [
+        "Resistente a salpicaduras y batería de larga duración",
+        "Conexión Bluetooth estable y puerto de carga USB-C"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-mic-solapa",
+      "sku": "MS-21",
+      "name": "Micrófonos Inalámbricos Solapa Dual (Con Estuche)",
+      "category": "audio-relojes",
+      "categoryLabel": "Audio y Relojes",
+      "price": 13,
+      "marketPrice": 20,
+      "image": "assets/products/prod_microfono_inalambrico.webp",
+      "summary": "Par de micrófonos inalámbricos para grabar Reels, TikTok, clases y entrevistas con audio limpio.",
+      "points": [
+        "Incluye 2 transmisores, receptor directo y estuche de carga",
+        "Cancelación de ruido sin aplicaciones (disponible USB-C / iPhone)"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-ups",
+      "sku": "MS-13",
+      "name": "Mini UPS para Fibra Óptica (hasta 8 horas)",
+      "category": "luz-apagones",
+      "categoryLabel": "Luz y Apagones",
+      "price": 21,
+      "marketPrice": 29,
+      "image": "assets/products/prod_mini_ups.webp",
+      "summary": "Sistema de Alimentación Ininterrumpida compacto para tu módem y enrutador.",
+      "points": [
+        "Mantiene tu internet activo hasta 8 horas sin luz",
+        "Cambio automático sin cortar reuniones ni clases"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-powerbank",
+      "sku": "MS-14",
+      "name": "Batería Portátil (Power Bank) 20.000 mAh",
+      "category": "luz-apagones",
+      "categoryLabel": "Luz y Apagones",
+      "price": 19,
+      "marketPrice": 28,
+      "image": "assets/products/prod_powerbank.webp",
+      "summary": "Hasta 4 cargas completas para tu celular con pantalla digital de porcentaje exacto.",
+      "points": [
+        "Carga rápida por puerto USB-C para dos equipos a la vez",
+        "Imprescindible para cortes eléctricos y viajes"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-fan",
+      "sku": "MS-15",
+      "name": "Mini Ventilador Turbo Recargable con Pantalla",
+      "category": "luz-apagones",
+      "categoryLabel": "Luz y Apagones",
+      "price": 11,
+      "marketPrice": 16,
+      "image": "assets/products/prod_mini_fan.webp",
+      "summary": "Flujo de aire concentrado con pantalla digital de batería para cartera o escritorio.",
+      "points": [
+        "Sopla mucho más fuerte que los ventiladores básicos",
+        "Recargable por cable USB-C, ligero y silencioso"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-cargador-apple",
+      "sku": "MS-16",
+      "name": "Cargador Apple 20W USB-C Original",
+      "category": "luz-apagones",
+      "categoryLabel": "Luz y Apagones",
+      "price": 18,
+      "marketPrice": 23,
+      "image": "assets/products/prod_apple_20w_solo.webp",
+      "summary": "Adaptador original Apple de carga rápida 20W para iPhone y iPad (disponible con cable).",
+      "points": [
+        "Carga rápida segura que cuida la salud de tu batería",
+        "Llévatelo en combo con Cable Apple Original por $35"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-gamestick",
+      "sku": "MS-17",
+      "name": "Consola Game Stick 4K Retro (2 Controles)",
+      "category": "gadgets-regalos",
+      "categoryLabel": "Gadgets y Regalos",
+      "price": 18,
+      "marketPrice": 26,
+      "image": "assets/products/prod_game_stick.webp",
+      "summary": "Se conecta directo al puerto HDMI del televisor con más de 10.000 clásicos.",
+      "points": [
+        "Incluye 2 controles inalámbricos listos para jugar",
+        "Instalación inmediata sin internet ni mensualidades"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-astro",
+      "sku": "MS-18",
+      "name": "Proyector Astronauta de Galaxia",
+      "category": "gadgets-regalos",
+      "categoryLabel": "Gadgets y Regalos",
+      "price": 14,
+      "marketPrice": 20,
+      "image": "assets/products/prod_astronauta.webp",
+      "summary": "Proyecta nebulosas y estrellas en el techo con cabeza magnética orientable.",
+      "points": [
+        "Incluye control remoto y temporizador de apagado",
+        "Regalo favorito para niños, jóvenes y habitaciones"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-g63",
+      "sku": "MS-19",
+      "name": "Lámpara Corneta Inteligente G63",
+      "category": "gadgets-regalos",
+      "categoryLabel": "Gadgets y Regalos",
+      "price": 14,
+      "marketPrice": 20,
+      "image": "assets/products/prod_lampara_g63.webp",
+      "summary": "Luz ambiental suave, corneta Bluetooth y base de carga inalámbrica en un equipo.",
+      "points": [
+        "Elimina el enredo de cables en tu mesa de noche",
+        "Colores regulables y sonido claro para tu cuarto"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-agua",
+      "sku": "MS-20",
+      "name": "Dispensador Eléctrico Recargable de Agua",
+      "category": "gadgets-regalos",
+      "categoryLabel": "Gadgets y Regalos",
+      "price": 7,
+      "marketPrice": 11,
+      "image": "assets/products/prod_dispensador_agua.webp",
+      "summary": "Sirve agua del botellón con un toque sin levantar peso en la cocina.",
+      "points": [
+        "Compatible con botellones estándar de 20 litros",
+        "Batería recargable y tubo de acero inoxidable"
+      ],
+      "inStock": true
+    }
+  ]
+}
