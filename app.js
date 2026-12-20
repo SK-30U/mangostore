@@ -13,7 +13,7 @@ const HERO_SPOTLIGHT = [
     label: "Tablet Alcatel 7\"",
     price: 48,
     marketPrice: 58,
-    image: "assets/products/prod_tablet_kids.webp"
+    image: "assets/products/prod_tablet_alcatel_7.webp"
   },
   {
     id: "prod-echo-pop",
@@ -39,29 +39,29 @@ const COMBOS = [
     badge: "Favorito Smart",
     badgeType: "green",
     price: 45,
-    oldPrice: 67,
+    oldPrice: 68,
     featured: true,
     images: ["assets/products/prod_echo_pop.webp", "assets/products/prod_bombillo_smart.webp"],
     items: [
       "Amazon Echo Pop con asistente Alexa",
       "Bombillo Inteligente Wi-Fi RGB",
-      "Controla música y luces con tu voz"
+      "Ahorro real sobre precios individuales ($47 → $45)"
     ]
   },
   {
     id: "combo-casa",
     sku: "CB-02",
-    name: "Combo Casa Práctica",
-    badge: "Desde $25",
+    name: "Combo Casa Práctica 3 en 1",
+    badge: "Ahorro Real $25",
     badgeType: "yellow",
     price: 25,
-    oldPrice: 36,
+    oldPrice: 44,
     featured: false,
     images: ["assets/products/prod_bulb_cam.webp", "assets/products/prod_dispensador_agua.webp"],
     items: [
-      "Cámara Inalámbrica tipo Bombillo 360°",
-      "Dispensador Eléctrico de Agua",
-      "Cable USB-C reforzado incluido"
+      "Cámara Inalámbrica tipo Bombillo 360° ($14)",
+      "Dispensador Eléctrico de Agua ($7)",
+      "Bombillo Inteligente Wi-Fi RGB ($8) · Llevas $29 por $25"
     ]
   },
   {
@@ -73,11 +73,11 @@ const COMBOS = [
     price: 35,
     oldPrice: 44,
     featured: false,
-    images: ["assets/products/prod_cargador_35w.webp", "assets/products/prod_powerbank.webp"],
+    images: ["assets/products/prod_cargador_35w.webp", "assets/products/prod_apple_20w_cable.webp"],
     items: [
       "Cargador Apple 20W USB-C Original",
       "Cable Apple USB-C a Lightning 1 m Original",
-      "Protege la batería de tu iPhone"
+      "Protege la salud de la batería de tu iPhone"
     ]
   },
   {
@@ -87,13 +87,13 @@ const COMBOS = [
     badge: "Más buscado",
     badgeType: "green",
     price: 30,
-    oldPrice: 44,
+    oldPrice: 45,
     featured: false,
     images: ["assets/products/prod_mini_ups.webp", "assets/products/prod_mini_fan.webp"],
     items: [
       "Mini UPS fibra óptica (hasta 8 horas)",
       "Mini Ventilador Turbo recargable",
-      "Internet activo y aire fresco sin luz"
+      "Internet activo y aire fresco sin luz ($32 → $30)"
     ]
   }
 ];
@@ -123,7 +123,7 @@ const PRODUCTS = [
     categoryLabel: "Tablets y TV",
     price: 31,
     marketPrice: 38,
-    image: "assets/products/prod_fire_tv_4k.webp",
+    image: "assets/products/prod_android_tv_stick.webp",
     summary: "Opción económica en resolución 4K con Google Play Store y control remoto incluido.",
     points: [
       "Conexión Wi-Fi doble banda y puerto HDMI directo",
@@ -138,7 +138,7 @@ const PRODUCTS = [
     categoryLabel: "Tablets y TV",
     price: 48,
     marketPrice: 58,
-    image: "assets/products/prod_tablet_kids.webp",
+    image: "assets/products/prod_tablet_alcatel_7.webp",
     summary: "Tablet compacta con soporte trasero integrado, ideal para niños, tareas y videos.",
     points: [
       "32 GB de almacenamiento, Wi-Fi y doble cámara",
@@ -169,9 +169,9 @@ const PRODUCTS = [
     price: 104,
     marketPrice: 130,
     image: "assets/products/prod_tablet_10.webp",
-    summary: "Pantalla grande 10\" HD, Android 13, batería de 5.000 mAh, chip celular LTE y estuche.",
+    summary: "Pantalla grande 10\" HD, Android 13, batería de 5.000 mAh, ranura SIM celular LTE (no solo Wi-Fi) y estuche.",
     points: [
-      "Funciona con Wi-Fi o con tarjeta SIM de datos móviles",
+      "Funciona con Wi-Fi o con tarjeta SIM de datos móviles LTE",
       "Estuche protector incluido y doble cámara de 8 MP"
     ]
   },
@@ -238,19 +238,19 @@ const PRODUCTS = [
     ]
   },
 
-  // Audio y Relojes (3)
+  // Audio y Relojes (4)
   {
     id: "prod-redmi-buds",
     sku: "MS-10",
     name: "Audífonos Inalámbricos Bluetooth (Estuche Carga)",
     category: "audio-relojes",
     categoryLabel: "Audio y Relojes",
-    price: 14,
-    marketPrice: 22,
+    price: 10,
+    marketPrice: 18,
     image: "assets/products/prod_redmi_buds.webp",
     summary: "Ligeros, cómodos y con estuche de carga portátil para música y llamadas claras.",
     points: [
-      "Hasta 24 horas de uso combinado con su estuche",
+      "Precio agresivo de lanzamiento para música y llamadas",
       "Emparejamiento rápido con Android y iPhone"
     ]
   },
@@ -275,13 +275,28 @@ const PRODUCTS = [
     name: "Corneta Portátil Bluetooth Resistente al Agua",
     category: "audio-relojes",
     categoryLabel: "Audio y Relojes",
-    price: 15,
-    marketPrice: 24,
+    price: 13,
+    marketPrice: 22,
     image: "assets/products/prod_corneta_bt.webp",
     summary: "Sonido potente en tamaño compacto con cordón para llevar a casa, playa o piscina.",
     points: [
       "Resistente a salpicaduras y batería de larga duración",
       "Conexión Bluetooth estable y puerto de carga USB-C"
+    ]
+  },
+  {
+    id: "prod-mic-solapa",
+    sku: "MS-21",
+    name: "Micrófonos Inalámbricos Solapa Dual (Con Estuche)",
+    category: "audio-relojes",
+    categoryLabel: "Audio y Relojes",
+    price: 13,
+    marketPrice: 20,
+    image: "assets/products/prod_microfono_inalambrico.webp",
+    summary: "Par de micrófonos inalámbricos para grabar Reels, TikTok, clases y entrevistas con audio limpio.",
+    points: [
+      "Incluye 2 transmisores, receptor directo y estuche de carga",
+      "Cancelación de ruido sin aplicaciones (disponible USB-C / iPhone)"
     ]
   },
 
@@ -515,7 +530,7 @@ function renderCombos() {
         <div>
           <div class="combo-card__badges">
             <span class="badge badge--${combo.badgeType}">${combo.badge}</span>
-            <span class="badge badge--yellow">Ahorras $${combo.oldPrice - combo.price}</span>
+            <span class="badge badge--yellow">Ahorras $${combo.oldPrice - combo.price} vs mercado</span>
           </div>
           <div class="combo-card__thumbs">
             <img src="${combo.images[0]}" alt="${combo.name} artículo 1" />
@@ -529,7 +544,7 @@ function renderCombos() {
         <div class="combo-card__footer">
           <div class="price-row">
             <span class="price-current">$${combo.price}</span>
-            <span class="price-old">Ref. $${combo.oldPrice}</span>
+            <span class="price-old">Ref. mercado $${combo.oldPrice}</span>
           </div>
           <div class="combo-card__actions">
             ${actionControl}
@@ -637,7 +652,7 @@ function renderCartUI() {
 
   const list = document.getElementById("cartItemsList");
   if (entries.length === 0) {
-    list.innerHTML = `<div class="cart-empty">Tu carrito está vacío. Agrega un combo o elige cualquiera de los 20 productos del catálogo.</div>`;
+    list.innerHTML = `<div class="cart-empty">Tu carrito está vacío. Agrega un combo o elige cualquiera de los 21 productos del catálogo.</div>`;
   } else {
     list.innerHTML = entries
       .map(
