@@ -1,6 +1,6 @@
-const WHATSAPP_NUMBER = "584146470072";
+let WHATSAPP_NUMBER = "584146470072";
 
-const HERO_SPOTLIGHT = [
+let HERO_SPOTLIGHT = [
   {
     id: "prod-fire-tv",
     label: "Fire TV Stick 4K",
@@ -31,7 +31,7 @@ const HERO_SPOTLIGHT = [
   }
 ];
 
-const COMBOS = [
+let COMBOS = [
   {
     id: "combo-alexa",
     sku: "CB-01",
@@ -98,7 +98,7 @@ const COMBOS = [
   }
 ];
 
-const PRODUCTS = [
+let PRODUCTS = [
   // Tablets y TV (5 — calibrados contra @somostiendas911, Sigma y GoStore)
   {
     id: "prod-fire-tv",
@@ -425,10 +425,40 @@ const PRODUCTS = [
   }
 ];
 
-const ALL_ITEMS = [
-  ...COMBOS.map((c) => ({ id: c.id, sku: c.sku, name: c.name, price: c.price, isCombo: true })),
-  ...PRODUCTS.map((p) => ({ id: p.id, sku: p.sku, name: p.name, price: p.price, isCombo: false }))
-];
+let ALL_ITEMS = [];
+function rebuildAllItems() {
+  ALL_ITEMS = [
+    ...COMBOS.map((c) => ({ id: c.id, sku: c.sku, name: c.name, price: c.price, isCombo: true })),
+    ...PRODUCTS.map((p) => ({ id: p.id, sku: p.sku, name: p.name, price: p.price, isCombo: false }))
+  ];
+}
+rebuildAllItems();
+
+async function loadExternalCatalog() {
+  try {
+    const res = await fetch(`./catalog.json?v=${Math.floor(Date.now() / 60000)}`, { cache: "no-store" });
+    if (!res.ok) return false;
+    const data = await res.json();
+    if (!data || typeof data !== "object") return false;
+    if (typeof data.whatsappNumber === "string" && /^\d{10,15}$/.test(data.whatsappNumber.trim())) {
+      WHATSAPP_NUMBER = data.whatsappNumber.trim();
+    }
+    if (Array.isArray(data.products) && data.products.length > 0) {
+      PRODUCTS = data.products;
+    }
+    if (Array.isArray(data.combos) && data.combos.length > 0) {
+      COMBOS = data.combos;
+    }
+    if (Array.isArray(data.heroSpotlight) && data.heroSpotlight.length > 0) {
+      HERO_SPOTLIGHT = data.heroSpotlight;
+    }
+    rebuildAllItems();
+    renderAll();
+    return true;
+  } catch (_) {
+    return false;
+  }
+}
 
 const state = {
   category: "all",
@@ -703,6 +733,7 @@ function closeDrawer() {
 
 document.addEventListener("DOMContentLoaded", () => {
   renderAll();
+  loadExternalCatalog();
 
   document.body.addEventListener("click", (e) => {
     const btn = e.target.closest("[data-action]");
