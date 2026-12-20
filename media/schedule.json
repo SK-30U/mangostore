@@ -185,7 +185,7 @@
     },
     {
       "id": "reel-2026-12-21-duet-ps5",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-21",
       "cron": "30 19 * * *",
       "type": "REEL",
@@ -196,7 +196,7 @@
     },
     {
       "id": "reel-2026-12-22-duet-alexa",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-22",
       "cron": "30 19 * * *",
       "type": "REEL",
@@ -207,7 +207,7 @@
     },
     {
       "id": "reel-2026-12-23-duet-apagon",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-23",
       "cron": "30 19 * * *",
       "type": "REEL",
