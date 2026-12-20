@@ -122,6 +122,66 @@
       "cron": "30 23 * * *",
       "type": "STORY",
       "image_url": "https://mangostore.net/media/stories/dia5_03_combo_alexa.jpg"
+    },
+    {
+      "id": "trial-2026-12-21-autolavado",
+      "enabled": true,
+      "date_utc": "2026-12-21",
+      "cron": "30 23 * * *",
+      "type": "TRIAL_REEL",
+      "graduation_strategy": "SS_PERFORMANCE",
+      "video_url": "https://mangostore.net/media/reels/humor_chat_02_autolavado_hidrojet.mp4",
+      "cover_url": "https://mangostore.net/media/reels/humor_chat_02_autolavado_hidrojet_cover.jpg",
+      "audio_name": "MangoStore — Autolavado en Maracaibo",
+      "caption": "¿A cuántos les ha pasado que salen del autolavado y a las dos cuadras cae un palo de agua? 😂🚗💦\n\nLávalo en casa las veces que quieras:\n✅ [MS-40] Hidrojet Portátil Inalámbrico Recargable (incluye espumero y manguera con filtro) — $32\n✅ [MS-39] Aspiradora Inalámbrica Portátil 2 en 1 para Carro y Casa — $15\n\nVolvimos con gran variedad de soluciones prácticas para tu carro, moto y hogar.\n✈️ Envíaselo ya a ese pana que vive lavando el carro los domingos.\n🛒 Catálogo completo en mangostore.net (enlace en la biografía) · WhatsApp +58 414-6470072.\n🛵 Delivery en Maracaibo · 📦 Envíos a toda Venezuela (MRW, Zoom y Tealca).\n\n#HumorVenezuela #Maracaibo #AutosVenezuela #Hidrojet #MangoStore"
+    },
+    {
+      "id": "trial-2026-12-22-moto-hueco",
+      "enabled": true,
+      "date_utc": "2026-12-22",
+      "cron": "30 23 * * *",
+      "type": "TRIAL_REEL",
+      "graduation_strategy": "SS_PERFORMANCE",
+      "video_url": "https://mangostore.net/media/reels/humor_meme_02_moto_hueco.mp4",
+      "cover_url": "https://mangostore.net/media/reels/humor_meme_02_moto_hueco_cover.jpg",
+      "audio_name": "MangoStore — Hueco en Moto",
+      "caption": "Todos conocemos a alguien que maneja viendo el GPS con una mano y rogando que no salga un hueco 😂🏍️📱\n\nProtégete hoy sin gastar de más:\n✅ [MS-42] Soporte Antivibración 6 Garras para Moto — $6\n✅ [MS-44] Candado de Alarma Sonora 110 dB para Moto y Portón — $10\n🔥 [CB-05] Combo Moto Segura 2 en 1 (Soporte + Candado) — $14\n\nVolvimos con gran variedad para motos, carros, casa y tecnología.\n✈️ Envíaselo ya a tu pana motorizado o repartidor.\n🛒 Pídelo en mangostore.net (enlace en la biografía) · WhatsApp +58 414-6470072.\n🛵 Delivery en Maracaibo · 📦 Envíos a toda Venezuela (MRW, Zoom y Tealca).\n\n#MotosVenezuela #Maracaibo #DeliveryVenezuela #AccesoriosMoto #MangoStore"
+    },
+    {
+      "id": "trial-2026-12-23-laptop-lenta",
+      "enabled": true,
+      "date_utc": "2026-12-23",
+      "cron": "30 23 * * *",
+      "type": "TRIAL_REEL",
+      "graduation_strategy": "SS_PERFORMANCE",
+      "video_url": "https://mangostore.net/media/reels/humor_chat_03_laptop_lenta.mp4",
+      "cover_url": "https://mangostore.net/media/reels/humor_chat_03_laptop_lenta_cover.jpg",
+      "audio_name": "MangoStore — Laptop Lenta",
+      "caption": "Antes de botar tu laptop lenta o endeudarte en una nueva, prueba cambiar el disco viejo por un Disco Sólido 😂💻🚀\n\n✅ [MS-46] Unidad de Estado Sólido (SSD) 480 GB SATA III — $36\n✅ [MS-48] Mouse Inalámbrico Recargable Silencioso — $8\n✅ [MS-49] Kit Limpiador 7 en 1 para Teclado y Pantalla — $5\n\nVolvimos con gran variedad en computación, oficina, gamer y tecnología útil.\n✈️ Envíaselo ya a ese compañero que vive peleando con su laptop.\n🛒 Catálogo completo en mangostore.net (enlace en la biografía) · WhatsApp +58 414-6470072.\n🛵 Delivery en Maracaibo · 📦 Envíos a toda Venezuela (MRW, Zoom y Tealca).\n\n#HumorOficina #ComputacionVenezuela #SSD #Maracaibo #MangoStore"
+    },
+    {
+      "id": "trial-2026-12-24-regalo-panico",
+      "enabled": true,
+      "date_utc": "2026-12-24",
+      "cron": "30 23 * * *",
+      "type": "TRIAL_REEL",
+      "graduation_strategy": "SS_PERFORMANCE",
+      "video_url": "https://mangostore.net/media/reels/humor_meme_03_regalo_panico.mp4",
+      "cover_url": "https://mangostore.net/media/reels/humor_meme_03_regalo_panico_cover.jpg",
+      "audio_name": "MangoStore — Regalo de Última Hora",
+      "caption": "No seas la persona que vuelve a regalar medias en el intercambio familiar 😂🎁✨\n\nMira estas ideas que encantan a todos sin romper el presupuesto:\n✅ [MS-18] Proyector Astronauta de Galaxia — $14\n✅ [MS-28] Audífonos de Diadema P9 Max Bluetooth — $14\n✅ [MS-49] Kit Limpiador 7 en 1 para Celulares y Teclados — $5\n✅ [MS-51] Mini Llavero Rastreador Anti-Pérdida — $5\n\nVolvimos con gran variedad de gadgets y tecnología para todos los bolsillos.\n✈️ Envíaselo a ese amigo que siempre resuelve a última hora.\n🛒 Mira todo el catálogo en mangostore.net (enlace en la biografía) · WhatsApp +58 414-6470072.\n🛵 Delivery en Maracaibo · 📦 Envíos a toda Venezuela (MRW, Zoom y Tealca).\n\n#RegalosVenezuela #Maracaibo #HumorNavidad #GadgetsVenezuela #MangoStore"
+    },
+    {
+      "id": "trial-2026-12-25-wifi-pasillo",
+      "enabled": true,
+      "date_utc": "2026-12-25",
+      "cron": "30 23 * * *",
+      "type": "TRIAL_REEL",
+      "graduation_strategy": "SS_PERFORMANCE",
+      "video_url": "https://mangostore.net/media/reels/humor_chat_04_wifi_pasillo.mp4",
+      "cover_url": "https://mangostore.net/media/reels/humor_chat_04_wifi_pasillo_cover.jpg",
+      "audio_name": "MangoStore — Wi-Fi en el Pasillo",
+      "caption": "Pagas fibra óptica rápida pero el router viejo no pasa ni la primera pared de la casa 😂📶🏠\n\nExprime tu internet en cada cuarto:\n✅ [MS-24] Router Wi-Fi 6 Doble Banda Gigabit (4 Antenas) — $36\n✅ [MS-13] Mini UPS para Fibra Óptica (hasta 8 horas sin luz) — $21\n✅ [MS-01] Amazon Fire TV Stick 4K — $38\n\nVolvimos con gran variedad en internet, streaming, energía y tecnología útil.\n✈️ Envíaselo ya al grupo de tu casa para que dejen de hacer fila en el pasillo.\n🛒 Pídelo en mangostore.net (enlace en la biografía) · WhatsApp +58 414-6470072.\n🛵 Delivery en Maracaibo · 📦 Envíos a toda Venezuela (MRW, Zoom y Tealca).\n\n#InternetVenezuela #FibraOptica #HumorVenezuela #Maracaibo #MangoStore"
     }
   ]
 }
