@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "2.0.0",
   "account": "@mangostoremcbo",
   "timezone_note": "Venezuela (UTC-4): 0 15 * * * = 11:00 AM VET | 30 19 * * * = 3:30 PM VET | 30 23 * * * = 7:30 PM VET",
   "items": [
@@ -124,97 +124,174 @@
       "image_url": "https://mangostore.net/media/stories/dia5_03_combo_alexa.jpg"
     },
     {
-      "id": "trial-2026-12-21-autolavado",
+      "id": "studio-v4-2026-12-21-s4_01_ps5_dualsense",
+      "enabled": true,
+      "date_utc": "2026-12-21",
+      "cron": "0 15 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/studio_v4/s4_01_ps5_dualsense.mp4",
+      "cover_url": "https://mangostore.net/media/studio_v4/s4_01_ps5_dualsense_cover.jpg",
+      "audio_name": "MangoStore Studio · Control PS5 Original",
+      "caption": "No pagues sobreprecio por tu control original de PlayStation 5 🎮🔥\n\n🎮 [MS-53] Control Inalámbrico PS5 DualSense Original — $78 (Ref. mercado $95)\n⚡ También disponible la Base Cargadora Doble PS5 en $16 (MS-56)\n\n🛒 Arma tu pedido en 30 segundos en mangostore.net (enlace en la biografía) o escribe al WhatsApp +58 414-6470072.\n🛵 Delivery en Maracaibo · 📦 Envíos a toda Venezuela (MRW, Zoom y Tealca).\n\n#PS5Venezuela #GamingMaracaibo #PlayStationVenezuela #MangoStore #Venezuela"
+    },
+    {
+      "id": "studio-v4-2026-12-21-s4_16_comedia_dispensador",
+      "enabled": true,
+      "date_utc": "2026-12-21",
+      "cron": "30 19 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/studio_v4/s4_16_comedia_dispensador.mp4",
+      "cover_url": "https://mangostore.net/media/studio_v4/s4_16_comedia_dispensador_cover.jpg",
+      "audio_name": "MangoStore Studio · Comedia Botellón de Agua",
+      "caption": "Se acabó el levantamiento de pesas a las 2 de la mañana con el botellón de agua 😂💧🏠\n\n⚡ [MS-20] Dispensador Eléctrico Recargable de Agua — $7 (Ref. mercado $11)\n• Sirve con un solo toque, cero derrames y batería USB de larga duración\n• Ideal para casa, oficina o para sumar a tu pedido en un solo envío\n\n✈️ Envíaselo YA al que siempre riega el agua en la cocina.\n🛒 Pídelo en mangostore.net · WhatsApp +58 414-6470072.\n🛵 Delivery en Maracaibo · 📦 Envíos a toda Venezuela.\n\n#HogarVenezuela #GadgetsUtiles #HumorVenezuela #Maracaibo #MangoStore"
+    },
+    {
+      "id": "studio-v4-2026-12-21-s4_03_apagon_ups",
       "enabled": true,
       "date_utc": "2026-12-21",
       "cron": "30 23 * * *",
       "type": "TRIAL_REEL",
-      "graduation_strategy": "SS_PERFORMANCE",
-      "video_url": "https://mangostore.net/media/reels/humor_chat_02_autolavado_hidrojet.mp4",
-      "cover_url": "https://mangostore.net/media/reels/humor_chat_02_autolavado_hidrojet_cover.jpg",
-      "audio_name": "MangoStore — Autolavado en Maracaibo",
-      "caption": "¿A cuántos les ha pasado que salen del autolavado y a las dos cuadras cae un palo de agua? 😂🚗💦\n\nLávalo en casa las veces que quieras:\n✅ [MS-40] Hidrojet Portátil Inalámbrico Recargable (incluye espumero y manguera con filtro) — $32\n✅ [MS-39] Aspiradora Inalámbrica Portátil 2 en 1 para Carro y Casa — $15\n\nVolvimos con gran variedad de soluciones prácticas para tu carro, moto y hogar.\n✈️ Envíaselo ya a ese pana que vive lavando el carro los domingos.\n🛒 Catálogo completo en mangostore.net (enlace en la biografía) · WhatsApp +58 414-6470072.\n🛵 Delivery en Maracaibo · 📦 Envíos a toda Venezuela (MRW, Zoom y Tealca).\n\n#HumorVenezuela #Maracaibo #AutosVenezuela #Hidrojet #MangoStore"
+      "video_url": "https://mangostore.net/media/studio_v4/s4_03_apagon_ups.mp4",
+      "cover_url": "https://mangostore.net/media/studio_v4/s4_03_apagon_ups_cover.jpg",
+      "audio_name": "MangoStore Studio · Anti-Apagón Venezuela",
+      "caption": "Que se vaya la electricidad no significa quedarte incomunicado ni pasando calor ⚡🔋\n\n🌀 [CB-04] Combo Anti-Apagón Pro — $30 (Ref. mercado $45)\n• Mini UPS para módem y router de fibra óptica (hasta 8 horas de respaldo)\n• Mini Ventilador Turbo recargable\n\n✈️ Pásalo al grupo familiar o del condominio.\n🛒 Pídelo en mangostore.net · WhatsApp +58 414-6470072.\n🛵 Delivery en Maracaibo · 📦 Envíos a toda Venezuela.\n\n#MiniUPSVenezuela #ApagonesVenezuela #Maracaibo #MangoStore",
+      "graduation_strategy": "SS_PERFORMANCE"
     },
     {
-      "id": "trial-2026-12-22-moto-hueco",
+      "id": "studio-v4-2026-12-22-s4_04_firetv_vs_tienda",
+      "enabled": true,
+      "date_utc": "2026-12-22",
+      "cron": "0 15 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/studio_v4/s4_04_firetv_vs_tienda.mp4",
+      "cover_url": "https://mangostore.net/media/studio_v4/s4_04_firetv_vs_tienda_cover.jpg",
+      "audio_name": "MangoStore Studio · Fire TV 4K Directo",
+      "caption": "Antes de cambiar un televisor lento, mira esto 📺⚡\n\n🔥 [MS-01] Amazon Fire TV Stick 4K (3ra Generación con Alexa) — $38\n*(En tiendas tradicionales ronda $51–$72)*\n\n🛒 Pídelo en mangostore.net · WhatsApp +58 414-6470072.\n🛵 Delivery en Maracaibo · 📦 Envíos por MRW, Zoom y Tealca.\n\n#FireTVVenezuela #SmartTV #TecnologiaVenezuela #MangoStore"
+    },
+    {
+      "id": "studio-v4-2026-12-22-s4_05_comedia_alexa",
+      "enabled": true,
+      "date_utc": "2026-12-22",
+      "cron": "30 19 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/studio_v4/s4_05_comedia_alexa.mp4",
+      "cover_url": "https://mangostore.net/media/studio_v4/s4_05_comedia_alexa_cover.jpg",
+      "audio_name": "MangoStore Studio · Comedia Casa Smart",
+      "caption": "Se acabaron las discusiones por quién se para a apagar la luz 😂💡🔊\n\n✨ [CB-01] Combo Casa Smart Alexa — $45 (Ref. mercado $68)\n• Amazon Echo Pop con Alexa en español ($39 individual)\n• Bombillo Inteligente Wi-Fi RGB ($8 individual)\n\n✈️ Envíalo a esa persona que nunca apaga la sala.\n🛒 mangostore.net · WhatsApp +58 414-6470072.\n\n#AlexaVenezuela #CasaInteligente #HumorVenezuela #MangoStore"
+    },
+    {
+      "id": "studio-v4-2026-12-22-s4_06_combo_gamer_39",
       "enabled": true,
       "date_utc": "2026-12-22",
       "cron": "30 23 * * *",
       "type": "TRIAL_REEL",
-      "graduation_strategy": "SS_PERFORMANCE",
-      "video_url": "https://mangostore.net/media/reels/humor_meme_02_moto_hueco.mp4",
-      "cover_url": "https://mangostore.net/media/reels/humor_meme_02_moto_hueco_cover.jpg",
-      "audio_name": "MangoStore — Hueco en Moto",
-      "caption": "Todos conocemos a alguien que maneja viendo el GPS con una mano y rogando que no salga un hueco 😂🏍️📱\n\nProtégete hoy sin gastar de más:\n✅ [MS-42] Soporte Antivibración 6 Garras para Moto — $6\n✅ [MS-44] Candado de Alarma Sonora 110 dB para Moto y Portón — $10\n🔥 [CB-05] Combo Moto Segura 2 en 1 (Soporte + Candado) — $14\n\nVolvimos con gran variedad para motos, carros, casa y tecnología.\n✈️ Envíaselo ya a tu pana motorizado o repartidor.\n🛒 Pídelo en mangostore.net (enlace en la biografía) · WhatsApp +58 414-6470072.\n🛵 Delivery en Maracaibo · 📦 Envíos a toda Venezuela (MRW, Zoom y Tealca).\n\n#MotosVenezuela #Maracaibo #DeliveryVenezuela #AccesoriosMoto #MangoStore"
+      "video_url": "https://mangostore.net/media/studio_v4/s4_06_combo_gamer_39.mp4",
+      "cover_url": "https://mangostore.net/media/studio_v4/s4_06_combo_gamer_39_cover.jpg",
+      "audio_name": "MangoStore Studio · Combo Setup Gamer",
+      "caption": "Todo tu escritorio gamer en un solo combo sin gastar de más 🎮🌈🔥\n\n🔥 [CB-07] Combo Setup Gamer RGB 3 en 1 — $39 (Ref. mercado $74)\n• Teclado + Mouse Gamer RGB ($17)\n• Audífonos Diadema Gamer RGB con micrófono ($19)\n• Mousepad Gamer XL LED RGB 80 × 30 cm ($12)\n\n🛒 Pídelo en mangostore.net · WhatsApp +58 414-6470072.\n🛵 Delivery Maracaibo · 📦 Envíos a toda Venezuela.\n\n#SetupGamerVenezuela #GamingMaracaibo #PerifericosGamer #MangoStore",
+      "graduation_strategy": "SS_PERFORMANCE"
     },
     {
-      "id": "trial-2026-12-23-laptop-lenta",
+      "id": "studio-v4-2026-12-23-s4_07_hidrojet_carro",
+      "enabled": true,
+      "date_utc": "2026-12-23",
+      "cron": "0 15 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/studio_v4/s4_07_hidrojet_carro.mp4",
+      "cover_url": "https://mangostore.net/media/studio_v4/s4_07_hidrojet_carro_cover.jpg",
+      "audio_name": "MangoStore Studio · Hidrojet Portátil",
+      "caption": "Cuatro lavadas en la calle cuestan más que tener tu propio Hidrojet portátil 🚗💦\n\n⚡ [MS-40] Hidrojet Portátil Inalámbrico Recargable (Con Espumero) — $32 (Ref. mercado $42)\n• Chupa agua directo desde cualquier tobo o tanque\n• Ideal para carro, moto, bicicletas y limpieza de aires acondicionados\n\n🛒 Pídelo en mangostore.net · WhatsApp +58 414-6470072.\n🛵 Delivery Maracaibo · 📦 Envíos a toda Venezuela.\n\n#HidrojetVenezuela #CarrosVenezuela #MotosMaracaibo #MangoStore"
+    },
+    {
+      "id": "studio-v4-2026-12-23-s4_08_comedia_cargador",
+      "enabled": true,
+      "date_utc": "2026-12-23",
+      "cron": "30 19 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/studio_v4/s4_08_comedia_cargador.mp4",
+      "cover_url": "https://mangostore.net/media/studio_v4/s4_08_comedia_cargador_cover.jpg",
+      "audio_name": "MangoStore Studio · Comedia Cargador Apple",
+      "caption": "Protege la batería de tu iPhone antes de que te toque cambiarla 😂🔋🍎\n\n⚡ [CB-03] Combo Carga Apple Original — $35 (Ref. mercado $44)\n• Cubo Apple 20W USB-C original ($18 individual · MS-16)\n• Cable Apple USB-C a Lightning 1 m ($19 individual · MS-32)\n\n✈️ Envíalo a ese amigo que carga su teléfono con un cable pelado.\n🛒 mangostore.net · WhatsApp +58 414-6470072.\n\n#iPhoneVenezuela #CargadorApple #HumorVenezuela #MangoStore"
+    },
+    {
+      "id": "studio-v4-2026-12-23-s4_09_moto_segura",
       "enabled": true,
       "date_utc": "2026-12-23",
       "cron": "30 23 * * *",
       "type": "TRIAL_REEL",
-      "graduation_strategy": "SS_PERFORMANCE",
-      "video_url": "https://mangostore.net/media/reels/humor_chat_03_laptop_lenta.mp4",
-      "cover_url": "https://mangostore.net/media/reels/humor_chat_03_laptop_lenta_cover.jpg",
-      "audio_name": "MangoStore — Laptop Lenta",
-      "caption": "Antes de botar tu laptop lenta o endeudarte en una nueva, prueba cambiar el disco viejo por un Disco Sólido 😂💻🚀\n\n✅ [MS-46] Unidad de Estado Sólido (SSD) 480 GB SATA III — $36\n✅ [MS-48] Mouse Inalámbrico Recargable Silencioso — $8\n✅ [MS-49] Kit Limpiador 7 en 1 para Teclado y Pantalla — $5\n\nVolvimos con gran variedad en computación, oficina, gamer y tecnología útil.\n✈️ Envíaselo ya a ese compañero que vive peleando con su laptop.\n🛒 Catálogo completo en mangostore.net (enlace en la biografía) · WhatsApp +58 414-6470072.\n🛵 Delivery en Maracaibo · 📦 Envíos a toda Venezuela (MRW, Zoom y Tealca).\n\n#HumorOficina #ComputacionVenezuela #SSD #Maracaibo #MangoStore"
+      "video_url": "https://mangostore.net/media/studio_v4/s4_09_moto_segura.mp4",
+      "cover_url": "https://mangostore.net/media/studio_v4/s4_09_moto_segura_cover.jpg",
+      "audio_name": "MangoStore Studio · Combo Moto Segura",
+      "caption": "Protege tu teléfono y tu moto en un solo combo económico 🏍️🔒\n\n🔥 [CB-05] Combo Moto Segura 2 en 1 — $14 (Ref. mercado $25)\n• Soporte Antivibración 6 Garras para teléfono ($6)\n• Candado de Alarma Sonora 110 dB ($10)\n\n🛒 Pídelo en mangostore.net · WhatsApp +58 414-6470072.\n🛵 Delivery Maracaibo · 📦 Envíos a toda Venezuela.\n\n#MotosVenezuela #MoterosMaracaibo #AccesoriosMoto #MangoStore",
+      "graduation_strategy": "SS_PERFORMANCE"
     },
     {
-      "id": "trial-2026-12-24-regalo-panico",
+      "id": "studio-v4-2026-12-24-s4_10_ssd_revive_laptop",
+      "enabled": true,
+      "date_utc": "2026-12-24",
+      "cron": "0 15 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/studio_v4/s4_10_ssd_revive_laptop.mp4",
+      "cover_url": "https://mangostore.net/media/studio_v4/s4_10_ssd_revive_laptop_cover.jpg",
+      "audio_name": "MangoStore Studio · Disco Sólido SSD 480 GB",
+      "caption": "El cambio más barato y efectivo para que una laptop vieja vuelva a volar 💻⚡\n\n🚀 [MS-46] Unidad de Estado Sólido (SSD) 480 GB SATA III — $36 (Ref. mercado $48)\n• Hasta 10 veces más veloz que un disco duro tradicional\n• Ideal para estudios, oficina, diseño y gaming\n\n🛒 Pídelo en mangostore.net · WhatsApp +58 414-6470072.\n🛵 Delivery Maracaibo · 📦 Envíos a toda Venezuela.\n\n#SSDVenezuela #ComputacionMaracaibo #TecnologiaVenezuela #MangoStore"
+    },
+    {
+      "id": "studio-v4-2026-12-24-s4_11_comedia_regalo",
+      "enabled": true,
+      "date_utc": "2026-12-24",
+      "cron": "30 19 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/studio_v4/s4_11_comedia_regalo.mp4",
+      "cover_url": "https://mangostore.net/media/studio_v4/s4_11_comedia_regalo_cover.jpg",
+      "audio_name": "MangoStore Studio · Regalo Astronauta Galaxia",
+      "caption": "El detalle original que sorprende a niños, parejas y amigos sin romper el presupuesto 🚀✨\n\n🌌 [MS-18] Proyector Astronauta de Galaxia con Control Remoto — $14 (Ref. mercado $20)\n• Nebulosas y estrellas láser regulables + cabeza magnética 360°\n\n🛒 Mira más de 60 regalos y gadgets desde $5 en mangostore.net · WhatsApp +58 414-6470072.\n🛵 Delivery en Maracaibo · 📦 Envíos a toda Venezuela.\n\n#RegalosVenezuela #AstronautaGalaxia #Maracaibo #MangoStore"
+    },
+    {
+      "id": "studio-v4-2026-12-24-s4_12_xbox_ps4_controles",
       "enabled": true,
       "date_utc": "2026-12-24",
       "cron": "30 23 * * *",
       "type": "TRIAL_REEL",
-      "graduation_strategy": "SS_PERFORMANCE",
-      "video_url": "https://mangostore.net/media/reels/humor_meme_03_regalo_panico.mp4",
-      "cover_url": "https://mangostore.net/media/reels/humor_meme_03_regalo_panico_cover.jpg",
-      "audio_name": "MangoStore — Regalo de Última Hora",
-      "caption": "No seas la persona que vuelve a regalar medias en el intercambio familiar 😂🎁✨\n\nMira estas ideas que encantan a todos sin romper el presupuesto:\n✅ [MS-18] Proyector Astronauta de Galaxia — $14\n✅ [MS-28] Audífonos de Diadema P9 Max Bluetooth — $14\n✅ [MS-49] Kit Limpiador 7 en 1 para Celulares y Teclados — $5\n✅ [MS-51] Mini Llavero Rastreador Anti-Pérdida — $5\n\nVolvimos con gran variedad de gadgets y tecnología para todos los bolsillos.\n✈️ Envíaselo a ese amigo que siempre resuelve a última hora.\n🛒 Mira todo el catálogo en mangostore.net (enlace en la biografía) · WhatsApp +58 414-6470072.\n🛵 Delivery en Maracaibo · 📦 Envíos a toda Venezuela (MRW, Zoom y Tealca).\n\n#RegalosVenezuela #Maracaibo #HumorNavidad #GadgetsVenezuela #MangoStore"
+      "video_url": "https://mangostore.net/media/studio_v4/s4_12_xbox_ps4_controles.mp4",
+      "cover_url": "https://mangostore.net/media/studio_v4/s4_12_xbox_ps4_controles_cover.jpg",
+      "audio_name": "MangoStore Studio · Duelo PlayStation vs Xbox",
+      "caption": "Se vale debatir en los comentarios: ¿Team PlayStation o Team Xbox? 🎮👇\n\n• [MS-54] Control Inalámbrico PS4 DualShock 4 — $22\n• [MS-55] Control Inalámbrico Xbox Series X|S (Xbox y PC) — $68\n• [MS-53] Control Inalámbrico PS5 DualSense Original — $78\n\n🛒 Todos disponibles en la sección Oficina y Gamer de mangostore.net · WhatsApp +58 414-6470072.\n🛵 Delivery en Maracaibo · 📦 Envíos a toda Venezuela.\n\n#PlayStationVsXbox #GamingVenezuela #XboxVenezuela #PS4Venezuela #MangoStore",
+      "graduation_strategy": "SS_PERFORMANCE"
     },
     {
-      "id": "trial-2026-12-25-wifi-pasillo",
+      "id": "studio-v4-2026-12-25-s4_13_lampara_solar",
+      "enabled": true,
+      "date_utc": "2026-12-25",
+      "cron": "0 15 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/studio_v4/s4_13_lampara_solar.mp4",
+      "cover_url": "https://mangostore.net/media/studio_v4/s4_13_lampara_solar_cover.jpg",
+      "audio_name": "MangoStore Studio · Reflector Solar Exterior",
+      "caption": "Ilumina tu entrada, garaje o patio sin cablear ni depender de la electricidad ☀️💡\n\n⚡ [MS-36] Reflector Solar Exterior LED con Sensor de Movimiento — $12 (Ref. mercado $19)\n• Carga solar automática de día · Encendido inteligente de noche\n• Resistente a exteriores y lluvia\n\n🛒 Pídelo en mangostore.net · WhatsApp +58 414-6470072.\n🛵 Delivery Maracaibo · 📦 Envíos a toda Venezuela.\n\n#EnergiaSolarVenezuela #SeguridadHogar #Maracaibo #MangoStore"
+    },
+    {
+      "id": "studio-v4-2026-12-25-s4_14_comedia_wifi",
+      "enabled": true,
+      "date_utc": "2026-12-25",
+      "cron": "30 19 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/studio_v4/s4_14_comedia_wifi.mp4",
+      "cover_url": "https://mangostore.net/media/studio_v4/s4_14_comedia_wifi_cover.jpg",
+      "audio_name": "MangoStore Studio · Comedia Router Wi-Fi 6",
+      "caption": "Pagas fibra óptica veloz pero en el cuarto no carga ni un audio 😂📶\n\n🚀 [MS-24] Router Wi-Fi 6 Doble Banda Gigabit (4 Antenas) — $36 (Ref. mercado $48)\n• Compatible con Airtek, NetUno, Inter, Thundernet y cualquier fibra\n• Cobertura firme para jugar, trabajar y ver 4K sin cortes\n\n✈️ Mándaselo al que tiene que salir al pasillo a agarrar señal.\n🛒 mangostore.net · WhatsApp +58 414-6470072.\n\n#FibraOpticaVenezuela #WiFi6 #Maracaibo #HumorVenezuela #MangoStore"
+    },
+    {
+      "id": "studio-v4-2026-12-25-s4_15_creador_contenido",
       "enabled": true,
       "date_utc": "2026-12-25",
       "cron": "30 23 * * *",
       "type": "TRIAL_REEL",
-      "graduation_strategy": "SS_PERFORMANCE",
-      "video_url": "https://mangostore.net/media/reels/humor_chat_04_wifi_pasillo.mp4",
-      "cover_url": "https://mangostore.net/media/reels/humor_chat_04_wifi_pasillo_cover.jpg",
-      "audio_name": "MangoStore — Wi-Fi en el Pasillo",
-      "caption": "Pagas fibra óptica rápida pero el router viejo no pasa ni la primera pared de la casa 😂📶🏠\n\nExprime tu internet en cada cuarto:\n✅ [MS-24] Router Wi-Fi 6 Doble Banda Gigabit (4 Antenas) — $36\n✅ [MS-13] Mini UPS para Fibra Óptica (hasta 8 horas sin luz) — $21\n✅ [MS-01] Amazon Fire TV Stick 4K — $38\n\nVolvimos con gran variedad en internet, streaming, energía y tecnología útil.\n✈️ Envíaselo ya al grupo de tu casa para que dejen de hacer fila en el pasillo.\n🛒 Pídelo en mangostore.net (enlace en la biografía) · WhatsApp +58 414-6470072.\n🛵 Delivery en Maracaibo · 📦 Envíos a toda Venezuela (MRW, Zoom y Tealca).\n\n#InternetVenezuela #FibraOptica #HumorVenezuela #Maracaibo #MangoStore"
-    },
-    {
-      "id": "reel-2026-12-21-duet-ps5",
-      "enabled": false,
-      "date_utc": "2026-12-21",
-      "cron": "30 19 * * *",
-      "type": "REEL",
-      "video_url": "https://mangostore.net/media/duets/duet_02_ps5_oficina.mp4",
-      "cover_url": "https://mangostore.net/media/duets/duet_02_ps5_oficina_cover.jpg",
-      "audio_name": "MangoStore · Zona Gaming 2 Voces",
-      "caption": "La excusa oficial del año: «Es una inversión de oficina» 😂🎮✨\n\nEstrenamos nuestra NUEVA ZONA GAMING en mangostore.net:\n🎮 [MS-53] Control Inalámbrico PS5 DualSense Original — $78\n🎮 [MS-55] Control Inalámbrico Xbox Series X|S — $68\n🎮 [MS-54] Control Inalámbrico PS4 DualShock 4 — $22\n🔥 [CB-07] Combo Setup Gamer RGB 3 en 1 (Teclado + Mouse + Audífonos + Mousepad XL) — $39\n\n✈️ Mándaselo al gamer de tu casa o a tu pareja como indirecta directa.\n🛒 Pide en 30 segundos en mangostore.net · WhatsApp +58 414-6470072.\n🛵 Delivery en Maracaibo · 📦 Envíos a toda Venezuela.\n\n#PS5Venezuela #GamingMaracaibo #SetupGamer #HumorPareja #MangoStore #Venezuela"
-    },
-    {
-      "id": "reel-2026-12-22-duet-alexa",
-      "enabled": false,
-      "date_utc": "2026-12-22",
-      "cron": "30 19 * * *",
-      "type": "REEL",
-      "video_url": "https://mangostore.net/media/duets/duet_03_alexa_luz.mp4",
-      "cover_url": "https://mangostore.net/media/duets/duet_03_alexa_luz_cover.jpg",
-      "audio_name": "MangoStore · Humor Casa Smart",
-      "caption": "Por fin alguien en casa que hace caso a la primera 😂🔊💡\n\n✨ [CB-01] Combo Casa Smart Alexa — $45 (Ref. mercado $68)\n• Amazon Echo Pop con asistente Alexa en español ($39 individual)\n• Bombillo Inteligente Wi-Fi RGB de 16 millones de colores ($8 individual)\n• Enciende, apaga y cambia el ambiente sin pararte de la cama\n\n✈️ Envíale este Reel a esa persona que siempre deja las luces prendidas.\n🛒 Arma tu pedido en mangostore.net · WhatsApp +58 414-6470072.\n🛵 Delivery en Maracaibo · 📦 Envíos a toda Venezuela (MRW, Zoom y Tealca).\n\n#AlexaVenezuela #CasaInteligente #HumorVenezuela #Maracaibo #MangoStore"
-    },
-    {
-      "id": "reel-2026-12-23-duet-apagon",
-      "enabled": false,
-      "date_utc": "2026-12-23",
-      "cron": "30 19 * * *",
-      "type": "REEL",
-      "video_url": "https://mangostore.net/media/duets/duet_04_apagon_vecino.mp4",
-      "cover_url": "https://mangostore.net/media/duets/duet_04_apagon_vecino_cover.jpg",
-      "audio_name": "MangoStore · Humor Anti-Apagón",
-      "caption": "Siempre hay un vecino en el grupo que ni se entera de que se fue la luz 😂⚡🌀\n\n🔋 [CB-04] Combo Anti-Apagón Pro — $30 (Ref. mercado $45)\n• Mini UPS para módem y router de fibra óptica (hasta 8 horas de internet continuo)\n• Mini Ventilador Turbo recargable de alto flujo\n• Cero cortes en tus llamadas, pagos o series cuando falla la electricidad\n\n✈️ Pásalo YA al grupo de tu edificio o familia.\n🛒 Pídelo en mangostore.net · WhatsApp +58 414-6470072.\n🛵 Delivery en Maracaibo · 📦 Envíos a toda Venezuela (MRW, Zoom y Tealca).\n\n#MiniUPSVenezuela #ApagonesVenezuela #Maracaibo #HumorMaracaibo #MangoStore"
+      "video_url": "https://mangostore.net/media/studio_v4/s4_15_creador_contenido.mp4",
+      "cover_url": "https://mangostore.net/media/studio_v4/s4_15_creador_contenido_cover.jpg",
+      "audio_name": "MangoStore Studio · Combo Creador de Contenido",
+      "caption": "Luz pareja + audio nítido = videos que sí venden 🎬🎙️✨\n\n🔥 [CB-06] Combo Creador de Contenido — $24 (Ref. mercado $42)\n• Aro de Luz LED 26 cm con trípode y soporte de teléfono ($14)\n• Kit de 2 Micrófonos Inalámbricos solapa con estuche de carga ($13)\n\n🛒 Pídelo en mangostore.net · WhatsApp +58 414-6470072.\n🛵 Delivery Maracaibo · 📦 Envíos a toda Venezuela.\n\n#EmprendedoresVenezuela #CreadoresDeContenido #Maracaibo #MangoStore",
+      "graduation_strategy": "SS_PERFORMANCE"
     }
   ]
 }
