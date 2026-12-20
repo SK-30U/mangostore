@@ -688,7 +688,7 @@ function renderCartUI() {
 
   const list = document.getElementById("cartItemsList");
   if (entries.length === 0) {
-    list.innerHTML = `<div class="cart-empty">Tu carrito está vacío. Agrega un combo o elige cualquiera de los 21 productos del catálogo.</div>`;
+    list.innerHTML = `<div class="cart-empty">Tu carrito está vacío. Agrega un combo o elige cualquiera de los artículos de nuestro amplio catálogo.</div>`;
   } else {
     list.innerHTML = entries
       .map(
@@ -718,7 +718,37 @@ function renderCartUI() {
       : "Consultar disponibilidad por WhatsApp";
 }
 
+function updateDynamicCounters() {
+  const total = PRODUCTS.length;
+  const navLink = document.getElementById("navCatalogLink");
+  if (navLink) navLink.textContent = `Catálogo (${total})`;
+  const kicker = document.getElementById("catalogKicker");
+  if (kicker) kicker.textContent = `Catálogo en Expansión · ${total} Artículos con Código SKU`;
+  const combosTitle = document.getElementById("combosTitle");
+  if (combosTitle && COMBOS.length > 0) {
+    const minPrice = Math.min(...COMBOS.map((c) => Number(c.price) || 999));
+    combosTitle.textContent = `${COMBOS.length} Combos Oficiales desde $${minPrice}`;
+  }
+  const labels = {
+    all: "Todos",
+    "tablets-tv": "Tablets y TV",
+    "alexa-smart": "Alexa y Smart",
+    "audio-relojes": "Audio y Relojes",
+    "luz-apagones": "Luz y Carga",
+    "carros-motos": "Carros y Motos",
+    "oficina-gamer": "Oficina y Gamer",
+    "gadgets-regalos": "Gadgets y Regalos",
+  };
+  document.querySelectorAll("#filterTabs .filter-tab").forEach((tab) => {
+    const slug = tab.dataset.cat;
+    const base = labels[slug] || tab.textContent.replace(/\s*\(\d+\)$/, "");
+    const cnt = slug === "all" ? total : PRODUCTS.filter((p) => p.category === slug).length;
+    tab.textContent = `${base} (${cnt})`;
+  });
+}
+
 function renderAll() {
+  updateDynamicCounters();
   renderHeroShowcase();
   renderCombos();
   renderProducts();
@@ -738,8 +768,9 @@ function closeDrawer() {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  renderAll();
-  loadExternalCatalog();
+  loadExternalCatalog().then((loaded) => {
+    if (!loaded) renderAll();
+  });
 
   document.body.addEventListener("click", (e) => {
     const btn = e.target.closest("[data-action]");

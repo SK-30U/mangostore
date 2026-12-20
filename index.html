@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>MangoStore | Catálogo Virtual de Tecnología en Venezuela</title>
-  <meta name="description" content="Tienda virtual de Alexa, tablets, audio, energía anti-apagón y gadgets prácticos desde $7. Delivery en Maracaibo y envíos a toda Venezuela." />
+  <meta name="description" content="Tienda virtual con más de 50 productos en tecnología, Alexa, tablets, audio, energía anti-apagón, carros, motos y gadgets desde $5. Delivery en Maracaibo y envíos a toda Venezuela." />
   <link rel="canonical" href="https://mangostore.net/" />
   <link rel="icon" type="image/png" href="assets/mango_isotipo_color.png" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://mangostore.net/" />
   <meta property="og:title" content="MangoStore | Tecnología Útil a Precios Directos en Venezuela" />
-  <meta property="og:description" content="Fire TV 4K, Tablets con garantía, Alexa, cargadores Apple y equipos anti-apagón desde $7. Delivery en Maracaibo y envíos a toda Venezuela." />
+  <meta property="og:description" content="Más de 50 artículos: Fire TV 4K, Tablets, Alexa, cargadores Apple, equipos anti-apagón, carros, motos y gamer desde $5. Delivery en Maracaibo y envíos a toda Venezuela." />
   <meta property="og:image" content="https://mangostore.net/assets/mango_horizontal_dark.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -24,7 +24,7 @@
       <span class="top-strip__dot" aria-hidden="true">•</span>
       <span>Delivery en Maracaibo</span>
       <span class="top-strip__dot top-strip__extra" aria-hidden="true">•</span>
-      <span class="top-strip__extra">Divisas o Bolívares · Precios desde $7</span>
+      <span class="top-strip__extra">Divisas o Bolívares · Precios desde $5</span>
     </div>
   </div>
 
@@ -36,7 +36,7 @@
 
       <nav class="header-nav" aria-label="Navegación principal">
         <a href="#combos">Combos</a>
-        <a href="#catalogo">Catálogo (21)</a>
+        <a id="navCatalogLink" href="#catalogo">Catálogo (52)</a>
         <a href="#como-comprar">Cómo comprar</a>
       </nav>
 
@@ -59,11 +59,11 @@
             Tecnología útil a <span>precios directos</span> en Venezuela
           </h1>
           <p class="hero__subtitle">
-            Fire TV 4K, Tablets con garantía, Alexa, cargadores Apple originales y equipos anti-apagón por debajo del detal tradicional. Pagas en divisas o bolívares a tasa del día con delivery en Maracaibo y envíos a todo el país.
+            Gran variedad en Fire TV 4K, Tablets con garantía, Alexa, carga Apple original, equipos anti-apagón, accesorios para carros, motos y oficina desde $5. Pagas en divisas o bolívares a tasa del día con delivery en Maracaibo y envíos a todo el país.
           </p>
           <div class="hero__cta-row">
-            <a class="btn btn--primary" href="#catalogo">Explorar 21 Productos</a>
-            <a class="btn btn--secondary" href="#combos">Ver Combos desde $25</a>
+            <a id="heroCatalogCta" class="btn btn--primary" href="#catalogo">Explorar Catálogo Completo</a>
+            <a class="btn btn--secondary" href="#combos">Ver Combos desde $14</a>
           </div>
         </div>
 
@@ -81,7 +81,7 @@
       <div class="container">
         <div class="section-head">
           <span class="section-kicker">Más valor por tu envío</span>
-          <h2 class="section-title">4 Combos Oficiales desde $25</h2>
+          <h2 id="combosTitle" class="section-title">Combos Oficiales desde $14</h2>
           <p class="section-lead">
             Combinaciones armadas para ahorrar en la compra y aprovechar al máximo el delivery en Maracaibo o tu encomienda nacional.
           </p>
@@ -93,21 +93,23 @@
     <section id="catalogo" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="section-kicker">Catálogo Completo · 21 Artículos con Código SKU</span>
-          <h2 class="section-title">Tablets, Streaming 4K, Alexa, Audio y Energía</h2>
+          <span id="catalogKicker" class="section-kicker">Amplio Catálogo · Artículos con Código SKU</span>
+          <h2 class="section-title">Streaming 4K, Alexa, Audio, Energía, Carros, Motos y Gamer</h2>
           <p class="section-lead">
-            Filtra por categoría, ordena por precio y arma tu pedido personalizado desde $7 hasta $104.
+            Filtra por categoría, busca por nombre o código y arma tu pedido desde $5 con envío a toda Venezuela.
           </p>
         </div>
 
         <div class="catalog-controls">
           <div id="filterTabs" class="filter-tabs" role="tablist" aria-label="Categorías de productos">
-            <button type="button" class="filter-tab is-active" data-cat="all">Todos (21)</button>
-            <button type="button" class="filter-tab" data-cat="tablets-tv">Tablets y TV (5)</button>
-            <button type="button" class="filter-tab" data-cat="alexa-smart">Alexa y Smart (4)</button>
-            <button type="button" class="filter-tab" data-cat="audio-relojes">Audio y Relojes (4)</button>
-            <button type="button" class="filter-tab" data-cat="luz-apagones">Luz y Carga (4)</button>
-            <button type="button" class="filter-tab" data-cat="gadgets-regalos">Gadgets y Regalos (4)</button>
+            <button type="button" class="filter-tab is-active" data-cat="all">Todos</button>
+            <button type="button" class="filter-tab" data-cat="tablets-tv">Tablets y TV</button>
+            <button type="button" class="filter-tab" data-cat="alexa-smart">Alexa y Smart</button>
+            <button type="button" class="filter-tab" data-cat="audio-relojes">Audio y Relojes</button>
+            <button type="button" class="filter-tab" data-cat="luz-apagones">Luz y Carga</button>
+            <button type="button" class="filter-tab" data-cat="carros-motos">Carros y Motos</button>
+            <button type="button" class="filter-tab" data-cat="oficina-gamer">Oficina y Gamer</button>
+            <button type="button" class="filter-tab" data-cat="gadgets-regalos">Gadgets y Regalos</button>
           </div>
 
           <div class="catalog-tools">
@@ -116,7 +118,7 @@
                 <circle cx="11" cy="11" r="8"></circle>
                 <path d="m21 21-4.3-4.3"></path>
               </svg>
-              <input id="searchInput" type="search" placeholder="Buscar Alexa, tablet, UPS, reloj..." aria-label="Buscar producto" />
+              <input id="searchInput" type="search" placeholder="Buscar Alexa, moto, SSD, UPS, cargador..." aria-label="Buscar producto" />
             </div>
 
             <select id="sortSelect" class="sort-select" aria-label="Ordenar productos">

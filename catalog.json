@@ -1,6 +1,6 @@
 {
-  "schemaVersion": "1.1.0",
-  "generatedAt": "2026-12-20T19:01:00.575Z",
+  "schemaVersion": "1.2.0",
+  "generatedAt": "2026-12-20T20:14:45Z",
   "catalogUrl": "https://mangostore.net/",
   "whatsappNumber": "584146470072",
   "heroSpotlight": [
@@ -111,6 +111,46 @@
         "Mini UPS fibra óptica (hasta 8 horas)",
         "Mini Ventilador Turbo recargable",
         "Internet activo y aire fresco sin luz ($32 → $30)"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "combo-moto",
+      "sku": "CB-05",
+      "name": "Combo Moto Segura 2 en 1",
+      "badge": "Favorito Motos",
+      "badgeType": "orange",
+      "price": 14,
+      "oldPrice": 25,
+      "featured": false,
+      "images": [
+        "assets/products/prod_soporte_moto.webp",
+        "assets/products/prod_candado_alarma.webp"
+      ],
+      "items": [
+        "Soporte Antivibración 6 Garras para Moto ($6)",
+        "Candado de Alarma Sonora 110 dB ($10)",
+        "Protege tu celular y tu moto en un solo combo ($16 → $14)"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "combo-creador",
+      "sku": "CB-06",
+      "name": "Combo Creador de Contenido",
+      "badge": "Ahorro Real",
+      "badgeType": "green",
+      "price": 24,
+      "oldPrice": 42,
+      "featured": false,
+      "images": [
+        "assets/products/prod_aro_luz_26cm.webp",
+        "assets/products/prod_microfono_inalambrico.webp"
+      ],
+      "items": [
+        "Aro de Luz LED 26 cm con Trípode ($14)",
+        "Micrófonos Inalámbricos Solapa Dual ($13)",
+        "Graba Reels, clases y ventas con audio e imagen pro ($27 → $24)"
       ],
       "inStock": true
     }
@@ -449,6 +489,502 @@
       "points": [
         "Compatible con botellones estándar de 20 litros",
         "Batería recargable y tubo de acero inoxidable"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-roku-4k",
+      "sku": "MS-22",
+      "name": "Roku Express 4K+ Streaming con Control por Voz",
+      "category": "tablets-tv",
+      "categoryLabel": "Tablets y TV",
+      "price": 39,
+      "marketPrice": 52,
+      "image": "assets/products/prod_roku_4k.webp",
+      "summary": "Reproductor streaming 4K HDR ultrarrápido con control remoto por voz y botón de encendido para el televisor.",
+      "points": [
+        "Compatible con Netflix, YouTube, Disney+, Max, Magis y más",
+        "Interfaz sencilla y fluida ideal para toda la familia"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-fire-tv-max",
+      "sku": "MS-23",
+      "name": "Amazon Fire TV Stick 4K Max (Wi-Fi 6E · 16 GB)",
+      "category": "tablets-tv",
+      "categoryLabel": "Tablets y TV",
+      "price": 54,
+      "marketPrice": 69,
+      "image": "assets/products/prod_fire_tv_max.webp",
+      "summary": "La versión más potente de Fire TV: doble almacenamiento (16 GB), Wi-Fi 6E y control por voz Alexa Enhanced.",
+      "points": [
+        "Doble espacio para aplicaciones y apertura instantánea en 4K",
+        "Control remoto Alexa con botones de volumen y encendido de TV"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-router-wifi6",
+      "sku": "MS-24",
+      "name": "Router Wi-Fi 6 Doble Banda Gigabit (4 Antenas)",
+      "category": "tablets-tv",
+      "categoryLabel": "Tablets y TV",
+      "price": 36,
+      "marketPrice": 48,
+      "image": "assets/products/prod_router_wifi6.webp",
+      "summary": "Exprime al máximo tu internet de fibra óptica con cobertura estable en cuartos y salas sin cortes.",
+      "points": [
+        "Doble banda 2,4 GHz y 5 GHz para ver 4K y jugar sin lag",
+        "Compatible con fibra óptica (Airtek, NetUno, Inter, Thundernet)"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-camara-ext-wifi",
+      "sku": "MS-25",
+      "name": "Cámara de Seguridad Wi-Fi Exterior Giratoria Full HD",
+      "category": "alexa-smart",
+      "categoryLabel": "Alexa y Smart",
+      "price": 28,
+      "marketPrice": 40,
+      "image": "assets/products/prod_camara_ext_wifi.webp",
+      "summary": "Vigila tu frente, garaje o negocio desde el celular con giro 360°, resistencia a lluvia y visión nocturna a color.",
+      "points": [
+        "Alertas de movimiento en vivo y audio bidireccional desde la app",
+        "Doble antena externa para mejor alcance Wi-Fi en exteriores"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-cinta-led-rgb",
+      "sku": "MS-26",
+      "name": "Cinta de Luces LED RGB 5 Metros (Control y App)",
+      "category": "alexa-smart",
+      "categoryLabel": "Alexa y Smart",
+      "price": 9,
+      "marketPrice": 15,
+      "image": "assets/products/prod_cinta_led_rgb.webp",
+      "summary": "Transforma habitaciones, televisores o escritorios gamer con millones de colores y modos rítmicos.",
+      "points": [
+        "Rollo autoadhesivo de 5 metros con fuente de poder y control",
+        "Instalación en 5 minutos sin herramientas"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-enchufe-smart",
+      "sku": "MS-27",
+      "name": "Enchufe Inteligente Wi-Fi (Compatible con Alexa)",
+      "category": "alexa-smart",
+      "categoryLabel": "Alexa y Smart",
+      "price": 11,
+      "marketPrice": 17,
+      "image": "assets/products/prod_enchufe_smart.webp",
+      "summary": "Enciende o apaga ventiladores, lámparas o cafeteras desde tu celular o con tu voz usando Alexa.",
+      "points": [
+        "Programa horarios automáticos de encendido y apagado",
+        "Toma americana estándar 110V lista para conectar"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-audifonos-p9max",
+      "sku": "MS-28",
+      "name": "Audífonos de Diadema P9 Max Bluetooth",
+      "category": "audio-relojes",
+      "categoryLabel": "Audio y Relojes",
+      "price": 14,
+      "marketPrice": 20,
+      "image": "assets/products/prod_audifonos_p9max.webp",
+      "summary": "Diseño moderno de diadema acolchada con bajos potentes, micrófono para llamadas y ranura MicroSD.",
+      "points": [
+        "Comodidad para estudio, gimnasio, oficina o viajes",
+        "Hasta $6 menos que en tiendas locales de Maracaibo ($20)"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-karaoke-dual",
+      "sku": "MS-29",
+      "name": "Kit Micrófonos Inalámbricos Karaoke Dual",
+      "category": "audio-relojes",
+      "categoryLabel": "Audio y Relojes",
+      "price": 19,
+      "marketPrice": 28,
+      "image": "assets/products/prod_karaoke_dual.webp",
+      "summary": "Dos micrófonos inalámbricos recargables con mini receptor directo para tu corneta: arma el karaoke sin cables.",
+      "points": [
+        "Cero enredos: enchufa el receptor y canta en segundos",
+        "Éxito en fiestas familiares, reuniones y animación"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-audifonos-openear",
+      "sku": "MS-30",
+      "name": "Audífonos Deportivos Bluetooth Open-Ear",
+      "category": "audio-relojes",
+      "categoryLabel": "Audio y Relojes",
+      "price": 13,
+      "marketPrice": 18,
+      "image": "assets/products/prod_audifonos_openear.webp",
+      "summary": "Sujeción ergonómica anti-caídas resistentes al sudor con estuche de carga portátil para correr o entrenar.",
+      "points": [
+        "No se caen al correr ni te aíslan del tráfico en la calle",
+        "Bluetooth 5.3 estable con manos libres integrado"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-aro-luz-26cm",
+      "sku": "MS-31",
+      "name": "Aro de Luz LED 26 cm con Trípode y Soporte",
+      "category": "audio-relojes",
+      "categoryLabel": "Audio y Relojes",
+      "price": 14,
+      "marketPrice": 22,
+      "image": "assets/products/prod_aro_luz_26cm.webp",
+      "summary": "Iluminación profesional regulable en 3 tonos (cálida, neutra y fría) para Reels, videollamadas y maquillaje.",
+      "points": [
+        "Incluye soporte flexible central para cualquier teléfono",
+        "Alimentación USB compatible con cargador o Power Bank"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-cable-apple",
+      "sku": "MS-32",
+      "name": "Cable Apple USB-C a Lightning 1 m Original",
+      "category": "luz-apagones",
+      "categoryLabel": "Luz y Apagones",
+      "price": 19,
+      "marketPrice": 25,
+      "image": "assets/products/prod_apple_cable_solo.webp",
+      "summary": "Cable original Apple de carga rápida y transferencia de datos estable que protege la batería de tu iPhone.",
+      "points": [
+        "Compatible con cargadores rápidos USB-C 20W y 35W",
+        "Ahorra combinándolo con el Cubo Apple 20W en el Combo CB-03 ($35)"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-apple-35w-dual",
+      "sku": "MS-33",
+      "name": "Cargador Apple 35W Doble Puerto USB-C Original",
+      "category": "luz-apagones",
+      "categoryLabel": "Luz y Apagones",
+      "price": 34,
+      "marketPrice": 45,
+      "image": "assets/products/prod_apple_35w_dual_solo.webp",
+      "summary": "Adaptador compacto original Apple con 2 puertos USB-C simultáneos para cargar iPhone + iPad o MacBook Air.",
+      "points": [
+        "Carga dos equipos Apple a la vez con voltaje certificado",
+        "Clavijas plegables ultracompactas (solo cubo adaptador)"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-powerbank-magsafe",
+      "sku": "MS-34",
+      "name": "Power Bank Magnética MagSafe 10.000 mAh",
+      "category": "luz-apagones",
+      "categoryLabel": "Luz y Apagones",
+      "price": 22,
+      "marketPrice": 32,
+      "image": "assets/products/prod_powerbank_magsafe.webp",
+      "summary": "Se adhiere imantada a la espalda de tu iPhone para recargar sin cables mientras caminas o trabajas.",
+      "points": [
+        "Carga inalámbrica magnética + puerto USB-C carga rápida",
+        "Compacta y liviana para el bolsillo o cartera"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-lampara-emergencia",
+      "sku": "MS-35",
+      "name": "Lámpara LED de Emergencia 30W Recargable USB-C",
+      "category": "luz-apagones",
+      "categoryLabel": "Luz y Apagones",
+      "price": 9,
+      "marketPrice": 13,
+      "image": "assets/products/prod_lampara_emergencia_30w.webp",
+      "summary": "Ilumina habitaciones completas cuando se va la luz con gancho colgante y carga directa USB-C.",
+      "points": [
+        "Batería recargable de larga duración y múltiples niveles de brillo",
+        "Ideal para apagones, pasillos, cocina y acampar"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-reflector-solar",
+      "sku": "MS-36",
+      "name": "Reflector Solar Exterior LED con Sensor de Movimiento",
+      "category": "luz-apagones",
+      "categoryLabel": "Luz y Apagones",
+      "price": 12,
+      "marketPrice": 19,
+      "image": "assets/products/prod_reflector_solar.webp",
+      "summary": "Se carga todo el día con el sol de Maracaibo y enciende automático al detectar movimiento, incluso sin luz.",
+      "points": [
+        "Cero cables eléctricos y resistente a sol y lluvia",
+        "Seguridad automática para frentes, patios y garajes"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-regleta-usb",
+      "sku": "MS-37",
+      "name": "Regleta Protectora de Voltaje 6 Tomas + 4 USB",
+      "category": "luz-apagones",
+      "categoryLabel": "Luz y Apagones",
+      "price": 10,
+      "marketPrice": 16,
+      "image": "assets/products/prod_regleta_usb.webp",
+      "summary": "Conecta hasta 10 equipos a la vez (6 tomas + 3 USB-A + 1 USB-C) con protección contra picos y bajones.",
+      "points": [
+        "Interruptor de seguridad contra sobrecargas",
+        "Ahorra cargadores cargando celulares directo en sus puertos USB"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-inversor-200w",
+      "sku": "MS-38",
+      "name": "Inversor de Corriente 200W para Carro (Starlink y Laptop)",
+      "category": "carros-motos",
+      "categoryLabel": "Carros y Motos",
+      "price": 26,
+      "marketPrice": 38,
+      "image": "assets/products/prod_inversor_200w.webp",
+      "summary": "Convierte el encendedor 12V de tu carro en 2 tomas 110V + puertos USB rápidos para Starlink Mini, laptops o routers.",
+      "points": [
+        "Indispensable para trabajar en ruta o emergencias de luz",
+        "Protección contra sobrecalentamiento y sobrecarga"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-aspiradora-portatil",
+      "sku": "MS-39",
+      "name": "Aspiradora Inalámbrica Portátil 2 en 1 (Carro y Casa)",
+      "category": "carros-motos",
+      "categoryLabel": "Carros y Motos",
+      "price": 15,
+      "marketPrice": 24,
+      "image": "assets/products/prod_aspiradora_portatil.webp",
+      "summary": "Limpia asientos del carro, alfombras, escritorios y rincones sin cables con boquillas intercambiables y filtro lavable.",
+      "points": [
+        "Compacta para guardar en la guantera y recargable por USB",
+        "Incluye boquilla fina y cepillo para polvo y migas"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-hidrojet-portatil",
+      "sku": "MS-40",
+      "name": "Hidrojet Portátil Inalámbrico Recargable (Con Espumero)",
+      "category": "carros-motos",
+      "categoryLabel": "Carros y Motos",
+      "price": 32,
+      "marketPrice": 42,
+      "image": "assets/products/prod_hidrojet_portatil.webp",
+      "summary": "Lava tu carro, moto, patio o aire acondicionado sacando agua de un simple tobo — sin electricidad ni autolavados caros.",
+      "points": [
+        "Incluye batería recargable, manguera con filtro y botella espumera",
+        "Se paga solo en 2 lavadas de carro en Maracaibo"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-transmisor-fm",
+      "sku": "MS-41",
+      "name": "Transmisor FM Bluetooth para Carro + Carga Rápida",
+      "category": "carros-motos",
+      "categoryLabel": "Carros y Motos",
+      "price": 8,
+      "marketPrice": 12,
+      "image": "assets/products/prod_transmisor_fm.webp",
+      "summary": "Pon Spotify y llamadas manos libres por Bluetooth en cualquier radio de carro mientras cargas dos teléfonos.",
+      "points": [
+        "Pantalla LED de frecuencia + puerto USB-A y USB-C carga rápida",
+        "Se conecta directo al encendedor en 10 segundos"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-soporte-moto",
+      "sku": "MS-42",
+      "name": "Soporte Antivibración 6 Garras para Moto y Bicicleta",
+      "category": "carros-motos",
+      "categoryLabel": "Carros y Motos",
+      "price": 6,
+      "marketPrice": 10,
+      "image": "assets/products/prod_soporte_moto.webp",
+      "summary": "Agarre mecánico de 6 garras con gomas protectoras que asegura tu teléfono en huecos, lluvia y deliveries.",
+      "points": [
+        "Ajuste universal para cualquier tamaño de celular",
+        "Ideal para motorizados, delivery y ciclistas"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-intercom-moto",
+      "sku": "MS-43",
+      "name": "Intercomunicador Bluetooth para Casco de Moto",
+      "category": "carros-motos",
+      "categoryLabel": "Carros y Motos",
+      "price": 17,
+      "marketPrice": 24,
+      "image": "assets/products/prod_intercom_moto.webp",
+      "summary": "Escucha música, GPS y responde llamadas sin soltar el manubrio ni quitarte el casco, con reducción de viento.",
+      "points": [
+        "Instalación sencilla con parlantes delgados dentro del casco",
+        "Batería de larga duración resistente a salpicaduras"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-candado-alarma",
+      "sku": "MS-44",
+      "name": "Candado de Alarma Sonora 110 dB (Moto y Portón)",
+      "category": "carros-motos",
+      "categoryLabel": "Carros y Motos",
+      "price": 10,
+      "marketPrice": 15,
+      "image": "assets/products/prod_candado_alarma.webp",
+      "summary": "Acero endurecido con sensor de vibración: dispara una sirena ensordecedora de 110 dB al primer intento de robo.",
+      "points": [
+        "Funciona en modo normal o modo alarma activa con doble llave",
+        "Perfecto para motos, bicicletas, santamarías y rejas"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-combo-gamer-rgb",
+      "sku": "MS-45",
+      "name": "Combo Teclado + Mouse Gamer RGB Iluminado",
+      "category": "oficina-gamer",
+      "categoryLabel": "Oficina y Gamer",
+      "price": 17,
+      "marketPrice": 25,
+      "image": "assets/products/prod_combo_gamer_rgb.webp",
+      "summary": "Renueva tu escritorio con teclado retroiluminado arcoíris y mouse óptico gamer listos para conectar por USB.",
+      "points": [
+        "Compatible con PC, laptops y consolas sin instalar programas",
+        "Diseño ergonómico ideal para jugar, estudiar o trabajar de noche"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-ssd-480gb",
+      "sku": "MS-46",
+      "name": "Unidad de Estado Sólido (SSD) 480 GB SATA III",
+      "category": "oficina-gamer",
+      "categoryLabel": "Oficina y Gamer",
+      "price": 36,
+      "marketPrice": 48,
+      "image": "assets/products/prod_ssd_480gb.webp",
+      "summary": "Revive tu laptop o computadora lenta: enciende Windows hasta 10 veces más rápido que un disco mecánico viejo.",
+      "points": [
+        "480 GB de espacio rápido, silencioso y resistente a golpes",
+        "Compatible con casi cualquier laptop o PC de escritorio (SATA 2,5\")"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-microsd-128gb",
+      "sku": "MS-47",
+      "name": "Memoria MicroSD 128 GB Clase 10 (Con Adaptador)",
+      "category": "oficina-gamer",
+      "categoryLabel": "Oficina y Gamer",
+      "price": 11,
+      "marketPrice": 16,
+      "image": "assets/products/prod_microsd_128gb.webp",
+      "summary": "Amplía la memoria de tu celular, tablet, cámara de seguridad Wi-Fi o consola con velocidad Clase 10.",
+      "points": [
+        "Incluye adaptador SD para laptops y cámaras fotográficas",
+        "Perfecta para grabar video continuo en tu Cámara Bombillo 360°"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-mouse-inalambrico",
+      "sku": "MS-48",
+      "name": "Mouse Inalámbrico Ergonómico Recargable Silencioso",
+      "category": "oficina-gamer",
+      "categoryLabel": "Oficina y Gamer",
+      "price": 8,
+      "marketPrice": 13,
+      "image": "assets/products/prod_mouse_inalambrico.webp",
+      "summary": "Olvídate de comprar pilas: diseño delgado con clic silencioso, batería recargable y mini receptor USB.",
+      "points": [
+        "Ideal para oficina, universidad, viajes y teletrabajo",
+        "Se carga rápido y funciona en Windows, Mac y tablets"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-kit-limpiador-7en1",
+      "sku": "MS-49",
+      "name": "Kit Limpiador 7 en 1 para Teclado, Audífonos y Pantalla",
+      "category": "oficina-gamer",
+      "categoryLabel": "Oficina y Gamer",
+      "price": 5,
+      "marketPrice": 8,
+      "image": "assets/products/prod_kit_limpiador_7en1.webp",
+      "summary": "Estuche compacto con cepillo retráctil, lápiz limpiador para audífonos, spray, microfibra y extractor de teclas.",
+      "points": [
+        "Precio imán de $5 ideal para completar tu pedido o regalar",
+        "Deja como nuevos celulares, AirPods, laptops y teclados"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-selfie-tripode",
+      "sku": "MS-50",
+      "name": "Selfie Stick Trípode Bluetooth con Control Remoto",
+      "category": "gadgets-regalos",
+      "categoryLabel": "Gadgets y Regalos",
+      "price": 9,
+      "marketPrice": 15,
+      "image": "assets/products/prod_selfie_tripode.webp",
+      "summary": "Palo selfie extensible que se convierte en trípode estable con disparador Bluetooth desmontable para fotos y videos.",
+      "points": [
+        "Cabe plegado en cualquier bolso para viajes, paseos y Reels",
+        "Top viral de Maracaibo (+32K vistas en competencia local)"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-llavero-gps",
+      "sku": "MS-51",
+      "name": "Mini Llavero Rastreador Bluetooth Anti-Pérdida",
+      "category": "gadgets-regalos",
+      "categoryLabel": "Gadgets y Regalos",
+      "price": 5,
+      "marketPrice": 8,
+      "image": "assets/products/prod_llavero_gps.webp",
+      "summary": "Haz sonar tus llaves, cartera, bolso o collar de tu mascota desde el celular en segundos.",
+      "points": [
+        "Precio imán de $5 — compra de impulso perfecta para todos",
+        "También sirve como disparador remoto para fotos"
+      ],
+      "inStock": true
+    },
+    {
+      "id": "prod-masajeador-cuello",
+      "sku": "MS-52",
+      "name": "Masajeador Eléctrico de Cuello y Hombros con Calor USB-C",
+      "category": "gadgets-regalos",
+      "categoryLabel": "Gadgets y Regalos",
+      "price": 22,
+      "marketPrice": 32,
+      "image": "assets/products/prod_masajeador_cuello.webp",
+      "summary": "Alivia la tensión del cuello, espalda y hombros con nodos giratorios shiatsu y calor relajante sin cables.",
+      "points": [
+        "Batería recargable USB-C y 3 niveles de intensidad",
+        "Regalo estrella para papás, oficina y descanso en casa"
       ],
       "inStock": true
     }
