@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>MangoStore | Catálogo Virtual de Tecnología en Venezuela</title>
-  <meta name="description" content="Tienda virtual de gadgets prácticos y combos desde $25. Delivery en Maracaibo y envíos coordinados a toda Venezuela." />
+  <meta name="description" content="Tienda virtual de Alexa, tablets, audio, energía anti-apagón y gadgets prácticos desde $7. Delivery en Maracaibo y envíos a toda Venezuela." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
@@ -17,7 +17,7 @@
       <span class="top-strip__dot" aria-hidden="true">•</span>
       <span>Delivery en Maracaibo</span>
       <span class="top-strip__dot top-strip__extra" aria-hidden="true">•</span>
-      <span class="top-strip__extra">Combos desde $25</span>
+      <span class="top-strip__extra">Precios de lanzamiento desde $7</span>
     </div>
   </div>
 
@@ -28,17 +28,15 @@
       </a>
 
       <nav class="header-nav" aria-label="Navegación principal">
-        <a href="#combos">Combos desde $25</a>
-        <a href="#catalogo">Catálogo</a>
+        <a href="#combos">Combos</a>
+        <a href="#catalogo">Catálogo (18)</a>
         <a href="#como-comprar">Cómo comprar</a>
       </nav>
 
-      <div class="header-actions">
-        <button id="headerCartBtn" class="cart-trigger" type="button" aria-label="Abrir carrito de pedido">
-          <span>Mi Pedido</span>
-          <span id="headerCartCount" class="cart-trigger__count">0</span>
-        </button>
-      </div>
+      <button id="headerCartBtn" class="cart-trigger" type="button" aria-label="Abrir carrito de pedido">
+        <span>Mi Pedido</span>
+        <span id="headerCartCount" class="cart-trigger__count">0</span>
+      </button>
     </div>
   </header>
 
@@ -51,35 +49,23 @@
             <span>Tienda 100 % Virtual · @mangostoremcbo</span>
           </div>
           <h1 class="hero__title">
-            Tecnología práctica que <span>sí resuelve</span> en Venezuela
+            Tecnología real a <span>precios de lanzamiento</span> en Venezuela
           </h1>
           <p class="hero__subtitle">
-            Elige tus gadgets favoritos o arma tu combo desde <strong>$25</strong> para tu casa, apagones o regalos. Confirmas directo por WhatsApp con delivery en Maracaibo y envíos a todo el país.
+            Alexa, tablets, Fire TV, audífonos, relojes inteligentes y equipos anti-apagón con precios por debajo del mercado tradicional. Pides directo por WhatsApp con delivery en Maracaibo y envíos a todo el país.
           </p>
           <div class="hero__cta-row">
-            <a class="btn btn--primary" href="#combos">Ver Combos desde $25</a>
-            <a class="btn btn--secondary" href="https://wa.me/584146470072?text=Hola%20MangoStore%2C%20vengo%20del%20Cat%C3%A1logo%20Web%20y%20quiero%20informaci%C3%B3n%20sobre%20los%20combos." target="_blank" rel="noopener noreferrer">
-              Hablar por WhatsApp
-            </a>
+            <a class="btn btn--primary" href="#catalogo">Explorar 18 Productos</a>
+            <a class="btn btn--secondary" href="#combos">Ver Combos desde $25</a>
           </div>
         </div>
 
-        <aside class="hero__spotlight" aria-label="Combo destacado de la semana">
-          <div class="hero__spotlight-top">
-            <span class="spotlight-tag">Combo Destacado</span>
-            <span class="spotlight-price">$25</span>
+        <aside class="hero__showcase" aria-label="Precios destacados de lanzamiento">
+          <div class="showcase__head">
+            <span class="showcase__tag">Precios Imán Hoy</span>
+            <span class="showcase__sub">Toca para agregar al pedido</span>
           </div>
-          <div class="spotlight-images">
-            <img src="assets/products/prod_bulb_cam.webp" alt="Cámara inalámbrica tipo bombillo" />
-            <img src="assets/products/prod_dispensador_agua.webp" alt="Dispensador eléctrico recargable de agua" />
-          </div>
-          <h2 class="spotlight-title">Combo Casa Práctica y Segura</h2>
-          <p class="spotlight-desc">
-            Cámara bombillo 360° sin cables ni taladro + dispensador eléctrico recargable para botellón de agua.
-          </p>
-          <button type="button" class="btn btn--orange btn--full" data-action="hero-combo">
-            Agregar Combo ($25) y Pedir
-          </button>
+          <div id="heroShowcaseGrid" class="showcase__grid"></div>
         </aside>
       </div>
     </section>
@@ -87,10 +73,10 @@
     <section id="combos" class="section section--alt">
       <div class="container">
         <div class="section-head">
-          <span class="section-kicker">Mejor relación precio-envío</span>
-          <h2 class="section-title">Combos Oficiales desde $25</h2>
+          <span class="section-kicker">Más valor por tu envío</span>
+          <h2 class="section-title">4 Combos Oficiales desde $25</h2>
           <p class="section-lead">
-            Pensados para resolver necesidades reales del día a día en Venezuela y aprovechar al máximo el delivery local o tu envío nacional.
+            Combinaciones armadas para ahorrar en la compra y aprovechar al máximo el delivery en Maracaibo o tu encomienda nacional.
           </p>
         </div>
         <div id="combosGrid" class="combos-grid"></div>
@@ -100,27 +86,37 @@
     <section id="catalogo" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="section-kicker">Selección verificada</span>
-          <h2 class="section-title">Catálogo Individual de Gadgets</h2>
+          <span class="section-kicker">Catálogo Completo · 18 Artículos</span>
+          <h2 class="section-title">Alexa, Tablets, Audio, Energía y Gadgets</h2>
           <p class="section-lead">
-            Combina cualquiera de nuestros productos estrella y arma tu propio pedido personalizado.
+            Filtra por categoría, ordena por precio y arma tu pedido personalizado desde $7 hasta $89.
           </p>
         </div>
 
         <div class="catalog-controls">
           <div id="filterTabs" class="filter-tabs" role="tablist" aria-label="Categorías de productos">
-            <button type="button" class="filter-tab is-active" data-cat="all">Todos (7)</button>
-            <button type="button" class="filter-tab" data-cat="luz-calor">Luz y Calor</button>
-            <button type="button" class="filter-tab" data-cat="hogar-seguridad">Hogar y Seguridad</button>
-            <button type="button" class="filter-tab" data-cat="regalos-familia">Regalos y Familia</button>
+            <button type="button" class="filter-tab is-active" data-cat="all">Todos (18)</button>
+            <button type="button" class="filter-tab" data-cat="alexa-smart">Alexa y Smart (4)</button>
+            <button type="button" class="filter-tab" data-cat="tablets-tv">Tablets y TV (3)</button>
+            <button type="button" class="filter-tab" data-cat="audio-relojes">Audio y Relojes (3)</button>
+            <button type="button" class="filter-tab" data-cat="luz-apagones">Luz y Apagones (4)</button>
+            <button type="button" class="filter-tab" data-cat="gadgets-regalos">Gadgets y Regalos (4)</button>
           </div>
 
-          <div class="search-box">
-            <svg class="search-box__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="11" cy="11" r="8"></circle>
-              <path d="m21 21-4.3-4.3"></path>
-            </svg>
-            <input id="searchInput" type="search" placeholder="Buscar UPS, cámara, regalo..." aria-label="Buscar producto" />
+          <div class="catalog-tools">
+            <div class="search-box">
+              <svg class="search-box__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.3-4.3"></path>
+              </svg>
+              <input id="searchInput" type="search" placeholder="Buscar Alexa, tablet, UPS, reloj..." aria-label="Buscar producto" />
+            </div>
+
+            <select id="sortSelect" class="sort-select" aria-label="Ordenar productos">
+              <option value="featured">Orden: Destacados</option>
+              <option value="price-asc">Precio: Menor a mayor</option>
+              <option value="price-desc">Precio: Mayor a menor</option>
+            </select>
           </div>
         </div>
 
@@ -131,29 +127,29 @@
     <section id="como-comprar" class="section section--alt">
       <div class="container">
         <div class="section-head">
-          <span class="section-kicker">Sin complicaciones</span>
+          <span class="section-kicker">Compra directa y sin fricción</span>
           <h2 class="section-title">¿Cómo compras en MangoStore?</h2>
         </div>
         <div class="steps-grid">
           <div class="step-card">
             <div class="step-card__num">1</div>
             <div>
-              <h3>Arma tu combo o pedido</h3>
-              <p>Agrega tus productos al carrito y elige si estás en Maracaibo o en otra ciudad del país.</p>
+              <h3>Elige tus productos o combos</h3>
+              <p>Agrega al carrito todo lo que necesites y selecciona delivery en Maracaibo o envío nacional.</p>
             </div>
           </div>
           <div class="step-card">
             <div class="step-card__num">2</div>
             <div>
-              <h3>Confirma por WhatsApp</h3>
-              <p>Con un solo toque se envía tu pedido armado al +58 414-6470072 para confirmar disponibilidad y pago.</p>
+              <h3>Envía tu pedido por WhatsApp</h3>
+              <p>Con un toque se genera tu mensaje listo al +58 414-6470072 para confirmar stock y pago.</p>
             </div>
           </div>
           <div class="step-card">
             <div class="step-card__num">3</div>
             <div>
-              <h3>Recibe rápido y seguro</h3>
-              <p>Delivery coordinado en Maracaibo o envío nacional asegurado por agencias de encomienda.</p>
+              <h3>Recibe rápido en todo el país</h3>
+              <p>Entregas rápidas en Maracaibo o despacho asegurado por MRW, Zoom y Tealca a toda Venezuela.</p>
             </div>
           </div>
         </div>
@@ -166,7 +162,7 @@
       <div>
         <img class="footer-logo" src="assets/mango_horizontal_light.png" alt="MangoStore" />
         <p class="footer-meta" style="margin-top: 10px;">
-          Tienda 100 % virtual de tecnología y gadgets prácticos. Delivery en Maracaibo y envíos coordinados a toda Venezuela.
+          Tienda 100 % virtual de tecnología en Venezuela. Precios de lanzamiento en Alexa, tablets, audio, energía y gadgets.
         </p>
       </div>
       <div class="footer-links">
@@ -179,7 +175,7 @@
   <!-- Barra flotante inferior -->
   <div id="floatingBar" class="floating-bar" aria-live="polite">
     <div class="floating-bar__info">
-      <span id="floatingCount" class="floating-bar__count">0 productos</span>
+      <span id="floatingCount" class="floating-bar__count">0 artículos</span>
       <span id="floatingTotal" class="floating-bar__total">$0</span>
     </div>
     <button id="floatingOpenBtn" type="button" class="btn btn--orange btn--sm">
