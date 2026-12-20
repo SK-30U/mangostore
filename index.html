@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MangoStore | Catálogo Virtual de Tecnología en Venezuela</title>
+  <meta name="description" content="Tienda virtual de gadgets prácticos y combos desde $25. Delivery en Maracaibo y envíos coordinados a toda Venezuela." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="top-strip">
+    <div class="top-strip__inner">
+      <span>Envíos a toda Venezuela</span>
+      <span class="top-strip__dot" aria-hidden="true">•</span>
+      <span>Delivery en Maracaibo</span>
+      <span class="top-strip__dot top-strip__extra" aria-hidden="true">•</span>
+      <span class="top-strip__extra">Combos desde $25</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand-link" href="#inicio" aria-label="MangoStore Inicio">
+        <img class="brand-logo" src="assets/mango_horizontal_dark.png" alt="MangoStore" />
+      </a>
+
+      <nav class="header-nav" aria-label="Navegación principal">
+        <a href="#combos">Combos desde $25</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#como-comprar">Cómo comprar</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="headerCartBtn" class="cart-trigger" type="button" aria-label="Abrir carrito de pedido">
+          <span>Mi Pedido</span>
+          <span id="headerCartCount" class="cart-trigger__count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <div class="hero__eyebrow">
+            <img src="assets/mango_isotipo_color.png" alt="" aria-hidden="true" />
+            <span>Tienda 100 % Virtual · @mangostoremcbo</span>
+          </div>
+          <h1 class="hero__title">
+            Tecnología práctica que <span>sí resuelve</span> en Venezuela
+          </h1>
+          <p class="hero__subtitle">
+            Elige tus gadgets favoritos o arma tu combo desde <strong>$25</strong> para tu casa, apagones o regalos. Confirmas directo por WhatsApp con delivery en Maracaibo y envíos a todo el país.
+          </p>
+          <div class="hero__cta-row">
+            <a class="btn btn--primary" href="#combos">Ver Combos desde $25</a>
+            <a class="btn btn--secondary" href="https://wa.me/584146470072?text=Hola%20MangoStore%2C%20vengo%20del%20Cat%C3%A1logo%20Web%20y%20quiero%20informaci%C3%B3n%20sobre%20los%20combos." target="_blank" rel="noopener noreferrer">
+              Hablar por WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero__spotlight" aria-label="Combo destacado de la semana">
+          <div class="hero__spotlight-top">
+            <span class="spotlight-tag">Combo Destacado</span>
+            <span class="spotlight-price">$25</span>
+          </div>
+          <div class="spotlight-images">
+            <img src="assets/products/prod_bulb_cam.webp" alt="Cámara inalámbrica tipo bombillo" />
+            <img src="assets/products/prod_dispensador_agua.webp" alt="Dispensador eléctrico recargable de agua" />
+          </div>
+          <h2 class="spotlight-title">Combo Casa Práctica y Segura</h2>
+          <p class="spotlight-desc">
+            Cámara bombillo 360° sin cables ni taladro + dispensador eléctrico recargable para botellón de agua.
+          </p>
+          <button type="button" class="btn btn--orange btn--full" data-action="hero-combo">
+            Agregar Combo ($25) y Pedir
+          </button>
+        </aside>
+      </div>
+    </section>
+
+    <section id="combos" class="section section--alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Mejor relación precio-envío</span>
+          <h2 class="section-title">Combos Oficiales desde $25</h2>
+          <p class="section-lead">
+            Pensados para resolver necesidades reales del día a día en Venezuela y aprovechar al máximo el delivery local o tu envío nacional.
+          </p>
+        </div>
+        <div id="combosGrid" class="combos-grid"></div>
+      </div>
+    </section>
+
+    <section id="catalogo" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Selección verificada</span>
+          <h2 class="section-title">Catálogo Individual de Gadgets</h2>
+          <p class="section-lead">
+            Combina cualquiera de nuestros productos estrella y arma tu propio pedido personalizado.
+          </p>
+        </div>
+
+        <div class="catalog-controls">
+          <div id="filterTabs" class="filter-tabs" role="tablist" aria-label="Categorías de productos">
+            <button type="button" class="filter-tab is-active" data-cat="all">Todos (7)</button>
+            <button type="button" class="filter-tab" data-cat="luz-calor">Luz y Calor</button>
+            <button type="button" class="filter-tab" data-cat="hogar-seguridad">Hogar y Seguridad</button>
+            <button type="button" class="filter-tab" data-cat="regalos-familia">Regalos y Familia</button>
+          </div>
+
+          <div class="search-box">
+            <svg class="search-box__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input id="searchInput" type="search" placeholder="Buscar UPS, cámara, regalo..." aria-label="Buscar producto" />
+          </div>
+        </div>
+
+        <div id="productsGrid" class="products-grid"></div>
+      </div>
+    </section>
+
+    <section id="como-comprar" class="section section--alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Sin complicaciones</span>
+          <h2 class="section-title">¿Cómo compras en MangoStore?</h2>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-card__num">1</div>
+            <div>
+              <h3>Arma tu combo o pedido</h3>
+              <p>Agrega tus productos al carrito y elige si estás en Maracaibo o en otra ciudad del país.</p>
+            </div>
+          </div>
+          <div class="step-card">
+            <div class="step-card__num">2</div>
+            <div>
+              <h3>Confirma por WhatsApp</h3>
+              <p>Con un solo toque se envía tu pedido armado al +58 414-6470072 para confirmar disponibilidad y pago.</p>
+            </div>
+          </div>
+          <div class="step-card">
+            <div class="step-card__num">3</div>
+            <div>
+              <h3>Recibe rápido y seguro</h3>
+              <p>Delivery coordinado en Maracaibo o envío nacional asegurado por agencias de encomienda.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <img class="footer-logo" src="assets/mango_horizontal_light.png" alt="MangoStore" />
+        <p class="footer-meta" style="margin-top: 10px;">
+          Tienda 100 % virtual de tecnología y gadgets prácticos. Delivery en Maracaibo y envíos coordinados a toda Venezuela.
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="https://wa.me/584146470072" target="_blank" rel="noopener noreferrer">WhatsApp: +58 414-6470072</a>
+        <a href="https://www.instagram.com/mangostoremcbo/" target="_blank" rel="noopener noreferrer">Instagram: @mangostoremcbo</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Barra flotante inferior -->
+  <div id="floatingBar" class="floating-bar" aria-live="polite">
+    <div class="floating-bar__info">
+      <span id="floatingCount" class="floating-bar__count">0 productos</span>
+      <span id="floatingTotal" class="floating-bar__total">$0</span>
+    </div>
+    <button id="floatingOpenBtn" type="button" class="btn btn--orange btn--sm">
+      Ver pedido y pedir
+    </button>
+  </div>
+
+  <!-- Panel lateral del carrito -->
+  <div id="drawerBackdrop" class="drawer-backdrop"></div>
+  <aside id="cartDrawer" class="cart-drawer" aria-label="Resumen de tu pedido">
+    <div class="cart-drawer__header">
+      <h2>Tu Pedido MangoStore</h2>
+      <button id="closeDrawerBtn" class="icon-close" type="button" aria-label="Cerrar carrito">&times;</button>
+    </div>
+
+    <div class="cart-drawer__body">
+      <div id="comboMeter" class="combo-meter"></div>
+      <div id="cartItemsList"></div>
+
+      <div class="delivery-box">
+        <label class="box-label">Modalidad de entrega</label>
+        <div class="radio-row">
+          <label class="radio-pill is-selected">
+            <input type="radio" name="delivery" value="Delivery en Maracaibo" checked />
+            <span>Delivery Maracaibo</span>
+          </label>
+          <label class="radio-pill">
+            <input type="radio" name="delivery" value="Envío Nacional (MRW / Zoom / Tealca)" />
+            <span>Envío Nacional</span>
+          </label>
+        </div>
+        <input id="cityInput" class="city-input" type="text" placeholder="Tu ciudad o sector (opcional)" aria-label="Tu ciudad o sector" />
+      </div>
+    </div>
+
+    <div class="cart-drawer__footer">
+      <div class="summary-row">
+        <span>Total estimado</span>
+        <strong id="drawerSubtotal">$0</strong>
+      </div>
+      <a id="drawerWhatsAppBtn" class="btn btn--primary btn--full" href="https://wa.me/584146470072" target="_blank" rel="noopener noreferrer">
+        Enviar pedido por WhatsApp
+      </a>
+    </div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
