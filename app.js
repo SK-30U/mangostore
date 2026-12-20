@@ -73,7 +73,7 @@ const COMBOS = [
     price: 35,
     oldPrice: 44,
     featured: false,
-    images: ["assets/products/prod_cargador_35w.webp", "assets/products/prod_apple_20w_cable.webp"],
+    images: ["assets/products/prod_apple_20w_solo.webp", "assets/products/prod_apple_cable_solo.webp"],
     items: [
       "Cargador Apple 20W USB-C Original",
       "Cable Apple USB-C a Lightning 1 m Original",
@@ -354,7 +354,7 @@ const PRODUCTS = [
     categoryLabel: "Luz y Apagones",
     price: 18,
     marketPrice: 23,
-    image: "assets/products/prod_cargador_35w.webp",
+    image: "assets/products/prod_apple_20w_solo.webp",
     summary: "Adaptador original Apple de carga rápida 20W para iPhone y iPad (disponible con cable).",
     points: [
       "Carga rápida segura que cuida la salud de tu batería",
