@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0.0",
+  "account": "@mangostoremcbo",
+  "timezone_note": "Venezuela (UTC-4): 0 15 * * * = 11:00 AM VET | 30 19 * * * = 3:30 PM VET | 30 23 * * * = 7:30 PM VET",
+  "items": [
+    {
+      "id": "story-2026-12-21-01",
+      "enabled": true,
+      "date_utc": "2026-12-21",
+      "cron": "0 15 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/stories/dia1_01_relanzamiento.jpg"
+    },
+    {
+      "id": "story-2026-12-21-02",
+      "enabled": true,
+      "date_utc": "2026-12-21",
+      "cron": "30 19 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/stories/dia1_02_reel_apagones.jpg"
+    },
+    {
+      "id": "story-2026-12-21-03",
+      "enabled": true,
+      "date_utc": "2026-12-21",
+      "cron": "30 23 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/stories/dia1_03_catalogo_en_vivo.jpg"
+    },
+    {
+      "id": "story-2026-12-22-01",
+      "enabled": true,
+      "date_utc": "2026-12-22",
+      "cron": "0 15 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/stories/dia2_01_firetv_comparativa.jpg"
+    },
+    {
+      "id": "story-2026-12-22-02",
+      "enabled": true,
+      "date_utc": "2026-12-22",
+      "cron": "30 19 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/stories/dia2_02_android_tv.jpg"
+    },
+    {
+      "id": "story-2026-12-22-03",
+      "enabled": true,
+      "date_utc": "2026-12-22",
+      "cron": "30 23 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/stories/dia2_03_cierre_streaming.jpg"
+    },
+    {
+      "id": "story-2026-12-23-01",
+      "enabled": true,
+      "date_utc": "2026-12-23",
+      "cron": "0 15 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/stories/dia3_01_microfonos.jpg"
+    },
+    {
+      "id": "story-2026-12-23-02",
+      "enabled": true,
+      "date_utc": "2026-12-23",
+      "cron": "30 19 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/stories/dia3_02_audio_bajo_ticket.jpg"
+    },
+    {
+      "id": "story-2026-12-23-03",
+      "enabled": true,
+      "date_utc": "2026-12-23",
+      "cron": "30 23 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/stories/dia3_03_encuesta_audio.jpg"
+    },
+    {
+      "id": "story-2026-12-24-01",
+      "enabled": true,
+      "date_utc": "2026-12-24",
+      "cron": "0 15 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/stories/dia4_01_tablets.jpg"
+    },
+    {
+      "id": "story-2026-12-24-02",
+      "enabled": true,
+      "date_utc": "2026-12-24",
+      "cron": "30 19 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/stories/dia4_02_apple_original.jpg"
+    },
+    {
+      "id": "story-2026-12-24-03",
+      "enabled": true,
+      "date_utc": "2026-12-24",
+      "cron": "30 23 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/stories/dia4_03_pagos.jpg"
+    },
+    {
+      "id": "story-2026-12-25-01",
+      "enabled": true,
+      "date_utc": "2026-12-25",
+      "cron": "0 15 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/stories/dia5_01_combo_casa.jpg"
+    },
+    {
+      "id": "story-2026-12-25-02",
+      "enabled": true,
+      "date_utc": "2026-12-25",
+      "cron": "30 19 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/stories/dia5_02_regalos_rapidos.jpg"
+    },
+    {
+      "id": "story-2026-12-25-03",
+      "enabled": true,
+      "date_utc": "2026-12-25",
+      "cron": "30 23 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/stories/dia5_03_combo_alexa.jpg"
+    }
+  ]
+}
