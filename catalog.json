@@ -1,22 +1,22 @@
 {
-  "schemaVersion": "1.4.0",
-  "generatedAt": "2026-12-21T03:24:35Z",
+  "schemaVersion": "1.5.0",
+  "generatedAt": "2026-12-21T03:43:28Z",
   "catalogUrl": "https://mangostore.net/",
   "whatsappNumber": "584146470072",
   "heroSpotlight": [
-    {
-      "id": "prod-fire-tv",
-      "label": "Fire TV Stick 4K",
-      "price": 38,
-      "marketPrice": 51,
-      "image": "assets/products/prod_fire_tv_4k.webp"
-    },
     {
       "id": "prod-control-ps4",
       "label": "Control PS4 DualShock",
       "price": 15,
       "marketPrice": 23,
       "image": "assets/products/prod_control_ps4.webp"
+    },
+    {
+      "id": "prod-philips-60w-gan",
+      "label": "Philips 60W GaN + 2m",
+      "price": 17,
+      "marketPrice": 28,
+      "image": "assets/products/prod_philips_60w_gan.webp"
     },
     {
       "id": "prod-roku-4k",
@@ -26,14 +26,35 @@
       "image": "assets/products/prod_roku_4k.webp"
     },
     {
-      "id": "prod-tablet-alcatel",
-      "label": "Tablet Alcatel 7\"",
-      "price": 48,
-      "marketPrice": 58,
-      "image": "assets/products/prod_tablet_alcatel_7.webp"
+      "id": "prod-fire-tv",
+      "label": "Fire TV Stick 4K",
+      "price": 38,
+      "marketPrice": 51,
+      "image": "assets/products/prod_fire_tv_4k.webp"
     }
   ],
   "combos": [
+    {
+      "id": "combo-fibra-streaming",
+      "sku": "CB-08",
+      "name": "Combo Fibra Wi-Fi 6 + Roku 4K+",
+      "badge": "Verificado · Ahorro Real",
+      "badgeType": "green",
+      "price": 68,
+      "oldPrice": 100,
+      "featured": true,
+      "images": [
+        "assets/products/prod_router_wifi6.webp",
+        "assets/products/prod_roku_4k.webp"
+      ],
+      "items": [
+        "Router Linksys AX2200 Gigabit Wi-Fi 6 + Mesh ($36)",
+        "Roku Streaming Stick 4K / 4K+ con Control por Voz ($35)",
+        "Ahorro real ($71 → $68) · Internet rápido y TV 4K sin lag"
+      ],
+      "inStock": true,
+      "priceVerification": "mayorista_confirmado"
+    },
     {
       "id": "combo-alexa",
       "sku": "CB-01",
@@ -583,7 +604,7 @@
       "price": 36,
       "marketPrice": 48,
       "image": "assets/products/prod_router_wifi6.webp",
-      "summary": "Exprime al máximo tu internet de fibra óptica con cobertura estable en cuartos y salas sin cortes.",
+      "summary": "Router Gigabit Wi-Fi 6 doble banda con tecnología Mesh de Linksys: exprime tu fibra óptica sin cortes en toda la casa.",
       "points": [
         "Doble banda 2,4 GHz y 5 GHz para ver 4K y jugar sin lag",
         "Compatible con fibra óptica (Airtek, NetUno, Inter, Thundernet)"
@@ -1076,7 +1097,7 @@
       "price": 52,
       "marketPrice": 75,
       "image": "assets/products/prod_control_ps5.webp",
-      "summary": "Control inalámbrico original DualSense para PlayStation 5 y PC con retroalimentación háptica, gatillos adaptativos y micrófono integrado.",
+      "summary": "Control inalámbrico estilo DualSense para PlayStation 5 y PC con vibración háptica, gatillos adaptativos y batería recargable USB-C.",
       "points": [
         "Compatible con PS5, PC, Mac y dispositivos móviles vía Bluetooth o USB-C",
         "Batería interna recargable y conector de audífonos de 3,5 mm"
@@ -1202,6 +1223,142 @@
       ],
       "inStock": true,
       "priceVerification": "lista_publica_verificada"
+    },
+    {
+      "id": "prod-philips-60w-gan",
+      "sku": "MS-61",
+      "name": "Cargador Philips 60W GaN Original + Cable USB-C 2 m",
+      "category": "luz-apagones",
+      "categoryLabel": "Luz y Apagones",
+      "price": 17,
+      "marketPrice": 28,
+      "image": "assets/products/prod_philips_60w_gan.webp",
+      "summary": "Carga ultrarrápida de 60W con tecnología Nitruro de Galio (GaN) para laptops USB-C, tablets y celulares, con cable de 2 metros incluido.",
+      "points": [
+        "1 puerto USB-C de 60W reales: sirve para laptops, MacBook Air, iPad y teléfonos",
+        "Incluye cable original USB-C a USB-C extra largo de 2 metros"
+      ],
+      "inStock": true,
+      "priceVerification": "mayorista_confirmado"
+    },
+    {
+      "id": "prod-samsung-25w-solo",
+      "sku": "MS-62",
+      "name": "Cargador Samsung 25W Original USB-C (Solo Cubo)",
+      "category": "luz-apagones",
+      "categoryLabel": "Luz y Apagones",
+      "price": 16,
+      "marketPrice": 22,
+      "image": "assets/products/prod_samsung_25w_solo.webp",
+      "summary": "Adaptador de pared Samsung 25W Super Fast Charging original que protege la batería de tu Galaxy sin sobrecalentamientos.",
+      "points": [
+        "Carga súper rápida certificada de 25W (1 puerto USB-C · solo cubo adaptador)",
+        "Compatible con Samsung Galaxy S, A, Tab y cualquier teléfono USB-C"
+      ],
+      "inStock": true,
+      "priceVerification": "mayorista_confirmado"
+    },
+    {
+      "id": "prod-samsung-25w-cable",
+      "sku": "MS-63",
+      "name": "Cargador Samsung 25W Original con Cable USB-C",
+      "category": "luz-apagones",
+      "categoryLabel": "Luz y Apagones",
+      "price": 24,
+      "marketPrice": 32,
+      "image": "assets/products/prod_samsung_25w_cable.webp",
+      "summary": "Kit completo original Samsung de carga súper rápida 25W con cubo USB-C y cable original USB-C a USB-C incluido.",
+      "points": [
+        "Combo sellado cubo + cable original Samsung ($1 por debajo del detal local)",
+        "Voltaje estable que cuida la vida útil de tu batería Galaxy"
+      ],
+      "inStock": true,
+      "priceVerification": "mayorista_confirmado"
+    },
+    {
+      "id": "prod-motorola-68w-turbo",
+      "sku": "MS-64",
+      "name": "Cargador Motorola 68W TurboPower Original + Cable 1 m",
+      "category": "luz-apagones",
+      "categoryLabel": "Luz y Apagones",
+      "price": 25,
+      "marketPrice": 35,
+      "image": "assets/products/prod_motorola_68w_turbo.webp",
+      "summary": "Potencia real de 68W TurboPower original Motorola con cable USB-C de 1 metro para cargar celulares en minutos y tablets o laptops ligeras.",
+      "points": [
+        "Carga ultrarrápida USB-C Power Delivery de 68W en formato compacto",
+        "Incluye cable original Motorola USB-C de 1 metro listo para usar"
+      ],
+      "inStock": true,
+      "priceVerification": "mayorista_confirmado"
+    },
+    {
+      "id": "prod-kingston-128gb-usbc",
+      "sku": "MS-65",
+      "name": "Pendrive Kingston 128 GB Tipo C Original (DataTraveler)",
+      "category": "oficina-gamer",
+      "categoryLabel": "Oficina y Gamer",
+      "price": 13,
+      "marketPrice": 20,
+      "image": "assets/products/prod_kingston_128gb_usbc.webp",
+      "summary": "Libera espacio de tu celular, tablet o laptop al instante con 128 GB reales de almacenamiento directo por puerto USB-C.",
+      "points": [
+        "Conéctalo directo a celulares Android, iPhone 15/16/17, Mac y laptops modernos",
+        "Marca Kingston original con garantía (por debajo de Mopi $19,99)"
+      ],
+      "inStock": true,
+      "priceVerification": "mayorista_confirmado"
+    },
+    {
+      "id": "prod-roku-hd-player",
+      "sku": "MS-66",
+      "name": "Roku HD Streaming Player (Control + Cable HDMI Incluido)",
+      "category": "tablets-tv",
+      "categoryLabel": "Tablets y TV",
+      "price": 33,
+      "marketPrice": 44,
+      "image": "assets/products/prod_roku_hd_player.webp",
+      "summary": "La forma más económica y sencilla de darle Netflix, YouTube, Disney+ y streaming fluido a cualquier televisor con puerto HDMI.",
+      "points": [
+        "Incluye reproductor Roku HD, control remoto oficial y cable HDMI en caja",
+        "Configuración en 3 minutos con menú súper intuitivo para toda la familia"
+      ],
+      "inStock": true,
+      "priceVerification": "mayorista_confirmado"
+    },
+    {
+      "id": "prod-control-switch2-powera",
+      "sku": "MS-67",
+      "name": "Control Nintendo Switch 2 Cableado PowerA Advantage",
+      "category": "oficina-gamer",
+      "categoryLabel": "Oficina y Gamer",
+      "price": 24,
+      "marketPrice": 34,
+      "image": "assets/products/prod_control_switch2_powera.webp",
+      "summary": "Control ergonómico con licencia PowerA para Nintendo Switch 2, con conexión directa sin retraso y cable USB largo.",
+      "points": [
+        "Cero latencia y cero baterías que recargar durante partidas largas",
+        "Joysticks de precisión y agarre cómodo tipo Pro Controller"
+      ],
+      "inStock": true,
+      "priceVerification": "mayorista_confirmado"
+    },
+    {
+      "id": "prod-corneta-jbl-grip",
+      "sku": "MS-68",
+      "name": "Corneta Portátil JBL Grip Original Bluetooth",
+      "category": "audio-relojes",
+      "categoryLabel": "Audio y Relojes",
+      "price": 59,
+      "marketPrice": 75,
+      "image": "assets/products/prod_corneta_jbl_grip.webp",
+      "summary": "Sonido JBL Pro original en formato cilíndrico ergonómico con malla acústica resistente y correa integrada para llevar a todas partes.",
+      "points": [
+        "Audio nítido con bajos potentes 100 % original JBL y garantía",
+        "Diseño vertical compacto ideal para escritorio, playa, piscina o viajes"
+      ],
+      "inStock": true,
+      "priceVerification": "mayorista_confirmado"
     }
   ]
 }
