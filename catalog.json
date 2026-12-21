@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.5.0",
+  "schemaVersion": "1.6.0",
   "generatedAt": "2026-12-21T03:43:28Z",
   "catalogUrl": "https://mangostore.net/",
   "whatsappNumber": "584146470072",
@@ -158,7 +158,8 @@
         "Protege tu celular y tu moto en un solo combo ($20 → $18)"
       ],
       "inStock": true,
-      "priceVerification": "lista_publica_verificada"
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 29
     },
     {
       "id": "combo-creador",
@@ -166,7 +167,7 @@
       "name": "Combo Creador de Contenido",
       "badge": "Ahorro Real",
       "badgeType": "green",
-      "price": 29,
+      "price": 28,
       "oldPrice": 45,
       "featured": false,
       "images": [
@@ -176,10 +177,11 @@
       "items": [
         "Aro de Luz LED 26 cm con Trípode ($16)",
         "Micrófonos Inalámbricos Solapa Dual ($15)",
-        "Graba Reels, clases y ventas con audio e imagen pro ($31 → $29)"
+        "Graba Reels, clases y ventas con luz y audio pro ($31 → $28)"
       ],
       "inStock": true,
-      "priceVerification": "lista_publica_verificada"
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 45
     },
     {
       "id": "combo-setup-gamer-rgb",
@@ -187,7 +189,7 @@
       "name": "Combo Setup Gamer RGB 3 en 1",
       "badge": "Nuevo · Gamer",
       "badgeType": "green",
-      "price": 50,
+      "price": 45,
       "oldPrice": 81,
       "featured": false,
       "images": [
@@ -195,12 +197,13 @@
         "assets/products/prod_audifonos_gamer_rgb.webp"
       ],
       "items": [
-        "Combo Teclado y Mouse Gamer RGB ($20)",
+        "Combo Teclado y Mouse Gamer RGB ($15)",
         "Audífonos Diadema Gamer RGB con Micrófono ($19)",
-        "Mousepad Gamer XL LED RGB 80×30 cm ($16) · Llevas $55 por $50"
+        "Mousepad Gamer XL LED RGB 80×30 cm ($16) · Llevas $50 por $45"
       ],
       "inStock": true,
-      "priceVerification": "lista_publica_verificada"
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 77
     }
   ],
   "products": [
@@ -296,7 +299,7 @@
       "category": "alexa-smart",
       "categoryLabel": "Alexa y Smart",
       "price": 48,
-      "marketPrice": 65,
+      "marketPrice": 62,
       "image": "assets/products/prod_echo_pop.webp",
       "summary": "Corneta inteligente compacta con control por voz en español y conexión Bluetooth.",
       "points": [
@@ -448,8 +451,8 @@
       "name": "Batería Portátil (Power Bank) 20.000 mAh",
       "category": "luz-apagones",
       "categoryLabel": "Luz y Apagones",
-      "price": 28,
-      "marketPrice": 40,
+      "price": 25,
+      "marketPrice": 38,
       "image": "assets/products/prod_powerbank.webp",
       "summary": "Hasta 4 cargas completas para tu celular con pantalla digital de porcentaje exacto.",
       "points": [
@@ -499,8 +502,8 @@
       "name": "Consola Game Stick 4K Retro (2 Controles)",
       "category": "gadgets-regalos",
       "categoryLabel": "Gadgets y Regalos",
-      "price": 21,
-      "marketPrice": 28,
+      "price": 28,
+      "marketPrice": 36,
       "image": "assets/products/prod_game_stick.webp",
       "summary": "Se conecta directo al puerto HDMI del televisor con más de 10.000 clásicos.",
       "points": [
@@ -618,8 +621,8 @@
       "name": "Cámara de Seguridad Wi-Fi Exterior Giratoria Full HD",
       "category": "alexa-smart",
       "categoryLabel": "Alexa y Smart",
-      "price": 34,
-      "marketPrice": 45,
+      "price": 29,
+      "marketPrice": 42,
       "image": "assets/products/prod_camara_ext_wifi.webp",
       "summary": "Vigila tu frente, garaje o negocio desde el celular con giro 360°, resistencia a lluvia y visión nocturna a color.",
       "points": [
@@ -652,8 +655,8 @@
       "name": "Enchufe Inteligente Wi-Fi (Compatible con Alexa)",
       "category": "alexa-smart",
       "categoryLabel": "Alexa y Smart",
-      "price": 13,
-      "marketPrice": 19,
+      "price": 15,
+      "marketPrice": 22,
       "image": "assets/products/prod_enchufe_smart.webp",
       "summary": "Enciende o apaga ventiladores, lámparas o cafeteras desde tu celular o con tu voz usando Alexa.",
       "points": [
@@ -669,8 +672,8 @@
       "name": "Audífonos de Diadema P9 Max Bluetooth",
       "category": "audio-relojes",
       "categoryLabel": "Audio y Relojes",
-      "price": 17,
-      "marketPrice": 22,
+      "price": 14,
+      "marketPrice": 20,
       "image": "assets/products/prod_audifonos_p9max.webp",
       "summary": "Diseño moderno de diadema acolchada con bajos potentes, micrófono para llamadas y ranura MicroSD.",
       "points": [
@@ -686,8 +689,8 @@
       "name": "Kit Micrófonos Inalámbricos Karaoke Dual",
       "category": "audio-relojes",
       "categoryLabel": "Audio y Relojes",
-      "price": 22,
-      "marketPrice": 30,
+      "price": 18,
+      "marketPrice": 26,
       "image": "assets/products/prod_karaoke_dual.webp",
       "summary": "Dos micrófonos inalámbricos recargables con mini receptor directo para tu corneta: arma el karaoke sin cables.",
       "points": [
@@ -703,7 +706,7 @@
       "name": "Audífonos Deportivos Bluetooth Open-Ear",
       "category": "audio-relojes",
       "categoryLabel": "Audio y Relojes",
-      "price": 16,
+      "price": 15,
       "marketPrice": 22,
       "image": "assets/products/prod_audifonos_openear.webp",
       "summary": "Sujeción ergonómica anti-caídas resistentes al sudor con estuche de carga portátil para correr o entrenar.",
@@ -771,8 +774,8 @@
       "name": "Power Bank Magnética MagSafe 10.000 mAh",
       "category": "luz-apagones",
       "categoryLabel": "Luz y Apagones",
-      "price": 29,
-      "marketPrice": 38,
+      "price": 23,
+      "marketPrice": 32,
       "image": "assets/products/prod_powerbank_magsafe.webp",
       "summary": "Se adhiere imantada a la espalda de tu iPhone para recargar sin cables mientras caminas o trabajas.",
       "points": [
@@ -789,7 +792,7 @@
       "category": "luz-apagones",
       "categoryLabel": "Luz y Apagones",
       "price": 11,
-      "marketPrice": 15,
+      "marketPrice": 16,
       "image": "assets/products/prod_lampara_emergencia_30w.webp",
       "summary": "Ilumina habitaciones completas cuando se va la luz con gancho colgante y carga directa USB-C.",
       "points": [
@@ -856,8 +859,8 @@
       "name": "Aspiradora Inalámbrica Portátil 2 en 1 (Carro y Casa)",
       "category": "carros-motos",
       "categoryLabel": "Carros y Motos",
-      "price": 18,
-      "marketPrice": 26,
+      "price": 16,
+      "marketPrice": 24,
       "image": "assets/products/prod_aspiradora_portatil.webp",
       "summary": "Limpia asientos del carro, alfombras, escritorios y rincones sin cables con boquillas intercambiables y filtro lavable.",
       "points": [
@@ -873,8 +876,8 @@
       "name": "Hidrojet Portátil Inalámbrico Recargable (Con Espumero)",
       "category": "carros-motos",
       "categoryLabel": "Carros y Motos",
-      "price": 32,
-      "marketPrice": 42,
+      "price": 33,
+      "marketPrice": 44,
       "image": "assets/products/prod_hidrojet_portatil.webp",
       "summary": "Lava tu carro, moto, patio o aire acondicionado sacando agua de un simple tobo — sin electricidad ni autolavados caros.",
       "points": [
@@ -924,8 +927,8 @@
       "name": "Intercomunicador Bluetooth para Casco de Moto",
       "category": "carros-motos",
       "categoryLabel": "Carros y Motos",
-      "price": 24,
-      "marketPrice": 32,
+      "price": 25,
+      "marketPrice": 34,
       "image": "assets/products/prod_intercom_moto.webp",
       "summary": "Escucha música, GPS y responde llamadas sin soltar el manubrio ni quitarte el casco, con reducción de viento.",
       "points": [
@@ -958,8 +961,8 @@
       "name": "Combo Teclado + Mouse Gamer RGB Iluminado",
       "category": "oficina-gamer",
       "categoryLabel": "Oficina y Gamer",
-      "price": 20,
-      "marketPrice": 28,
+      "price": 15,
+      "marketPrice": 24,
       "image": "assets/products/prod_combo_gamer_rgb.webp",
       "summary": "Renueva tu escritorio con teclado retroiluminado arcoíris y mouse óptico gamer listos para conectar por USB.",
       "points": [
@@ -1009,8 +1012,8 @@
       "name": "Mouse Inalámbrico Ergonómico Recargable Silencioso",
       "category": "oficina-gamer",
       "categoryLabel": "Oficina y Gamer",
-      "price": 10,
-      "marketPrice": 15,
+      "price": 8,
+      "marketPrice": 14,
       "image": "assets/products/prod_mouse_inalambrico.webp",
       "summary": "Olvídate de comprar pilas: diseño delgado con clic silencioso, batería recargable y mini receptor USB.",
       "points": [
@@ -1077,8 +1080,8 @@
       "name": "Masajeador Eléctrico de Cuello y Hombros con Calor USB-C",
       "category": "gadgets-regalos",
       "categoryLabel": "Gadgets y Regalos",
-      "price": 26,
-      "marketPrice": 36,
+      "price": 18,
+      "marketPrice": 28,
       "image": "assets/products/prod_masajeador_cuello.webp",
       "summary": "Alivia la tensión del cuello, espalda y hombros con nodos giratorios shiatsu y calor relajante sin cables.",
       "points": [
@@ -1196,8 +1199,8 @@
       "name": "Base Enfriadora RGB con 5 Ventiladores para Laptop Gamer (Hasta 17\")",
       "category": "oficina-gamer",
       "categoryLabel": "Oficina y Gamer",
-      "price": 22,
-      "marketPrice": 30,
+      "price": 19,
+      "marketPrice": 28,
       "image": "assets/products/prod_base_enfriadora_rgb.webp",
       "summary": "Protege tu laptop del calor venezolano con 5 ventiladores silenciosos iluminados, rejilla metálica, soporte ergonómico y tiras laterales RGB.",
       "points": [
@@ -1213,8 +1216,8 @@
       "name": "Consola Portátil Retro R36S (Pantalla 3,5\" IPS · +15.000 Juegos)",
       "category": "oficina-gamer",
       "categoryLabel": "Oficina y Gamer",
-      "price": 49,
-      "marketPrice": 62,
+      "price": 45,
+      "marketPrice": 60,
       "image": "assets/products/prod_consola_r36s.webp",
       "summary": "Consola portátil viral con carcasa translúcida, pantalla IPS nítida de 3,5 pulgadas, doble joystick analógico y más de 15.000 clásicos integrados.",
       "points": [
