@@ -1,6 +1,6 @@
 {
-  "schemaVersion": "1.3.0",
-  "generatedAt": "2026-12-20T21:34:11Z",
+  "schemaVersion": "1.4.0",
+  "generatedAt": "2026-12-21T03:24:35Z",
   "catalogUrl": "https://mangostore.net/",
   "whatsappNumber": "584146470072",
   "heroSpotlight": [
@@ -12,25 +12,25 @@
       "image": "assets/products/prod_fire_tv_4k.webp"
     },
     {
+      "id": "prod-control-ps4",
+      "label": "Control PS4 DualShock",
+      "price": 15,
+      "marketPrice": 23,
+      "image": "assets/products/prod_control_ps4.webp"
+    },
+    {
+      "id": "prod-roku-4k",
+      "label": "Roku Stick 4K+",
+      "price": 35,
+      "marketPrice": 52,
+      "image": "assets/products/prod_roku_4k.webp"
+    },
+    {
       "id": "prod-tablet-alcatel",
       "label": "Tablet Alcatel 7\"",
       "price": 48,
       "marketPrice": 58,
       "image": "assets/products/prod_tablet_alcatel_7.webp"
-    },
-    {
-      "id": "prod-echo-pop",
-      "label": "Alexa Echo Pop",
-      "price": 39,
-      "marketPrice": 55,
-      "image": "assets/products/prod_echo_pop.webp"
-    },
-    {
-      "id": "prod-ups",
-      "label": "Mini UPS 8 horas",
-      "price": 21,
-      "marketPrice": 29,
-      "image": "assets/products/prod_mini_ups.webp"
     }
   ],
   "combos": [
@@ -40,39 +40,41 @@
       "name": "Combo Casa Smart Alexa",
       "badge": "Favorito Smart",
       "badgeType": "green",
-      "price": 45,
-      "oldPrice": 68,
+      "price": 54,
+      "oldPrice": 78,
       "featured": true,
       "images": [
         "assets/products/prod_echo_pop.webp",
         "assets/products/prod_bombillo_smart.webp"
       ],
       "items": [
-        "Amazon Echo Pop con asistente Alexa",
-        "Bombillo Inteligente Wi-Fi RGB",
-        "Ahorro real sobre precios individuales ($47 → $45)"
+        "Amazon Echo Pop con asistente Alexa ($48)",
+        "Bombillo Inteligente Wi-Fi RGB ($9)",
+        "Ahorro real sobre precios individuales ($57 → $54)"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "combo-casa",
       "sku": "CB-02",
       "name": "Combo Casa Práctica 3 en 1",
-      "badge": "Ahorro Real $25",
+      "badge": "Ahorro Real $31",
       "badgeType": "yellow",
-      "price": 25,
-      "oldPrice": 44,
+      "price": 31,
+      "oldPrice": 48,
       "featured": false,
       "images": [
         "assets/products/prod_bulb_cam.webp",
         "assets/products/prod_dispensador_agua.webp"
       ],
       "items": [
-        "Cámara Inalámbrica tipo Bombillo 360° ($14)",
+        "Cámara Inalámbrica tipo Bombillo 360° ($18)",
         "Dispensador Eléctrico de Agua ($7)",
-        "Bombillo Inteligente Wi-Fi RGB ($8) · Llevas $29 por $25"
+        "Bombillo Inteligente Wi-Fi RGB ($9) · Llevas $34 por $31"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "combo-apple",
@@ -88,11 +90,12 @@
         "assets/products/prod_apple_cable_solo.webp"
       ],
       "items": [
-        "Cargador Apple 20W USB-C Original",
-        "Cable Apple USB-C a Lightning 1 m Original",
-        "Protege la salud de la batería de tu iPhone"
+        "Cargador Apple 20W USB-C Original ($18)",
+        "Cable Apple USB-C a Lightning 1 m Original ($19)",
+        "Ahorro real ($37 → $35) · Protege la salud de tu batería"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "mayorista_confirmado"
     },
     {
       "id": "combo-apagon",
@@ -100,19 +103,20 @@
       "name": "Combo Anti-Apagón Pro",
       "badge": "Más buscado",
       "badgeType": "green",
-      "price": 30,
-      "oldPrice": 45,
+      "price": 38,
+      "oldPrice": 58,
       "featured": false,
       "images": [
         "assets/products/prod_mini_ups.webp",
         "assets/products/prod_mini_fan.webp"
       ],
       "items": [
-        "Mini UPS fibra óptica (hasta 8 horas)",
-        "Mini Ventilador Turbo recargable",
-        "Internet activo y aire fresco sin luz ($32 → $30)"
+        "Mini UPS fibra óptica (hasta 8 horas) ($29)",
+        "Mini Ventilador Turbo recargable ($11)",
+        "Internet activo y aire fresco sin luz ($40 → $38)"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "combo-moto",
@@ -120,19 +124,20 @@
       "name": "Combo Moto Segura 2 en 1",
       "badge": "Favorito Motos",
       "badgeType": "orange",
-      "price": 14,
-      "oldPrice": 25,
+      "price": 18,
+      "oldPrice": 29,
       "featured": false,
       "images": [
         "assets/products/prod_soporte_moto.webp",
         "assets/products/prod_candado_alarma.webp"
       ],
       "items": [
-        "Soporte Antivibración 6 Garras para Moto ($6)",
-        "Candado de Alarma Sonora 110 dB ($10)",
-        "Protege tu celular y tu moto en un solo combo ($16 → $14)"
+        "Soporte Antivibración 6 Garras para Moto ($8)",
+        "Candado de Alarma Sonora 110 dB ($12)",
+        "Protege tu celular y tu moto en un solo combo ($20 → $18)"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "combo-creador",
@@ -140,19 +145,20 @@
       "name": "Combo Creador de Contenido",
       "badge": "Ahorro Real",
       "badgeType": "green",
-      "price": 24,
-      "oldPrice": 42,
+      "price": 29,
+      "oldPrice": 45,
       "featured": false,
       "images": [
         "assets/products/prod_aro_luz_26cm.webp",
         "assets/products/prod_microfono_inalambrico.webp"
       ],
       "items": [
-        "Aro de Luz LED 26 cm con Trípode ($14)",
-        "Micrófonos Inalámbricos Solapa Dual ($13)",
-        "Graba Reels, clases y ventas con audio e imagen pro ($27 → $24)"
+        "Aro de Luz LED 26 cm con Trípode ($16)",
+        "Micrófonos Inalámbricos Solapa Dual ($15)",
+        "Graba Reels, clases y ventas con audio e imagen pro ($31 → $29)"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "combo-setup-gamer-rgb",
@@ -160,19 +166,20 @@
       "name": "Combo Setup Gamer RGB 3 en 1",
       "badge": "Nuevo · Gamer",
       "badgeType": "green",
-      "price": 39,
-      "oldPrice": 74,
+      "price": 50,
+      "oldPrice": 81,
       "featured": false,
       "images": [
         "assets/products/prod_combo_gamer_rgb.webp",
         "assets/products/prod_audifonos_gamer_rgb.webp"
       ],
       "items": [
-        "Combo Teclado y Mouse Gamer RGB ($17)",
+        "Combo Teclado y Mouse Gamer RGB ($20)",
         "Audífonos Diadema Gamer RGB con Micrófono ($19)",
-        "Mousepad Gamer XL LED RGB 80×30 cm ($12) · Llevas $48 por $39"
+        "Mousepad Gamer XL LED RGB 80×30 cm ($16) · Llevas $55 por $50"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     }
   ],
   "products": [
@@ -190,7 +197,8 @@
         "Compatible con Netflix, YouTube, Disney+, Prime y más",
         "Hasta $34 menos que en tiendas tradicionales ($51–$72)"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "mayorista_confirmado"
     },
     {
       "id": "prod-android-tv",
@@ -206,7 +214,8 @@
         "Conexión Wi-Fi doble banda y puerto HDMI directo",
         "Ideal para darle nueva vida a cualquier televisor"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "mayorista_confirmado"
     },
     {
       "id": "prod-tablet-alcatel",
@@ -222,7 +231,8 @@
         "32 GB de almacenamiento, Wi-Fi y doble cámara",
         "La opción más económica y confiable bajo $50"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "mayorista_confirmado"
     },
     {
       "id": "prod-tablet-kids",
@@ -238,7 +248,8 @@
         "Lista para tareas escolares, YouTube Kids y juegos",
         "Estuche resistente con soporte tipo atril incluido"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "mayorista_confirmado"
     },
     {
       "id": "prod-tablet-10",
@@ -254,7 +265,8 @@
         "Funciona con Wi-Fi o con tarjeta SIM de datos móviles LTE",
         "Estuche protector incluido y doble cámara de 8 MP"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "mayorista_confirmado"
     },
     {
       "id": "prod-echo-pop",
@@ -262,15 +274,16 @@
       "name": "Amazon Echo Pop con Alexa",
       "category": "alexa-smart",
       "categoryLabel": "Alexa y Smart",
-      "price": 39,
-      "marketPrice": 55,
+      "price": 48,
+      "marketPrice": 65,
       "image": "assets/products/prod_echo_pop.webp",
       "summary": "Corneta inteligente compacta con control por voz en español y conexión Bluetooth.",
       "points": [
         "Pide música, alarmas, recordatorios y noticias por voz",
         "Controla bombillos y enchufes inteligentes en casa"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-echo-dot-5",
@@ -278,15 +291,16 @@
       "name": "Amazon Echo Dot 5ta Generación (Alexa)",
       "category": "alexa-smart",
       "categoryLabel": "Alexa y Smart",
-      "price": 55,
-      "marketPrice": 69,
+      "price": 62,
+      "marketPrice": 75,
       "image": "assets/products/prod_echo_dot_5.webp",
       "summary": "Sonido más potente con bajos profundos y sensor de temperatura integrado.",
       "points": [
         "Voces más claras y audio envolvente para sala o cuarto",
         "Compatible con rutinas automáticas del hogar"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-bombillo-smart",
@@ -294,7 +308,7 @@
       "name": "Bombillo Inteligente Wi-Fi RGB (Alexa)",
       "category": "alexa-smart",
       "categoryLabel": "Alexa y Smart",
-      "price": 8,
+      "price": 9,
       "marketPrice": 13,
       "image": "assets/products/prod_bombillo_smart.webp",
       "summary": "Enciende, apaga y cambia colores desde el teléfono o con tu voz usando Alexa.",
@@ -302,7 +316,8 @@
         "Luz blanca cálida, fría y 16 millones de colores",
         "Se conecta directo al Wi-Fi sin concentradores extra"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-cam",
@@ -310,15 +325,16 @@
       "name": "Cámara Inalámbrica tipo Bombillo 360°",
       "category": "alexa-smart",
       "categoryLabel": "Alexa y Smart",
-      "price": 14,
-      "marketPrice": 20,
+      "price": 18,
+      "marketPrice": 24,
       "image": "assets/products/prod_bulb_cam.webp",
       "summary": "Vigila entrada, patio o cuarto desde tu celular sin técnicos ni taladros.",
       "points": [
         "Se enrosca en cualquier sócate estándar en 1 minuto",
         "Visión nocturna, alertas al teléfono y audio en vivo"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-redmi-buds",
@@ -326,7 +342,7 @@
       "name": "Audífonos Inalámbricos Bluetooth (Estuche Carga)",
       "category": "audio-relojes",
       "categoryLabel": "Audio y Relojes",
-      "price": 10,
+      "price": 11,
       "marketPrice": 18,
       "image": "assets/products/prod_redmi_buds.webp",
       "summary": "Ligeros, cómodos y con estuche de carga portátil para música y llamadas claras.",
@@ -334,7 +350,8 @@
         "Precio agresivo de lanzamiento para música y llamadas",
         "Emparejamiento rápido con Android y iPhone"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-smartwatch",
@@ -350,7 +367,8 @@
         "Lee mensajes de WhatsApp y contesta desde la muñeca",
         "Correa de silicona intercambiable y carga magnética"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-corneta-bt",
@@ -358,7 +376,7 @@
       "name": "Corneta Portátil Bluetooth Resistente al Agua",
       "category": "audio-relojes",
       "categoryLabel": "Audio y Relojes",
-      "price": 13,
+      "price": 16,
       "marketPrice": 22,
       "image": "assets/products/prod_corneta_bt.webp",
       "summary": "Sonido potente en tamaño compacto con cordón para llevar a casa, playa o piscina.",
@@ -366,23 +384,25 @@
         "Resistente a salpicaduras y batería de larga duración",
         "Conexión Bluetooth estable y puerto de carga USB-C"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-mic-solapa",
       "sku": "MS-21",
-      "name": "Micrófonos Inalámbricos Solapa Dual (Con Estuche)",
+      "name": "Micrófonos Inalámbricos Solapa Dual (2 Transmisores + Receptor)",
       "category": "audio-relojes",
       "categoryLabel": "Audio y Relojes",
-      "price": 13,
-      "marketPrice": 20,
+      "price": 15,
+      "marketPrice": 22,
       "image": "assets/products/prod_microfono_inalambrico.webp",
       "summary": "Par de micrófonos inalámbricos para grabar Reels, TikTok, clases y entrevistas con audio limpio.",
       "points": [
-        "Incluye 2 transmisores, receptor directo y estuche de carga",
-        "Cancelación de ruido sin aplicaciones (disponible USB-C / iPhone)"
+        "Incluye 2 micrófonos inalámbricos y receptor directo sin aplicaciones",
+        "Cancelación de ruido para Reels, clases y ventas (disponible USB-C / iPhone)"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-ups",
@@ -390,15 +410,16 @@
       "name": "Mini UPS para Fibra Óptica (hasta 8 horas)",
       "category": "luz-apagones",
       "categoryLabel": "Luz y Apagones",
-      "price": 21,
-      "marketPrice": 29,
+      "price": 29,
+      "marketPrice": 42,
       "image": "assets/products/prod_mini_ups.webp",
       "summary": "Sistema de Alimentación Ininterrumpida compacto para tu módem y enrutador.",
       "points": [
         "Mantiene tu internet activo hasta 8 horas sin luz",
         "Cambio automático sin cortar reuniones ni clases"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-powerbank",
@@ -406,15 +427,16 @@
       "name": "Batería Portátil (Power Bank) 20.000 mAh",
       "category": "luz-apagones",
       "categoryLabel": "Luz y Apagones",
-      "price": 19,
-      "marketPrice": 28,
+      "price": 28,
+      "marketPrice": 40,
       "image": "assets/products/prod_powerbank.webp",
       "summary": "Hasta 4 cargas completas para tu celular con pantalla digital de porcentaje exacto.",
       "points": [
         "Carga rápida por puerto USB-C para dos equipos a la vez",
         "Imprescindible para cortes eléctricos y viajes"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-fan",
@@ -430,7 +452,8 @@
         "Sopla mucho más fuerte que los ventiladores básicos",
         "Recargable por cable USB-C, ligero y silencioso"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-cargador-apple",
@@ -446,7 +469,8 @@
         "Carga rápida segura que cuida la salud de tu batería",
         "Llévatelo en combo con Cable Apple Original por $35"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "mayorista_confirmado"
     },
     {
       "id": "prod-gamestick",
@@ -454,15 +478,16 @@
       "name": "Consola Game Stick 4K Retro (2 Controles)",
       "category": "gadgets-regalos",
       "categoryLabel": "Gadgets y Regalos",
-      "price": 18,
-      "marketPrice": 26,
+      "price": 21,
+      "marketPrice": 28,
       "image": "assets/products/prod_game_stick.webp",
       "summary": "Se conecta directo al puerto HDMI del televisor con más de 10.000 clásicos.",
       "points": [
         "Incluye 2 controles inalámbricos listos para jugar",
         "Instalación inmediata sin internet ni mensualidades"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-astro",
@@ -470,15 +495,16 @@
       "name": "Proyector Astronauta de Galaxia",
       "category": "gadgets-regalos",
       "categoryLabel": "Gadgets y Regalos",
-      "price": 14,
-      "marketPrice": 20,
+      "price": 17,
+      "marketPrice": 22,
       "image": "assets/products/prod_astronauta.webp",
       "summary": "Proyecta nebulosas y estrellas en el techo con cabeza magnética orientable.",
       "points": [
         "Incluye control remoto y temporizador de apagado",
         "Regalo favorito para niños, jóvenes y habitaciones"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-g63",
@@ -486,15 +512,16 @@
       "name": "Lámpara Corneta Inteligente G63",
       "category": "gadgets-regalos",
       "categoryLabel": "Gadgets y Regalos",
-      "price": 14,
-      "marketPrice": 20,
+      "price": 17,
+      "marketPrice": 22,
       "image": "assets/products/prod_lampara_g63.webp",
       "summary": "Luz ambiental suave, corneta Bluetooth y base de carga inalámbrica en un equipo.",
       "points": [
         "Elimina el enredo de cables en tu mesa de noche",
         "Colores regulables y sonido claro para tu cuarto"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-agua",
@@ -510,15 +537,16 @@
         "Compatible con botellones estándar de 20 litros",
         "Batería recargable y tubo de acero inoxidable"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-roku-4k",
       "sku": "MS-22",
-      "name": "Roku Express 4K+ Streaming con Control por Voz",
+      "name": "Roku Streaming Stick 4K / 4K+ con Control por Voz",
       "category": "tablets-tv",
       "categoryLabel": "Tablets y TV",
-      "price": 39,
+      "price": 35,
       "marketPrice": 52,
       "image": "assets/products/prod_roku_4k.webp",
       "summary": "Reproductor streaming 4K HDR ultrarrápido con control remoto por voz y botón de encendido para el televisor.",
@@ -526,28 +554,30 @@
         "Compatible con Netflix, YouTube, Disney+, Max, Magis y más",
         "Interfaz sencilla y fluida ideal para toda la familia"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "mayorista_confirmado"
     },
     {
       "id": "prod-fire-tv-max",
       "sku": "MS-23",
-      "name": "Amazon Fire TV Stick 4K Max (Wi-Fi 6E · 16 GB)",
+      "name": "Amazon Fire TV Stick 4K Max Gen 2 (Wi-Fi 6E · 16 GB)",
       "category": "tablets-tv",
       "categoryLabel": "Tablets y TV",
-      "price": 54,
-      "marketPrice": 69,
+      "price": 61,
+      "marketPrice": 72,
       "image": "assets/products/prod_fire_tv_max.webp",
       "summary": "La versión más potente de Fire TV: doble almacenamiento (16 GB), Wi-Fi 6E y control por voz Alexa Enhanced.",
       "points": [
         "Doble espacio para aplicaciones y apertura instantánea en 4K",
         "Control remoto Alexa con botones de volumen y encendido de TV"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "mayorista_confirmado"
     },
     {
       "id": "prod-router-wifi6",
       "sku": "MS-24",
-      "name": "Router Wi-Fi 6 Doble Banda Gigabit (4 Antenas)",
+      "name": "Router Linksys AX2200 Gigabit Wi-Fi 6 + Mesh",
       "category": "tablets-tv",
       "categoryLabel": "Tablets y TV",
       "price": 36,
@@ -558,7 +588,8 @@
         "Doble banda 2,4 GHz y 5 GHz para ver 4K y jugar sin lag",
         "Compatible con fibra óptica (Airtek, NetUno, Inter, Thundernet)"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "mayorista_confirmado"
     },
     {
       "id": "prod-camara-ext-wifi",
@@ -566,15 +597,16 @@
       "name": "Cámara de Seguridad Wi-Fi Exterior Giratoria Full HD",
       "category": "alexa-smart",
       "categoryLabel": "Alexa y Smart",
-      "price": 28,
-      "marketPrice": 40,
+      "price": 34,
+      "marketPrice": 45,
       "image": "assets/products/prod_camara_ext_wifi.webp",
       "summary": "Vigila tu frente, garaje o negocio desde el celular con giro 360°, resistencia a lluvia y visión nocturna a color.",
       "points": [
         "Alertas de movimiento en vivo y audio bidireccional desde la app",
         "Doble antena externa para mejor alcance Wi-Fi en exteriores"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-cinta-led-rgb",
@@ -582,15 +614,16 @@
       "name": "Cinta de Luces LED RGB 5 Metros (Control y App)",
       "category": "alexa-smart",
       "categoryLabel": "Alexa y Smart",
-      "price": 9,
-      "marketPrice": 15,
+      "price": 11,
+      "marketPrice": 16,
       "image": "assets/products/prod_cinta_led_rgb.webp",
       "summary": "Transforma habitaciones, televisores o escritorios gamer con millones de colores y modos rítmicos.",
       "points": [
         "Rollo autoadhesivo de 5 metros con fuente de poder y control",
         "Instalación en 5 minutos sin herramientas"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-enchufe-smart",
@@ -598,15 +631,16 @@
       "name": "Enchufe Inteligente Wi-Fi (Compatible con Alexa)",
       "category": "alexa-smart",
       "categoryLabel": "Alexa y Smart",
-      "price": 11,
-      "marketPrice": 17,
+      "price": 13,
+      "marketPrice": 19,
       "image": "assets/products/prod_enchufe_smart.webp",
       "summary": "Enciende o apaga ventiladores, lámparas o cafeteras desde tu celular o con tu voz usando Alexa.",
       "points": [
         "Programa horarios automáticos de encendido y apagado",
         "Toma americana estándar 110V lista para conectar"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-audifonos-p9max",
@@ -614,15 +648,16 @@
       "name": "Audífonos de Diadema P9 Max Bluetooth",
       "category": "audio-relojes",
       "categoryLabel": "Audio y Relojes",
-      "price": 14,
-      "marketPrice": 20,
+      "price": 17,
+      "marketPrice": 22,
       "image": "assets/products/prod_audifonos_p9max.webp",
       "summary": "Diseño moderno de diadema acolchada con bajos potentes, micrófono para llamadas y ranura MicroSD.",
       "points": [
         "Comodidad para estudio, gimnasio, oficina o viajes",
-        "Hasta $6 menos que en tiendas locales de Maracaibo ($20)"
+        "Por debajo de tiendas físicas locales de Maracaibo ($19,99)"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-karaoke-dual",
@@ -630,15 +665,16 @@
       "name": "Kit Micrófonos Inalámbricos Karaoke Dual",
       "category": "audio-relojes",
       "categoryLabel": "Audio y Relojes",
-      "price": 19,
-      "marketPrice": 28,
+      "price": 22,
+      "marketPrice": 30,
       "image": "assets/products/prod_karaoke_dual.webp",
       "summary": "Dos micrófonos inalámbricos recargables con mini receptor directo para tu corneta: arma el karaoke sin cables.",
       "points": [
         "Cero enredos: enchufa el receptor y canta en segundos",
         "Éxito en fiestas familiares, reuniones y animación"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-audifonos-openear",
@@ -646,15 +682,16 @@
       "name": "Audífonos Deportivos Bluetooth Open-Ear",
       "category": "audio-relojes",
       "categoryLabel": "Audio y Relojes",
-      "price": 13,
-      "marketPrice": 18,
+      "price": 16,
+      "marketPrice": 22,
       "image": "assets/products/prod_audifonos_openear.webp",
       "summary": "Sujeción ergonómica anti-caídas resistentes al sudor con estuche de carga portátil para correr o entrenar.",
       "points": [
         "No se caen al correr ni te aíslan del tráfico en la calle",
         "Bluetooth 5.3 estable con manos libres integrado"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-aro-luz-26cm",
@@ -662,15 +699,16 @@
       "name": "Aro de Luz LED 26 cm con Trípode y Soporte",
       "category": "audio-relojes",
       "categoryLabel": "Audio y Relojes",
-      "price": 14,
-      "marketPrice": 22,
+      "price": 16,
+      "marketPrice": 23,
       "image": "assets/products/prod_aro_luz_26cm.webp",
       "summary": "Iluminación profesional regulable en 3 tonos (cálida, neutra y fría) para Reels, videollamadas y maquillaje.",
       "points": [
         "Incluye soporte flexible central para cualquier teléfono",
         "Alimentación USB compatible con cargador o Power Bank"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-cable-apple",
@@ -686,23 +724,25 @@
         "Compatible con cargadores rápidos USB-C 20W y 35W",
         "Ahorra combinándolo con el Cubo Apple 20W en el Combo CB-03 ($35)"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "mayorista_confirmado"
     },
     {
       "id": "prod-apple-35w-dual",
       "sku": "MS-33",
-      "name": "Cargador Apple 35W Doble Puerto USB-C Original",
+      "name": "Cargador Apple 35W Doble Puerto USB-C Original (NOB)",
       "category": "luz-apagones",
       "categoryLabel": "Luz y Apagones",
-      "price": 34,
-      "marketPrice": 45,
+      "price": 44,
+      "marketPrice": 55,
       "image": "assets/products/prod_apple_35w_dual_solo.webp",
       "summary": "Adaptador compacto original Apple con 2 puertos USB-C simultáneos para cargar iPhone + iPad o MacBook Air.",
       "points": [
         "Carga dos equipos Apple a la vez con voltaje certificado",
         "Clavijas plegables ultracompactas (solo cubo adaptador)"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "mayorista_confirmado"
     },
     {
       "id": "prod-powerbank-magsafe",
@@ -710,15 +750,16 @@
       "name": "Power Bank Magnética MagSafe 10.000 mAh",
       "category": "luz-apagones",
       "categoryLabel": "Luz y Apagones",
-      "price": 22,
-      "marketPrice": 32,
+      "price": 29,
+      "marketPrice": 38,
       "image": "assets/products/prod_powerbank_magsafe.webp",
       "summary": "Se adhiere imantada a la espalda de tu iPhone para recargar sin cables mientras caminas o trabajas.",
       "points": [
         "Carga inalámbrica magnética + puerto USB-C carga rápida",
         "Compacta y liviana para el bolsillo o cartera"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-lampara-emergencia",
@@ -726,15 +767,16 @@
       "name": "Lámpara LED de Emergencia 30W Recargable USB-C",
       "category": "luz-apagones",
       "categoryLabel": "Luz y Apagones",
-      "price": 9,
-      "marketPrice": 13,
+      "price": 11,
+      "marketPrice": 15,
       "image": "assets/products/prod_lampara_emergencia_30w.webp",
       "summary": "Ilumina habitaciones completas cuando se va la luz con gancho colgante y carga directa USB-C.",
       "points": [
         "Batería recargable de larga duración y múltiples niveles de brillo",
         "Ideal para apagones, pasillos, cocina y acampar"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-reflector-solar",
@@ -742,15 +784,16 @@
       "name": "Reflector Solar Exterior LED con Sensor de Movimiento",
       "category": "luz-apagones",
       "categoryLabel": "Luz y Apagones",
-      "price": 12,
-      "marketPrice": 19,
+      "price": 15,
+      "marketPrice": 22,
       "image": "assets/products/prod_reflector_solar.webp",
       "summary": "Se carga todo el día con el sol de Maracaibo y enciende automático al detectar movimiento, incluso sin luz.",
       "points": [
         "Cero cables eléctricos y resistente a sol y lluvia",
         "Seguridad automática para frentes, patios y garajes"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-regleta-usb",
@@ -758,15 +801,16 @@
       "name": "Regleta Protectora de Voltaje 6 Tomas + 4 USB",
       "category": "luz-apagones",
       "categoryLabel": "Luz y Apagones",
-      "price": 10,
-      "marketPrice": 16,
+      "price": 13,
+      "marketPrice": 19,
       "image": "assets/products/prod_regleta_usb.webp",
       "summary": "Conecta hasta 10 equipos a la vez (6 tomas + 3 USB-A + 1 USB-C) con protección contra picos y bajones.",
       "points": [
         "Interruptor de seguridad contra sobrecargas",
         "Ahorra cargadores cargando celulares directo en sus puertos USB"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-inversor-200w",
@@ -774,7 +818,7 @@
       "name": "Inversor de Corriente 200W para Carro (Starlink y Laptop)",
       "category": "carros-motos",
       "categoryLabel": "Carros y Motos",
-      "price": 26,
+      "price": 27,
       "marketPrice": 38,
       "image": "assets/products/prod_inversor_200w.webp",
       "summary": "Convierte el encendedor 12V de tu carro en 2 tomas 110V + puertos USB rápidos para Starlink Mini, laptops o routers.",
@@ -782,7 +826,8 @@
         "Indispensable para trabajar en ruta o emergencias de luz",
         "Protección contra sobrecalentamiento y sobrecarga"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "mayorista_confirmado"
     },
     {
       "id": "prod-aspiradora-portatil",
@@ -790,15 +835,16 @@
       "name": "Aspiradora Inalámbrica Portátil 2 en 1 (Carro y Casa)",
       "category": "carros-motos",
       "categoryLabel": "Carros y Motos",
-      "price": 15,
-      "marketPrice": 24,
+      "price": 18,
+      "marketPrice": 26,
       "image": "assets/products/prod_aspiradora_portatil.webp",
       "summary": "Limpia asientos del carro, alfombras, escritorios y rincones sin cables con boquillas intercambiables y filtro lavable.",
       "points": [
         "Compacta para guardar en la guantera y recargable por USB",
         "Incluye boquilla fina y cepillo para polvo y migas"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-hidrojet-portatil",
@@ -814,7 +860,8 @@
         "Incluye batería recargable, manguera con filtro y botella espumera",
         "Se paga solo en 2 lavadas de carro en Maracaibo"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-transmisor-fm",
@@ -822,15 +869,16 @@
       "name": "Transmisor FM Bluetooth para Carro + Carga Rápida",
       "category": "carros-motos",
       "categoryLabel": "Carros y Motos",
-      "price": 8,
-      "marketPrice": 12,
+      "price": 9,
+      "marketPrice": 14,
       "image": "assets/products/prod_transmisor_fm.webp",
       "summary": "Pon Spotify y llamadas manos libres por Bluetooth en cualquier radio de carro mientras cargas dos teléfonos.",
       "points": [
         "Pantalla LED de frecuencia + puerto USB-A y USB-C carga rápida",
         "Se conecta directo al encendedor en 10 segundos"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-soporte-moto",
@@ -838,15 +886,16 @@
       "name": "Soporte Antivibración 6 Garras para Moto y Bicicleta",
       "category": "carros-motos",
       "categoryLabel": "Carros y Motos",
-      "price": 6,
-      "marketPrice": 10,
+      "price": 8,
+      "marketPrice": 12,
       "image": "assets/products/prod_soporte_moto.webp",
       "summary": "Agarre mecánico de 6 garras con gomas protectoras que asegura tu teléfono en huecos, lluvia y deliveries.",
       "points": [
         "Ajuste universal para cualquier tamaño de celular",
         "Ideal para motorizados, delivery y ciclistas"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-intercom-moto",
@@ -854,15 +903,16 @@
       "name": "Intercomunicador Bluetooth para Casco de Moto",
       "category": "carros-motos",
       "categoryLabel": "Carros y Motos",
-      "price": 17,
-      "marketPrice": 24,
+      "price": 24,
+      "marketPrice": 32,
       "image": "assets/products/prod_intercom_moto.webp",
       "summary": "Escucha música, GPS y responde llamadas sin soltar el manubrio ni quitarte el casco, con reducción de viento.",
       "points": [
         "Instalación sencilla con parlantes delgados dentro del casco",
         "Batería de larga duración resistente a salpicaduras"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-candado-alarma",
@@ -870,15 +920,16 @@
       "name": "Candado de Alarma Sonora 110 dB (Moto y Portón)",
       "category": "carros-motos",
       "categoryLabel": "Carros y Motos",
-      "price": 10,
-      "marketPrice": 15,
+      "price": 12,
+      "marketPrice": 17,
       "image": "assets/products/prod_candado_alarma.webp",
       "summary": "Acero endurecido con sensor de vibración: dispara una sirena ensordecedora de 110 dB al primer intento de robo.",
       "points": [
         "Funciona en modo normal o modo alarma activa con doble llave",
         "Perfecto para motos, bicicletas, santamarías y rejas"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-combo-gamer-rgb",
@@ -886,47 +937,50 @@
       "name": "Combo Teclado + Mouse Gamer RGB Iluminado",
       "category": "oficina-gamer",
       "categoryLabel": "Oficina y Gamer",
-      "price": 17,
-      "marketPrice": 25,
+      "price": 20,
+      "marketPrice": 28,
       "image": "assets/products/prod_combo_gamer_rgb.webp",
       "summary": "Renueva tu escritorio con teclado retroiluminado arcoíris y mouse óptico gamer listos para conectar por USB.",
       "points": [
         "Compatible con PC, laptops y consolas sin instalar programas",
         "Diseño ergonómico ideal para jugar, estudiar o trabajar de noche"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-ssd-480gb",
       "sku": "MS-46",
-      "name": "Unidad de Estado Sólido (SSD) 480 GB SATA III",
+      "name": "Unidad de Estado Sólido (SSD) ADATA 512 GB SATA III",
       "category": "oficina-gamer",
       "categoryLabel": "Oficina y Gamer",
-      "price": 36,
-      "marketPrice": 48,
+      "price": 84,
+      "marketPrice": 98,
       "image": "assets/products/prod_ssd_480gb.webp",
       "summary": "Revive tu laptop o computadora lenta: enciende Windows hasta 10 veces más rápido que un disco mecánico viejo.",
       "points": [
-        "480 GB de espacio rápido, silencioso y resistente a golpes",
-        "Compatible con casi cualquier laptop o PC de escritorio (SATA 2,5\")"
+        "512 GB de almacenamiento rápido SATA III (2,5\"), silencioso y resistente a golpes",
+        "Marca ADATA original con garantía — ideal para laptops y PC de escritorio"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "mayorista_confirmado"
     },
     {
       "id": "prod-microsd-128gb",
       "sku": "MS-47",
-      "name": "Memoria MicroSD 128 GB Clase 10 (Con Adaptador)",
+      "name": "Memoria MicroSD 128 GB Clase 3 (Con Adaptador)",
       "category": "oficina-gamer",
       "categoryLabel": "Oficina y Gamer",
-      "price": 11,
-      "marketPrice": 16,
+      "price": 20,
+      "marketPrice": 26,
       "image": "assets/products/prod_microsd_128gb.webp",
       "summary": "Amplía la memoria de tu celular, tablet, cámara de seguridad Wi-Fi o consola con velocidad Clase 10.",
       "points": [
         "Incluye adaptador SD para laptops y cámaras fotográficas",
         "Perfecta para grabar video continuo en tu Cámara Bombillo 360°"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "mayorista_confirmado"
     },
     {
       "id": "prod-mouse-inalambrico",
@@ -934,15 +988,16 @@
       "name": "Mouse Inalámbrico Ergonómico Recargable Silencioso",
       "category": "oficina-gamer",
       "categoryLabel": "Oficina y Gamer",
-      "price": 8,
-      "marketPrice": 13,
+      "price": 10,
+      "marketPrice": 15,
       "image": "assets/products/prod_mouse_inalambrico.webp",
       "summary": "Olvídate de comprar pilas: diseño delgado con clic silencioso, batería recargable y mini receptor USB.",
       "points": [
         "Ideal para oficina, universidad, viajes y teletrabajo",
         "Se carga rápido y funciona en Windows, Mac y tablets"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-kit-limpiador-7en1",
@@ -950,15 +1005,16 @@
       "name": "Kit Limpiador 7 en 1 para Teclado, Audífonos y Pantalla",
       "category": "oficina-gamer",
       "categoryLabel": "Oficina y Gamer",
-      "price": 5,
-      "marketPrice": 8,
+      "price": 6,
+      "marketPrice": 9,
       "image": "assets/products/prod_kit_limpiador_7en1.webp",
       "summary": "Estuche compacto con cepillo retráctil, lápiz limpiador para audífonos, spray, microfibra y extractor de teclas.",
       "points": [
-        "Precio imán de $5 ideal para completar tu pedido o regalar",
+        "Precio imán de $6 ideal para completar tu pedido o regalar",
         "Deja como nuevos celulares, AirPods, laptops y teclados"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-selfie-tripode",
@@ -974,23 +1030,25 @@
         "Cabe plegado en cualquier bolso para viajes, paseos y Reels",
         "Top viral de Maracaibo (+32K vistas en competencia local)"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-llavero-gps",
       "sku": "MS-51",
-      "name": "Mini Llavero Rastreador Bluetooth Anti-Pérdida",
+      "name": "Llavero Rastreador Inteligente Air Tracker (Apple Find My)",
       "category": "gadgets-regalos",
       "categoryLabel": "Gadgets y Regalos",
-      "price": 5,
-      "marketPrice": 8,
+      "price": 8,
+      "marketPrice": 12,
       "image": "assets/products/prod_llavero_gps.webp",
-      "summary": "Haz sonar tus llaves, cartera, bolso o collar de tu mascota desde el celular en segundos.",
+      "summary": "Ubica tus llaves, cartera, bolso o mochila desde tu iPhone en segundos (disponible individual o en Pack x4 por $26).",
       "points": [
-        "Precio imán de $5 — compra de impulso perfecta para todos",
-        "También sirve como disparador remoto para fotos"
+        "Compatible con la red Buscar (Find My) · Precio individual $8",
+        "También disponible en Pack x4 cerrado por $26 ($6,50 c/u)"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "mayorista_confirmado"
     },
     {
       "id": "prod-masajeador-cuello",
@@ -998,31 +1056,33 @@
       "name": "Masajeador Eléctrico de Cuello y Hombros con Calor USB-C",
       "category": "gadgets-regalos",
       "categoryLabel": "Gadgets y Regalos",
-      "price": 22,
-      "marketPrice": 32,
+      "price": 26,
+      "marketPrice": 36,
       "image": "assets/products/prod_masajeador_cuello.webp",
       "summary": "Alivia la tensión del cuello, espalda y hombros con nodos giratorios shiatsu y calor relajante sin cables.",
       "points": [
         "Batería recargable USB-C y 3 niveles de intensidad",
         "Regalo estrella para papás, oficina y descanso en casa"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-control-ps5",
       "sku": "MS-53",
-      "name": "Control Inalámbrico PS5 DualSense Original (Blanco)",
+      "name": "Control Inalámbrico PS5 DualSense (Blanco / Especiales)",
       "category": "oficina-gamer",
       "categoryLabel": "Oficina y Gamer",
-      "price": 78,
-      "marketPrice": 95,
+      "price": 52,
+      "marketPrice": 75,
       "image": "assets/products/prod_control_ps5.webp",
       "summary": "Control inalámbrico original DualSense para PlayStation 5 y PC con retroalimentación háptica, gatillos adaptativos y micrófono integrado.",
       "points": [
         "Compatible con PS5, PC, Mac y dispositivos móviles vía Bluetooth o USB-C",
         "Batería interna recargable y conector de audífonos de 3,5 mm"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "mayorista_confirmado"
     },
     {
       "id": "prod-control-ps4",
@@ -1030,15 +1090,16 @@
       "name": "Control Inalámbrico PS4 DualShock 4 (Negro)",
       "category": "oficina-gamer",
       "categoryLabel": "Oficina y Gamer",
-      "price": 22,
-      "marketPrice": 32,
+      "price": 15,
+      "marketPrice": 23,
       "image": "assets/products/prod_control_ps4.webp",
       "summary": "Control inalámbrico para PlayStation 4 y PC con panel táctil, barra de luz LED, vibración doble y conector de audífonos de 3,5 mm.",
       "points": [
         "Conexión Bluetooth estable para PS4, PC y teléfonos Android",
         "Excelente relación calidad-precio para partidas locales de dos jugadores"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "mayorista_confirmado"
     },
     {
       "id": "prod-control-xbox",
@@ -1046,15 +1107,16 @@
       "name": "Control Inalámbrico Xbox Series X|S (Negro Carbón · Xbox y PC)",
       "category": "oficina-gamer",
       "categoryLabel": "Oficina y Gamer",
-      "price": 68,
-      "marketPrice": 85,
+      "price": 79,
+      "marketPrice": 98,
       "image": "assets/products/prod_control_xbox.webp",
       "summary": "Control inalámbrico oficial Xbox Series X|S con agarre texturizado, cruceta híbrida de alta precisión y emparejamiento rápido Bluetooth.",
       "points": [
         "Compatible con Xbox Series X|S, Xbox One, Windows PC, Android e iOS",
         "Botón dedicado Compartir y entrada directa de audífonos de 3,5 mm"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-base-carga-ps5",
@@ -1062,15 +1124,16 @@
       "name": "Base Cargadora Doble para Controles PS5 (Indicador LED)",
       "category": "oficina-gamer",
       "categoryLabel": "Oficina y Gamer",
-      "price": 16,
-      "marketPrice": 24,
+      "price": 19,
+      "marketPrice": 26,
       "image": "assets/products/prod_base_carga_ps5.webp",
       "summary": "Carga dos controles DualSense de PS5 al mismo tiempo sin ocupar puertos frontales de la consola, con indicador LED frontal de estado.",
       "points": [
         "Carga rápida por pines inferiores: solo apoya el control y empieza a cargar",
         "Incluye cable trenzado USB-C a USB-A y mantiene tu zona de juego ordenada"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-audifonos-gamer-rgb",
@@ -1086,7 +1149,8 @@
         "Conector universal 3,5 mm de 4 polos (audio + micrófono) para PS4, PS5, Xbox y PC",
         "Conector USB-A dedicado para encender la iluminación LED RGB"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-mousepad-xl-rgb",
@@ -1094,15 +1158,16 @@
       "name": "Mousepad Gamer XL Antideslizante con Borde LED RGB (80 × 30 cm)",
       "category": "oficina-gamer",
       "categoryLabel": "Oficina y Gamer",
-      "price": 12,
-      "marketPrice": 19,
+      "price": 16,
+      "marketPrice": 24,
       "image": "assets/products/prod_mousepad_xl_rgb.webp",
       "summary": "Alfombrilla panorámica de 80 × 30 cm para teclado y mouse con superficie microtexturizada, base de goma antideslizante y borde LED RGB.",
       "points": [
         "Botón físico integrado para alternar colores fijos y efectos RGB",
         "Borde reforzado resistente y conexión directa USB-A sin programas"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-base-enfriadora-rgb",
@@ -1110,15 +1175,16 @@
       "name": "Base Enfriadora RGB con 5 Ventiladores para Laptop Gamer (Hasta 17\")",
       "category": "oficina-gamer",
       "categoryLabel": "Oficina y Gamer",
-      "price": 18,
-      "marketPrice": 28,
+      "price": 22,
+      "marketPrice": 30,
       "image": "assets/products/prod_base_enfriadora_rgb.webp",
       "summary": "Protege tu laptop del calor venezolano con 5 ventiladores silenciosos iluminados, rejilla metálica, soporte ergonómico y tiras laterales RGB.",
       "points": [
         "Panel frontal de control (encendido, velocidad -/+ y modo RGB) con 2 topes antideslizantes",
         "Compatible con laptops de 12\" a 17\" e incluye cable de alimentación USB-A"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     },
     {
       "id": "prod-consola-r36s",
@@ -1126,15 +1192,16 @@
       "name": "Consola Portátil Retro R36S (Pantalla 3,5\" IPS · +15.000 Juegos)",
       "category": "oficina-gamer",
       "categoryLabel": "Oficina y Gamer",
-      "price": 42,
-      "marketPrice": 58,
+      "price": 49,
+      "marketPrice": 62,
       "image": "assets/products/prod_consola_r36s.webp",
       "summary": "Consola portátil viral con carcasa translúcida, pantalla IPS nítida de 3,5 pulgadas, doble joystick analógico y más de 15.000 clásicos integrados.",
       "points": [
         "Emula PS1, PSP, Nintendo 64, Super Nintendo, Game Boy Advance y Arcade",
         "Batería recargable USB-C de larga duración ideal para viajes y apagones"
       ],
-      "inStock": true
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada"
     }
   ]
 }
