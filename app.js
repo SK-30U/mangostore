@@ -2,425 +2,268 @@ let WHATSAPP_NUMBER = "584146470072";
 
 let HERO_SPOTLIGHT = [
   {
-    id: "prod-fire-tv",
-    label: "Fire TV Stick 4K",
-    price: 38,
-    marketPrice: 51,
-    image: "assets/products/prod_fire_tv_4k.webp"
+    "id": "prod-control-ps4",
+    "label": "Control PS4 DualShock",
+    "price": 15,
+    "marketPrice": 23,
+    "image": "assets/products/prod_control_ps4.webp"
   },
   {
-    id: "prod-tablet-alcatel",
-    label: "Tablet Alcatel 7\"",
-    price: 48,
-    marketPrice: 58,
-    image: "assets/products/prod_tablet_alcatel_7.webp"
+    "id": "prod-philips-60w-gan",
+    "label": "Philips 60W GaN + 2m",
+    "price": 17,
+    "marketPrice": 28,
+    "image": "assets/products/prod_philips_60w_gan.webp"
   },
   {
-    id: "prod-echo-pop",
-    label: "Alexa Echo Pop",
-    price: 39,
-    marketPrice: 55,
-    image: "assets/products/prod_echo_pop.webp"
+    "id": "prod-roku-4k",
+    "label": "Roku Stick 4K+",
+    "price": 35,
+    "marketPrice": 52,
+    "image": "assets/products/prod_roku_4k.webp"
   },
   {
-    id: "prod-ups",
-    label: "Mini UPS 8 horas",
-    price: 21,
-    marketPrice: 29,
-    image: "assets/products/prod_mini_ups.webp"
+    "id": "prod-fire-tv",
+    "label": "Fire TV Stick 4K",
+    "price": 38,
+    "marketPrice": 51,
+    "image": "assets/products/prod_fire_tv_4k.webp"
   }
 ];
 
 let COMBOS = [
   {
-    id: "combo-alexa",
-    sku: "CB-01",
-    name: "Combo Casa Smart Alexa",
-    badge: "Favorito Smart",
-    badgeType: "green",
-    price: 45,
-    oldPrice: 68,
-    featured: true,
-    images: ["assets/products/prod_echo_pop.webp", "assets/products/prod_bombillo_smart.webp"],
-    items: [
-      "Amazon Echo Pop con asistente Alexa",
-      "Bombillo Inteligente Wi-Fi RGB",
-      "Ahorro real sobre precios individuales ($47 → $45)"
-    ]
+    "id": "combo-fibra-streaming",
+    "sku": "CB-08",
+    "name": "Combo Fibra Wi-Fi 6 + Roku 4K+",
+    "badge": "Verificado · Ahorro Real",
+    "badgeType": "green",
+    "price": 68,
+    "oldPrice": 100,
+    "featured": true,
+    "images": [
+      "assets/products/prod_router_wifi6.webp",
+      "assets/products/prod_roku_4k.webp"
+    ],
+    "items": [
+      "Router Linksys AX2200 Gigabit Wi-Fi 6 + Mesh ($36)",
+      "Roku Streaming Stick 4K / 4K+ con Control por Voz ($35)",
+      "Ahorro real ($71 → $68) · Internet rápido y TV 4K sin lag"
+    ],
+    "inStock": true,
+    "priceVerification": "mayorista_confirmado"
   },
   {
-    id: "combo-casa",
-    sku: "CB-02",
-    name: "Combo Casa Práctica 3 en 1",
-    badge: "Ahorro Real $25",
-    badgeType: "yellow",
-    price: 25,
-    oldPrice: 44,
-    featured: false,
-    images: ["assets/products/prod_bulb_cam.webp", "assets/products/prod_dispensador_agua.webp"],
-    items: [
-      "Cámara Inalámbrica tipo Bombillo 360° ($14)",
+    "id": "combo-alexa",
+    "sku": "CB-01",
+    "name": "Combo Casa Smart Alexa",
+    "badge": "Favorito Smart",
+    "badgeType": "green",
+    "price": 54,
+    "oldPrice": 78,
+    "featured": true,
+    "images": [
+      "assets/products/prod_echo_pop.webp",
+      "assets/products/prod_bombillo_smart.webp"
+    ],
+    "items": [
+      "Amazon Echo Pop con asistente Alexa ($48)",
+      "Bombillo Inteligente Wi-Fi RGB ($9)",
+      "Ahorro real sobre precios individuales ($57 → $54)"
+    ],
+    "inStock": true,
+    "priceVerification": "lista_publica_verificada"
+  },
+  {
+    "id": "combo-casa",
+    "sku": "CB-02",
+    "name": "Combo Casa Práctica 3 en 1",
+    "badge": "Ahorro Real $31",
+    "badgeType": "yellow",
+    "price": 31,
+    "oldPrice": 48,
+    "featured": false,
+    "images": [
+      "assets/products/prod_bulb_cam.webp",
+      "assets/products/prod_dispensador_agua.webp"
+    ],
+    "items": [
+      "Cámara Inalámbrica tipo Bombillo 360° ($18)",
       "Dispensador Eléctrico de Agua ($7)",
-      "Bombillo Inteligente Wi-Fi RGB ($8) · Llevas $29 por $25"
-    ]
+      "Bombillo Inteligente Wi-Fi RGB ($9) · Llevas $34 por $31"
+    ],
+    "inStock": true,
+    "priceVerification": "lista_publica_verificada"
   },
   {
-    id: "combo-apple",
-    sku: "CB-03",
-    name: "Combo Carga Apple Original",
-    badge: "Original Apple",
-    badgeType: "orange",
-    price: 35,
-    oldPrice: 44,
-    featured: false,
-    images: ["assets/products/prod_apple_20w_solo.webp", "assets/products/prod_apple_cable_solo.webp"],
-    items: [
-      "Cargador Apple 20W USB-C Original",
-      "Cable Apple USB-C a Lightning 1 m Original",
-      "Protege la salud de la batería de tu iPhone"
-    ]
+    "id": "combo-apple",
+    "sku": "CB-03",
+    "name": "Combo Carga Apple Original",
+    "badge": "Original Apple",
+    "badgeType": "orange",
+    "price": 35,
+    "oldPrice": 44,
+    "featured": false,
+    "images": [
+      "assets/products/prod_apple_20w_solo.webp",
+      "assets/products/prod_apple_cable_solo.webp"
+    ],
+    "items": [
+      "Cargador Apple 20W USB-C Original ($18)",
+      "Cable Apple USB-C a Lightning 1 m Original ($19)",
+      "Ahorro real ($37 → $35) · Protege la salud de tu batería"
+    ],
+    "inStock": true,
+    "priceVerification": "mayorista_confirmado"
   },
   {
-    id: "combo-apagon",
-    sku: "CB-04",
-    name: "Combo Anti-Apagón Pro",
-    badge: "Más buscado",
-    badgeType: "green",
-    price: 30,
-    oldPrice: 45,
-    featured: false,
-    images: ["assets/products/prod_mini_ups.webp", "assets/products/prod_mini_fan.webp"],
-    items: [
-      "Mini UPS fibra óptica (hasta 8 horas)",
-      "Mini Ventilador Turbo recargable",
-      "Internet activo y aire fresco sin luz ($32 → $30)"
-    ]
+    "id": "combo-apagon",
+    "sku": "CB-04",
+    "name": "Combo Anti-Apagón Pro",
+    "badge": "Más buscado",
+    "badgeType": "green",
+    "price": 38,
+    "oldPrice": 58,
+    "featured": false,
+    "images": [
+      "assets/products/prod_mini_ups.webp",
+      "assets/products/prod_mini_fan.webp"
+    ],
+    "items": [
+      "Mini UPS fibra óptica (hasta 8 horas) ($29)",
+      "Mini Ventilador Turbo recargable ($11)",
+      "Internet activo y aire fresco sin luz ($40 → $38)"
+    ],
+    "inStock": true,
+    "priceVerification": "lista_publica_verificada"
+  },
+  {
+    "id": "combo-moto",
+    "sku": "CB-05",
+    "name": "Combo Moto Segura 2 en 1",
+    "badge": "Favorito Motos",
+    "badgeType": "orange",
+    "price": 18,
+    "oldPrice": 29,
+    "featured": false,
+    "images": [
+      "assets/products/prod_soporte_moto.webp",
+      "assets/products/prod_candado_alarma.webp"
+    ],
+    "items": [
+      "Soporte Antivibración 6 Garras para Moto ($8)",
+      "Candado de Alarma Sonora 110 dB ($12)",
+      "Protege tu celular y tu moto en un solo combo ($20 → $18)"
+    ],
+    "inStock": true,
+    "priceVerification": "lista_publica_verificada",
+    "marketPrice": 29
+  },
+  {
+    "id": "combo-creador",
+    "sku": "CB-06",
+    "name": "Combo Creador de Contenido",
+    "badge": "Ahorro Real",
+    "badgeType": "green",
+    "price": 28,
+    "oldPrice": 45,
+    "featured": false,
+    "images": [
+      "assets/products/prod_aro_luz_26cm.webp",
+      "assets/products/prod_microfono_inalambrico.webp"
+    ],
+    "items": [
+      "Aro de Luz LED 26 cm con Trípode ($16)",
+      "Micrófonos Inalámbricos Solapa Dual ($15)",
+      "Graba Reels, clases y ventas con luz y audio pro ($31 → $28)"
+    ],
+    "inStock": true,
+    "priceVerification": "lista_publica_verificada",
+    "marketPrice": 45
+  },
+  {
+    "id": "combo-setup-gamer-rgb",
+    "sku": "CB-07",
+    "name": "Combo Setup Gamer RGB 3 en 1",
+    "badge": "Nuevo · Gamer",
+    "badgeType": "green",
+    "price": 45,
+    "oldPrice": 81,
+    "featured": false,
+    "images": [
+      "assets/products/prod_combo_gamer_rgb.webp",
+      "assets/products/prod_audifonos_gamer_rgb.webp"
+    ],
+    "items": [
+      "Combo Teclado y Mouse Gamer RGB ($15)",
+      "Audífonos Diadema Gamer RGB con Micrófono ($19)",
+      "Mousepad Gamer XL LED RGB 80×30 cm ($16) · Llevas $50 por $45"
+    ],
+    "inStock": true,
+    "priceVerification": "lista_publica_verificada",
+    "marketPrice": 81
   }
 ];
 
 let PRODUCTS = [
-  // Tablets y TV (5 — calibrados contra @somostiendas911, Sigma y GoStore)
   {
-    id: "prod-fire-tv",
-    sku: "MS-01",
-    name: "Amazon Fire TV Stick 4K (3ra Generación)",
-    category: "tablets-tv",
-    categoryLabel: "Tablets y TV",
-    price: 38,
-    marketPrice: 51,
-    image: "assets/products/prod_fire_tv_4k.webp",
-    summary: "Convierte cualquier televisor en Smart TV 4K rápida con control remoto por voz Alexa.",
-    points: [
+    "id": "prod-fire-tv",
+    "sku": "MS-01",
+    "name": "Amazon Fire TV Stick 4K (3ra Generación)",
+    "category": "tablets-tv",
+    "categoryLabel": "Tablets y TV",
+    "price": 38,
+    "marketPrice": 51,
+    "image": "assets/products/prod_fire_tv_4k.webp",
+    "summary": "Convierte cualquier televisor en Smart TV 4K rápida con control remoto por voz Alexa.",
+    "points": [
       "Compatible con Netflix, YouTube, Disney+, Prime y más",
       "Hasta $34 menos que en tiendas tradicionales ($51–$72)"
     ]
   },
   {
-    id: "prod-android-tv",
-    sku: "MS-02",
-    name: "Android TV Stick 4K Ultra HD",
-    category: "tablets-tv",
-    categoryLabel: "Tablets y TV",
-    price: 31,
-    marketPrice: 38,
-    image: "assets/products/prod_android_tv_stick.webp",
-    summary: "Opción económica en resolución 4K con Google Play Store y control remoto incluido.",
-    points: [
-      "Conexión Wi-Fi doble banda y puerto HDMI directo",
-      "Ideal para darle nueva vida a cualquier televisor"
+    "id": "prod-roku-4k",
+    "sku": "MS-22",
+    "name": "Roku Streaming Stick 4K / 4K+ con Control por Voz",
+    "category": "tablets-tv",
+    "categoryLabel": "Tablets y TV",
+    "price": 35,
+    "marketPrice": 52,
+    "image": "assets/products/prod_roku_4k.webp",
+    "summary": "Reproductor streaming 4K HDR ultrarrápido con control remoto por voz y botón de encendido para el televisor.",
+    "points": [
+      "Compatible con Netflix, YouTube, Disney+, Max, Magis y más",
+      "Interfaz sencilla y fluida ideal para toda la familia"
     ]
   },
   {
-    id: "prod-tablet-alcatel",
-    sku: "MS-03",
-    name: "Tablet Alcatel Tab 7\" (32 GB · Android)",
-    category: "tablets-tv",
-    categoryLabel: "Tablets y TV",
-    price: 48,
-    marketPrice: 58,
-    image: "assets/products/prod_tablet_alcatel_7.webp",
-    summary: "Tablet compacta con soporte trasero integrado, ideal para niños, tareas y videos.",
-    points: [
-      "32 GB de almacenamiento, Wi-Fi y doble cámara",
-      "La opción más económica y confiable bajo $50"
+    "id": "prod-control-ps4",
+    "sku": "MS-54",
+    "name": "Control Inalámbrico PS4 DualShock 4 (Negro)",
+    "category": "oficina-gamer",
+    "categoryLabel": "Oficina y Gamer",
+    "price": 15,
+    "marketPrice": 23,
+    "image": "assets/products/prod_control_ps4.webp",
+    "summary": "Control inalámbrico para PlayStation 4 y PC con panel táctil, barra de luz LED, vibración doble y conector de audífonos de 3,5 mm.",
+    "points": [
+      "Conexión Bluetooth estable para PS4, PC y teléfonos Android",
+      "Excelente relación calidad-precio para partidas locales de dos jugadores"
     ]
   },
   {
-    id: "prod-tablet-kids",
-    sku: "MS-04",
-    name: "Tablet 7\" + Cover Protector (32 GB / 8 GB RAM)",
-    category: "tablets-tv",
-    categoryLabel: "Tablets y TV",
-    price: 60,
-    marketPrice: 75,
-    image: "assets/products/prod_tablet_kids.webp",
-    summary: "Procesador Octa Core, Android, Wi-Fi, Bluetooth y estuche protector incluido.",
-    points: [
-      "Lista para tareas escolares, YouTube Kids y juegos",
-      "Estuche resistente con soporte tipo atril incluido"
-    ]
-  },
-  {
-    id: "prod-tablet-10",
-    sku: "MS-05",
-    name: "Tablet Dialn S10 10\" LTE (64 GB / 4 GB RAM + Estuche)",
-    category: "tablets-tv",
-    categoryLabel: "Tablets y TV",
-    price: 104,
-    marketPrice: 130,
-    image: "assets/products/prod_tablet_10.webp",
-    summary: "Pantalla grande 10\" HD, Android 13, batería de 5.000 mAh, ranura SIM celular LTE (no solo Wi-Fi) y estuche.",
-    points: [
-      "Funciona con Wi-Fi o con tarjeta SIM de datos móviles LTE",
-      "Estuche protector incluido y doble cámara de 8 MP"
-    ]
-  },
-
-  // Alexa y Hogar Smart (4)
-  {
-    id: "prod-echo-pop",
-    sku: "MS-06",
-    name: "Amazon Echo Pop con Alexa",
-    category: "alexa-smart",
-    categoryLabel: "Alexa y Smart",
-    price: 39,
-    marketPrice: 55,
-    image: "assets/products/prod_echo_pop.webp",
-    summary: "Corneta inteligente compacta con control por voz en español y conexión Bluetooth.",
-    points: [
-      "Pide música, alarmas, recordatorios y noticias por voz",
-      "Controla bombillos y enchufes inteligentes en casa"
-    ]
-  },
-  {
-    id: "prod-echo-dot-5",
-    sku: "MS-07",
-    name: "Amazon Echo Dot 5ta Generación (Alexa)",
-    category: "alexa-smart",
-    categoryLabel: "Alexa y Smart",
-    price: 55,
-    marketPrice: 69,
-    image: "assets/products/prod_echo_dot_5.webp",
-    summary: "Sonido más potente con bajos profundos y sensor de temperatura integrado.",
-    points: [
-      "Voces más claras y audio envolvente para sala o cuarto",
-      "Compatible con rutinas automáticas del hogar"
-    ]
-  },
-  {
-    id: "prod-bombillo-smart",
-    sku: "MS-08",
-    name: "Bombillo Inteligente Wi-Fi RGB (Alexa)",
-    category: "alexa-smart",
-    categoryLabel: "Alexa y Smart",
-    price: 8,
-    marketPrice: 13,
-    image: "assets/products/prod_bombillo_smart.webp",
-    summary: "Enciende, apaga y cambia colores desde el teléfono o con tu voz usando Alexa.",
-    points: [
-      "Luz blanca cálida, fría y 16 millones de colores",
-      "Se conecta directo al Wi-Fi sin concentradores extra"
-    ]
-  },
-  {
-    id: "prod-cam",
-    sku: "MS-09",
-    name: "Cámara Inalámbrica tipo Bombillo 360°",
-    category: "alexa-smart",
-    categoryLabel: "Alexa y Smart",
-    price: 14,
-    marketPrice: 20,
-    image: "assets/products/prod_bulb_cam.webp",
-    summary: "Vigila entrada, patio o cuarto desde tu celular sin técnicos ni taladros.",
-    points: [
-      "Se enrosca en cualquier sócate estándar en 1 minuto",
-      "Visión nocturna, alertas al teléfono y audio en vivo"
-    ]
-  },
-
-  // Audio y Relojes (4)
-  {
-    id: "prod-redmi-buds",
-    sku: "MS-10",
-    name: "Audífonos Inalámbricos Bluetooth (Estuche Carga)",
-    category: "audio-relojes",
-    categoryLabel: "Audio y Relojes",
-    price: 10,
-    marketPrice: 18,
-    image: "assets/products/prod_redmi_buds.webp",
-    summary: "Ligeros, cómodos y con estuche de carga portátil para música y llamadas claras.",
-    points: [
-      "Precio agresivo de lanzamiento para música y llamadas",
-      "Emparejamiento rápido con Android y iPhone"
-    ]
-  },
-  {
-    id: "prod-smartwatch",
-    sku: "MS-11",
-    name: "Reloj Inteligente Ultra (Llamadas y WhatsApp)",
-    category: "audio-relojes",
-    categoryLabel: "Audio y Relojes",
-    price: 18,
-    marketPrice: 28,
-    image: "assets/products/prod_smartwatch.webp",
-    summary: "Pantalla grande brillante con recepción de llamadas, notificaciones y modos deportivos.",
-    points: [
-      "Lee mensajes de WhatsApp y contesta desde la muñeca",
-      "Correa de silicona intercambiable y carga magnética"
-    ]
-  },
-  {
-    id: "prod-corneta-bt",
-    sku: "MS-12",
-    name: "Corneta Portátil Bluetooth Resistente al Agua",
-    category: "audio-relojes",
-    categoryLabel: "Audio y Relojes",
-    price: 13,
-    marketPrice: 22,
-    image: "assets/products/prod_corneta_bt.webp",
-    summary: "Sonido potente en tamaño compacto con cordón para llevar a casa, playa o piscina.",
-    points: [
-      "Resistente a salpicaduras y batería de larga duración",
-      "Conexión Bluetooth estable y puerto de carga USB-C"
-    ]
-  },
-  {
-    id: "prod-mic-solapa",
-    sku: "MS-21",
-    name: "Micrófonos Inalámbricos Solapa Dual (Con Estuche)",
-    category: "audio-relojes",
-    categoryLabel: "Audio y Relojes",
-    price: 13,
-    marketPrice: 20,
-    image: "assets/products/prod_microfono_inalambrico.webp",
-    summary: "Par de micrófonos inalámbricos para grabar Reels, TikTok, clases y entrevistas con audio limpio.",
-    points: [
-      "Incluye 2 transmisores, receptor directo y estuche de carga",
-      "Cancelación de ruido sin aplicaciones (disponible USB-C / iPhone)"
-    ]
-  },
-
-  // Luz, Carga y Apagones (4)
-  {
-    id: "prod-ups",
-    sku: "MS-13",
-    name: "Mini UPS para Fibra Óptica (hasta 8 horas)",
-    category: "luz-apagones",
-    categoryLabel: "Luz y Apagones",
-    price: 21,
-    marketPrice: 29,
-    image: "assets/products/prod_mini_ups.webp",
-    summary: "Sistema de Alimentación Ininterrumpida compacto para tu módem y enrutador.",
-    points: [
-      "Mantiene tu internet activo hasta 8 horas sin luz",
-      "Cambio automático sin cortar reuniones ni clases"
-    ]
-  },
-  {
-    id: "prod-powerbank",
-    sku: "MS-14",
-    name: "Batería Portátil (Power Bank) 20.000 mAh",
-    category: "luz-apagones",
-    categoryLabel: "Luz y Apagones",
-    price: 19,
-    marketPrice: 28,
-    image: "assets/products/prod_powerbank.webp",
-    summary: "Hasta 4 cargas completas para tu celular con pantalla digital de porcentaje exacto.",
-    points: [
-      "Carga rápida por puerto USB-C para dos equipos a la vez",
-      "Imprescindible para cortes eléctricos y viajes"
-    ]
-  },
-  {
-    id: "prod-fan",
-    sku: "MS-15",
-    name: "Mini Ventilador Turbo Recargable con Pantalla",
-    category: "luz-apagones",
-    categoryLabel: "Luz y Apagones",
-    price: 11,
-    marketPrice: 16,
-    image: "assets/products/prod_mini_fan.webp",
-    summary: "Flujo de aire concentrado con pantalla digital de batería para cartera o escritorio.",
-    points: [
-      "Sopla mucho más fuerte que los ventiladores básicos",
-      "Recargable por cable USB-C, ligero y silencioso"
-    ]
-  },
-  {
-    id: "prod-cargador-apple",
-    sku: "MS-16",
-    name: "Cargador Apple 20W USB-C Original",
-    category: "luz-apagones",
-    categoryLabel: "Luz y Apagones",
-    price: 18,
-    marketPrice: 23,
-    image: "assets/products/prod_apple_20w_solo.webp",
-    summary: "Adaptador original Apple de carga rápida 20W para iPhone y iPad (disponible con cable).",
-    points: [
-      "Carga rápida segura que cuida la salud de tu batería",
-      "Llévatelo en combo con Cable Apple Original por $35"
-    ]
-  },
-
-  // Gadgets y Regalos (4)
-  {
-    id: "prod-gamestick",
-    sku: "MS-17",
-    name: "Consola Game Stick 4K Retro (2 Controles)",
-    category: "gadgets-regalos",
-    categoryLabel: "Gadgets y Regalos",
-    price: 18,
-    marketPrice: 26,
-    image: "assets/products/prod_game_stick.webp",
-    summary: "Se conecta directo al puerto HDMI del televisor con más de 10.000 clásicos.",
-    points: [
-      "Incluye 2 controles inalámbricos listos para jugar",
-      "Instalación inmediata sin internet ni mensualidades"
-    ]
-  },
-  {
-    id: "prod-astro",
-    sku: "MS-18",
-    name: "Proyector Astronauta de Galaxia",
-    category: "gadgets-regalos",
-    categoryLabel: "Gadgets y Regalos",
-    price: 14,
-    marketPrice: 20,
-    image: "assets/products/prod_astronauta.webp",
-    summary: "Proyecta nebulosas y estrellas en el techo con cabeza magnética orientable.",
-    points: [
-      "Incluye control remoto y temporizador de apagado",
-      "Regalo favorito para niños, jóvenes y habitaciones"
-    ]
-  },
-  {
-    id: "prod-g63",
-    sku: "MS-19",
-    name: "Lámpara Corneta Inteligente G63",
-    category: "gadgets-regalos",
-    categoryLabel: "Gadgets y Regalos",
-    price: 14,
-    marketPrice: 20,
-    image: "assets/products/prod_lampara_g63.webp",
-    summary: "Luz ambiental suave, corneta Bluetooth y base de carga inalámbrica en un equipo.",
-    points: [
-      "Elimina el enredo de cables en tu mesa de noche",
-      "Colores regulables y sonido claro para tu cuarto"
-    ]
-  },
-  {
-    id: "prod-agua",
-    sku: "MS-20",
-    name: "Dispensador Eléctrico Recargable de Agua",
-    category: "gadgets-regalos",
-    categoryLabel: "Gadgets y Regalos",
-    price: 7,
-    marketPrice: 11,
-    image: "assets/products/prod_dispensador_agua.webp",
-    summary: "Sirve agua del botellón con un toque sin levantar peso en la cocina.",
-    points: [
-      "Compatible con botellones estándar de 20 litros",
-      "Batería recargable y tubo de acero inoxidable"
+    "id": "prod-philips-60w-gan",
+    "sku": "MS-61",
+    "name": "Cargador Philips 60W GaN Original + Cable USB-C 2 m",
+    "category": "luz-apagones",
+    "categoryLabel": "Luz y Apagones",
+    "price": 17,
+    "marketPrice": 28,
+    "image": "assets/products/prod_philips_60w_gan.webp",
+    "summary": "Carga ultrarrápida de 60W con tecnología Nitruro de Galio (GaN) para laptops USB-C, tablets y celulares, con cable de 2 metros incluido.",
+    "points": [
+      "1 puerto USB-C de 60W reales: sirve para laptops, MacBook Air, iPad y teléfonos",
+      "Incluye cable original USB-C a USB-C extra largo de 2 metros"
     ]
   }
 ];
@@ -490,10 +333,10 @@ const CATEGORY_META = [
 ];
 
 const SPOTLIGHT_PREFERRED_IDS = [
-  "prod-control-ps5",
-  "prod-fire-tv",
-  "prod-consola-r36s",
-  "prod-ups"
+  "prod-control-ps4",
+  "prod-philips-60w-gan",
+  "prod-roku-4k",
+  "prod-fire-tv"
 ];
 
 const state = {
@@ -655,26 +498,25 @@ function quickWhatsAppItem(itemId) {
 }
 
 function getSpotlightItems() {
-  const preferred = SPOTLIGHT_PREFERRED_IDS.map((id) => getProductById(id)).filter(Boolean);
-  if (preferred.length >= 4) {
-    return preferred.map((p) => ({
-      id: p.id,
-      sku: p.sku,
-      label: p.name,
-      categoryLabel: p.categoryLabel,
-      price: p.price,
-      marketPrice: p.marketPrice,
-      image: p.image
-    }));
+  if (Array.isArray(HERO_SPOTLIGHT) && HERO_SPOTLIGHT.length > 0) {
+    return HERO_SPOTLIGHT.map((item) => {
+      const match = getProductById(item.id);
+      return {
+        ...item,
+        sku: match ? match.sku : "",
+        categoryLabel: match ? match.categoryLabel : "Destacado"
+      };
+    });
   }
-  return HERO_SPOTLIGHT.map((item) => {
-    const match = getProductById(item.id);
-    return {
-      ...item,
-      sku: match ? match.sku : "",
-      categoryLabel: match ? match.categoryLabel : "Destacado"
-    };
-  });
+  return SPOTLIGHT_PREFERRED_IDS.map((id) => getProductById(id)).filter(Boolean).map((p) => ({
+    id: p.id,
+    sku: p.sku,
+    label: p.name,
+    categoryLabel: p.categoryLabel,
+    price: p.price,
+    marketPrice: p.marketPrice,
+    image: p.image
+  }));
 }
 
 function renderHeroShowcase() {
