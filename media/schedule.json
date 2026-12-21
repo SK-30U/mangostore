@@ -1,8 +1,403 @@
 {
   "version": "6.1.0",
-  "updated_at": "2026-12-21T06:30:00Z",
-  "status": "PAUSED_AWAITING_FRAN_APPROVAL",
-  "paused_reason": "Pausado por gobernanza: esperando confirmación explícita de Fran ('dale play') para lanzar Semana 1 Artillería Pesada Studio v6.1 (49 piezas con precios 100 % verificados v1.6.0). Obsoletos de studio_v4 purgados.",
-  "total_ready_items": 49,
-  "items": []
+  "updated_at": "2026-12-21T14:02:00Z",
+  "status": "ACTIVE_WEEK1_ARTILLERIA_PESADA",
+  "approved_by": "Fran (2026-12-21 10:00 VET: 'Dale play y hoy todo en automatico')",
+  "architecture": "Hybrid zero-failure: Cloudflare Worker 24/7 (19 Reels + 21 Stories + Day 1 Carousel = 41 items, max 2 items/slot) + Upload-Post (Days 2-7 Carousels = 6 items at 15:00 VET).",
+  "items": [
+    {
+      "id": "w1-d1-v61_04_comedia_r36s_nino_45",
+      "enabled": true,
+      "date_utc": "2026-12-21",
+      "cron": "0 15 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/week1_v61/reels/v61_04_comedia_r36s_nino_45.mp4",
+      "cover_url": "https://mangostore.net/media/week1_v61/covers/v61_04_comedia_r36s_nino_45_cover.jpg",
+      "audio_name": "MangoStore Studio · 04 Comedia R36S Nino 45",
+      "caption": "Seamos serios: ¿cuánto dura el niño jugando antes de que te toque «ayudarlo a pasar el nivel»? 😂🎮\n\n• Consola Portátil Retro R36S (+15.000 juegos · pantalla 3,5\" IPS): $45 (mercado $60)\n• Consola Game Stick 4K con 2 controles inalámbricos: $28 (mercado $36)\n\nComenta RETRO y te pasamos el enlace directo por DM.\nDelivery en Maracaibo y envíos nacionales por MRW, Zoom y Tealca.\nCatálogo completo: https://mangostore.net/ | WhatsApp: +58 414-6470072"
+    },
+    {
+      "id": "w1-d1-v61_02_ps4_15_switch2_24",
+      "enabled": true,
+      "date_utc": "2026-12-21",
+      "cron": "30 23 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/week1_v61/reels/v61_02_ps4_15_switch2_24.mp4",
+      "cover_url": "https://mangostore.net/media/week1_v61/covers/v61_02_ps4_15_switch2_24_cover.jpg",
+      "audio_name": "MangoStore Studio · 02 Ps4 15 Switch2 24",
+      "caption": "¿$25+ por un control de PS4? En MangoStore pagas precio real de importador 🎮🔥\n\n• Control Inalámbrico PS4 DualShock 4: $15 (mercado $23)\n• Control Nintendo Switch 2 PowerA Advantage Cableado: $24 (mercado $34)\n\nComenta CONTROL y te pasamos el enlace directo.\nDelivery Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072"
+    },
+    {
+      "id": "w1-d1-c01_anti_apagon_vzla",
+      "enabled": true,
+      "date_utc": "2026-12-21",
+      "cron": "30 19 * * *",
+      "type": "CAROUSEL",
+      "image_urls": [
+        "https://mangostore.net/media/week1_v61/carousels/c01_anti_apagon_vzla/slide_01.jpg",
+        "https://mangostore.net/media/week1_v61/carousels/c01_anti_apagon_vzla/slide_02.jpg",
+        "https://mangostore.net/media/week1_v61/carousels/c01_anti_apagon_vzla/slide_03.jpg",
+        "https://mangostore.net/media/week1_v61/carousels/c01_anti_apagon_vzla/slide_04.jpg",
+        "https://mangostore.net/media/week1_v61/carousels/c01_anti_apagon_vzla/slide_05.jpg",
+        "https://mangostore.net/media/week1_v61/carousels/c01_anti_apagon_vzla/slide_06.jpg",
+        "https://mangostore.net/media/week1_v61/carousels/c01_anti_apagon_vzla/slide_07.jpg"
+      ],
+      "caption": "Guarda esta guía anti-apagón con precios reales verificados en Venezuela ⚡🔋\n\n• Mini UPS Fibra Óptica (hasta 8 h): $29 (Combo + Ventilador: $38)\n• Inversor 200W para carro / Starlink: $27\n• Power Bank 20.000 mAh: $25\n• Lámpara LED Emergencia 30W: $11\n• Regleta Protectora 6 Tomas + 4 USB: $13\n\nComenta LUZ y te enviamos el catálogo directo.\nDelivery Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072"
+    },
+    {
+      "id": "w1-d1-st_d1_01_encuesta_apagon",
+      "enabled": true,
+      "date_utc": "2026-12-21",
+      "cron": "0 15 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/week1_v61/stories/st_d1_01_encuesta_apagon.jpg"
+    },
+    {
+      "id": "w1-d1-st_d1_02_oferta_roku",
+      "enabled": true,
+      "date_utc": "2026-12-21",
+      "cron": "30 19 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/week1_v61/stories/st_d1_02_oferta_roku.jpg"
+    },
+    {
+      "id": "w1-d1-st_d1_03_cierre_confianza",
+      "enabled": true,
+      "date_utc": "2026-12-21",
+      "cron": "30 23 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/week1_v61/stories/st_d1_03_cierre_confianza.jpg"
+    },
+    {
+      "id": "w1-d2-v61_03_inversor27_philips17",
+      "enabled": true,
+      "date_utc": "2026-12-22",
+      "cron": "0 15 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/week1_v61/reels/v61_03_inversor27_philips17.mp4",
+      "cover_url": "https://mangostore.net/media/week1_v61/covers/v61_03_inversor27_philips17_cover.jpg",
+      "audio_name": "MangoStore Studio · 03 Inversor27 Philips17",
+      "caption": "Trabaja con tu laptop o Starlink sin depender de la luz eléctrica ⚡🚗\n\n• Inversor de Corriente 200W para carro (compatible Starlink): $27 (mercado $38)\n• Cargador Philips 60W GaN Original + cable 2 m: $17 (mercado $28)\n\nComenta CARGA y te enviamos el enlace directo.\nDelivery Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072"
+    },
+    {
+      "id": "w1-d2-v61_05_comedia_masajeador_pareja_18",
+      "enabled": true,
+      "date_utc": "2026-12-22",
+      "cron": "30 19 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/week1_v61/reels/v61_05_comedia_masajeador_pareja_18.mp4",
+      "cover_url": "https://mangostore.net/media/week1_v61/covers/v61_05_comedia_masajeador_pareja_18_cover.jpg",
+      "audio_name": "MangoStore Studio · 05 Comedia Masajeador Pareja 18",
+      "caption": "Etiqueta o envíale este video a quien promete masajes de media hora y se rinde en 12 segundos 😂💆‍♀️\n\n• Masajeador Eléctrico de Cuello y Hombros con Calor USB-C: $18 (mercado $28)\n• Lámpara Corneta Inteligente G63: $17 (mercado $22)\n\nComenta RELAX y te enviamos el enlace directo.\nDelivery en Maracaibo y envíos a toda Venezuela por MRW, Zoom y Tealca.\nCatálogo: https://mangostore.net/ | WhatsApp: +58 414-6470072"
+    },
+    {
+      "id": "w1-d2-v61_10_ps5_dualsense_52_base_19",
+      "enabled": true,
+      "date_utc": "2026-12-22",
+      "cron": "30 23 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/week1_v61/reels/v61_10_ps5_dualsense_52_base_19.mp4",
+      "cover_url": "https://mangostore.net/media/week1_v61/covers/v61_10_ps5_dualsense_52_base_19_cover.jpg",
+      "audio_name": "MangoStore Studio · 10 Ps5 Dualsense 52 Base 19",
+      "caption": "Ahorra $23 reales en tu próximo control de PlayStation 5 sin sacrificar calidad 🎮🔥\n\n• Control Inalámbrico PS5 DualSense: $52 (mercado $75)\n• Base Cargadora Doble LED para PS5: $19 (mercado $26)\n\nComenta PS5 y te pasamos el enlace directo.\nDelivery en Maracaibo y envíos nacionales por MRW, Zoom y Tealca.\nCatálogo: https://mangostore.net/ | WhatsApp: +58 414-6470072"
+    },
+    {
+      "id": "w1-d2-st_d2_01_encuesta_gaming",
+      "enabled": true,
+      "date_utc": "2026-12-22",
+      "cron": "0 15 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/week1_v61/stories/st_d2_01_encuesta_gaming.jpg"
+    },
+    {
+      "id": "w1-d2-st_d2_02_comedia_r36s",
+      "enabled": true,
+      "date_utc": "2026-12-22",
+      "cron": "30 19 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/week1_v61/stories/st_d2_02_comedia_r36s.jpg"
+    },
+    {
+      "id": "w1-d2-st_d2_03_inversor_carro",
+      "enabled": true,
+      "date_utc": "2026-12-22",
+      "cron": "30 23 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/week1_v61/stories/st_d2_03_inversor_carro.jpg"
+    },
+    {
+      "id": "w1-d3-v61_07_comedia_llaves_tarde_8",
+      "enabled": true,
+      "date_utc": "2026-12-23",
+      "cron": "0 15 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/week1_v61/reels/v61_07_comedia_llaves_tarde_8.mp4",
+      "cover_url": "https://mangostore.net/media/week1_v61/covers/v61_07_comedia_llaves_tarde_8_cover.jpg",
+      "audio_name": "MangoStore Studio · 07 Comedia Llaves Tarde 8",
+      "caption": "¿Qué se te pierde más seguido cuando vas saliendo apurado: las llaves o la cartera? 😂🔑\n\n• Llavero Rastreador Inteligente Air Tracker (Apple Find My): $8\n• Kit Limpiador 7 en 1 para pantalla, audífonos y teclado: $6\n\nComenta LLAVES y te mandamos el enlace directo.\nDelivery en Maracaibo y envíos a toda Venezuela por MRW, Zoom y Tealca.\nCatálogo: https://mangostore.net/ | WhatsApp: +58 414-6470072"
+    },
+    {
+      "id": "w1-d3-v61_13_astronauta_17_cinta_led_11",
+      "enabled": true,
+      "date_utc": "2026-12-23",
+      "cron": "30 19 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/week1_v61/reels/v61_13_astronauta_17_cinta_led_11.mp4",
+      "cover_url": "https://mangostore.net/media/week1_v61/covers/v61_13_astronauta_17_cinta_led_11_cover.jpg",
+      "audio_name": "MangoStore Studio · 13 Astronauta 17 Cinta Led 11",
+      "caption": "¿Lo pondrías en el cuarto de los niños o en tu propia habitación? 🌌✨\n\n• Proyector Astronauta de Galaxia con control remoto: $17\n• Cinta de Luces LED RGB 5 metros con control y app: $11\n\nComenta REGALO y te enviamos el enlace directo.\nDelivery en Maracaibo y envíos a toda Venezuela por MRW, Zoom y Tealca.\nCatálogo: https://mangostore.net/ | WhatsApp: +58 414-6470072"
+    },
+    {
+      "id": "w1-d3-v61_06_comedia_cargador_esquina_35",
+      "enabled": true,
+      "date_utc": "2026-12-23",
+      "cron": "30 23 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/week1_v61/reels/v61_06_comedia_cargador_esquina_35.mp4",
+      "cover_url": "https://mangostore.net/media/week1_v61/covers/v61_06_comedia_cargador_esquina_35_cover.jpg",
+      "audio_name": "MangoStore Studio · 06 Comedia Cargador Esquina 35",
+      "caption": "Un teléfono caro jamás debería cargarse con un cubo de $3 que quema la mano 😅🔋\n\n• Cargador Apple 20W USB-C Original: $18\n• Cable Apple USB-C a Lightning 1 m Original: $19\n• Combo Carga Apple Original completo: $35 (ahorras vs. $44 mercado)\n\nComenta BATERÍA y te enviamos el enlace directo.\nDelivery en Maracaibo y envíos nacionales por MRW, Zoom y Tealca.\nCatálogo: https://mangostore.net/ | WhatsApp: +58 414-6470072"
+    },
+    {
+      "id": "w1-d3-st_d3_01_encuesta_masaje",
+      "enabled": true,
+      "date_utc": "2026-12-23",
+      "cron": "0 15 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/week1_v61/stories/st_d3_01_encuesta_masaje.jpg"
+    },
+    {
+      "id": "w1-d3-st_d3_02_regalo_astro",
+      "enabled": true,
+      "date_utc": "2026-12-23",
+      "cron": "30 19 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/week1_v61/stories/st_d3_02_regalo_astro.jpg"
+    },
+    {
+      "id": "w1-d3-st_d3_03_llaves_8",
+      "enabled": true,
+      "date_utc": "2026-12-23",
+      "cron": "30 23 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/week1_v61/stories/st_d3_03_llaves_8.jpg"
+    },
+    {
+      "id": "w1-d4-v61_11_cb07_setup_gamer_rgb_45",
+      "enabled": true,
+      "date_utc": "2026-12-24",
+      "cron": "0 15 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/week1_v61/reels/v61_11_cb07_setup_gamer_rgb_45.mp4",
+      "cover_url": "https://mangostore.net/media/week1_v61/covers/v61_11_cb07_setup_gamer_rgb_45_cover.jpg",
+      "audio_name": "MangoStore Studio · 11 Cb07 Setup Gamer Rgb 45",
+      "caption": "El regalo gamer más completo del catálogo: te ahorras $36 frente al mercado 🎮✨\n\nCombo Setup Gamer RGB 3 en 1 — $45 (mercado $81):\n• Teclado + Mouse Gamer RGB ($15 individual)\n• Audífonos Diadema Gamer RGB con micrófono ($19 individual)\n• Mousepad Gamer XL LED RGB 80×30 cm ($16 individual)\n\nComenta GAMER y te mandamos el enlace.\nDelivery en Maracaibo y envíos a toda Venezuela por MRW, Zoom y Tealca.\nCatálogo: https://mangostore.net/ | WhatsApp: +58 414-6470072"
+    },
+    {
+      "id": "w1-d4-v61_12_jbl_grip_59_karaoke_18",
+      "enabled": true,
+      "date_utc": "2026-12-24",
+      "cron": "30 19 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/week1_v61/reels/v61_12_jbl_grip_59_karaoke_18.mp4",
+      "cover_url": "https://mangostore.net/media/week1_v61/covers/v61_12_jbl_grip_59_karaoke_18_cover.jpg",
+      "audio_name": "MangoStore Studio · 12 Jbl Grip 59 Karaoke 18",
+      "caption": "Que no falte buen sonido en la próxima reunión familiar o salida a la playa 🔊🎤\n\n• Corneta Portátil JBL Grip Original Bluetooth: $59 (mercado $75)\n• Kit Micrófonos Inalámbricos Karaoke Dual: $18 (mercado $26)\n\nComenta MÚSICA y te pasamos el enlace directo.\nDelivery en Maracaibo y envíos nacionales por MRW, Zoom y Tealca.\nCatálogo: https://mangostore.net/ | WhatsApp: +58 414-6470072"
+    },
+    {
+      "id": "w1-d4-v61_14_tablets_alcatel_48_kids_60",
+      "enabled": true,
+      "date_utc": "2026-12-24",
+      "cron": "30 23 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/week1_v61/reels/v61_14_tablets_alcatel_48_kids_60.mp4",
+      "cover_url": "https://mangostore.net/media/week1_v61/covers/v61_14_tablets_alcatel_48_kids_60_cover.jpg",
+      "audio_name": "MangoStore Studio · 14 Tablets Alcatel 48 Kids 60",
+      "caption": "Recupera tu teléfono y dales su propio equipo para tareas y videos 📱➡️📲\n\n• Tablet Alcatel Tab 7\" (32 GB · Android): $48 (mercado $58)\n• Tablet 7\" Kids + Cover Protector Antigolpes: $60 (mercado $75)\n\nComenta TABLET y te enviamos el enlace directo.\nDelivery en Maracaibo y envíos nacionales por MRW, Zoom y Tealca.\nCatálogo: https://mangostore.net/ | WhatsApp: +58 414-6470072"
+    },
+    {
+      "id": "w1-d4-st_d4_01_combo_apple",
+      "enabled": true,
+      "date_utc": "2026-12-24",
+      "cron": "0 15 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/week1_v61/stories/st_d4_01_combo_apple.jpg"
+    },
+    {
+      "id": "w1-d4-st_d4_02_setup_gamer",
+      "enabled": true,
+      "date_utc": "2026-12-24",
+      "cron": "30 19 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/week1_v61/stories/st_d4_02_setup_gamer.jpg"
+    },
+    {
+      "id": "w1-d4-st_d4_03_audio_jbl",
+      "enabled": true,
+      "date_utc": "2026-12-24",
+      "cron": "30 23 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/week1_v61/stories/st_d4_03_audio_jbl.jpg"
+    },
+    {
+      "id": "w1-d5-v61_08_comedia_botellon_pesas_7",
+      "enabled": true,
+      "date_utc": "2026-12-25",
+      "cron": "0 15 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/week1_v61/reels/v61_08_comedia_botellon_pesas_7.mp4",
+      "cover_url": "https://mangostore.net/media/week1_v61/covers/v61_08_comedia_botellon_pesas_7_cover.jpg",
+      "audio_name": "MangoStore Studio · 08 Comedia Botellon Pesas 7",
+      "caption": "Tu espalda te lo va a agradecer desde el primer vaso de agua 😂💧\n\n• Dispensador Eléctrico Recargable de Agua: $7\n• Cámara Inalámbrica tipo Bombillo 360°: $18\n• Combo Casa Práctica 3 en 1 (incluye Bombillo Smart RGB): $31\n\nComenta CASA y te enviamos el enlace directo.\nDelivery en Maracaibo y envíos nacionales por MRW, Zoom y Tealca.\nCatálogo: https://mangostore.net/ | WhatsApp: +58 414-6470072"
+    },
+    {
+      "id": "w1-d5-v61_16_cb01_alexa_echo_pop_54",
+      "enabled": true,
+      "date_utc": "2026-12-25",
+      "cron": "30 19 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/week1_v61/reels/v61_16_cb01_alexa_echo_pop_54.mp4",
+      "cover_url": "https://mangostore.net/media/week1_v61/covers/v61_16_cb01_alexa_echo_pop_54_cover.jpg",
+      "audio_name": "MangoStore Studio · 16 Cb01 Alexa Echo Pop 54",
+      "caption": "Configúralo en 2 minutos y controla música, alarmas y luces solo con tu voz 🎙️💡\n\n• Amazon Echo Pop con Alexa: $48\n• Bombillo Inteligente Wi-Fi RGB: $9\n• Combo Casa Smart Alexa completo: $54 (mercado $78)\n\nComenta ALEXA y te enviamos el enlace directo.\nDelivery en Maracaibo y envíos nacionales por MRW, Zoom y Tealca.\nCatálogo: https://mangostore.net/ | WhatsApp: +58 414-6470072"
+    },
+    {
+      "id": "w1-d5-v61_17_camara_ext_29_solar_15",
+      "enabled": true,
+      "date_utc": "2026-12-25",
+      "cron": "30 23 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/week1_v61/reels/v61_17_camara_ext_29_solar_15.mp4",
+      "cover_url": "https://mangostore.net/media/week1_v61/covers/v61_17_camara_ext_29_solar_15_cover.jpg",
+      "audio_name": "MangoStore Studio · 17 Camara Ext 29 Solar 15",
+      "caption": "Vigila desde tu celular e ilumina tu frente aunque no haya luz — sin técnicos ni cableado 🛡️☀️\n\n• Cámara de Seguridad Wi-Fi Exterior Giratoria Full HD: $29 (mercado $42)\n• Reflector Solar Exterior LED con Sensor de Movimiento: $15 (mercado $22)\n\nComenta FRENTE y te mandamos el enlace directo.\nDelivery en Maracaibo y envíos a toda Venezuela por MRW, Zoom y Tealca.\nCatálogo: https://mangostore.net/ | WhatsApp: +58 414-6470072"
+    },
+    {
+      "id": "w1-d5-st_d5_01_agua_7",
+      "enabled": true,
+      "date_utc": "2026-12-25",
+      "cron": "0 15 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/week1_v61/stories/st_d5_01_agua_7.jpg"
+    },
+    {
+      "id": "w1-d5-st_d5_02_alexa_54",
+      "enabled": true,
+      "date_utc": "2026-12-25",
+      "cron": "30 19 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/week1_v61/stories/st_d5_02_alexa_54.jpg"
+    },
+    {
+      "id": "w1-d5-st_d5_03_seguridad",
+      "enabled": true,
+      "date_utc": "2026-12-25",
+      "cron": "30 23 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/week1_v61/stories/st_d5_03_seguridad.jpg"
+    },
+    {
+      "id": "w1-d6-v61_cb06_aro_microfonos_creador_28",
+      "enabled": true,
+      "date_utc": "2026-12-26",
+      "cron": "0 15 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/week1_v61/reels/v61_cb06_aro_microfonos_creador_28.mp4",
+      "cover_url": "https://mangostore.net/media/week1_v61/covers/v61_cb06_aro_microfonos_creador_28_cover.jpg",
+      "audio_name": "MangoStore Studio · Cb06 Aro Microfonos Creador 28",
+      "caption": "Si vendes por redes o grabas contenido, sube tu luz y tu audio hoy mismo 🎙️✨\n\n• Aro de Luz LED 26 cm con trípode: $16\n• Micrófonos Inalámbricos Solapa Dual: $15\n• Combo Creador Completo: $28 (ahorras $17 vs. mercado $45)\n\nComenta CREAR y te pasamos el enlace directo.\nDelivery Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072"
+    },
+    {
+      "id": "w1-d6-v61_15_cb08_linksys_wifi6_roku_68",
+      "enabled": true,
+      "date_utc": "2026-12-26",
+      "cron": "30 19 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/week1_v61/reels/v61_15_cb08_linksys_wifi6_roku_68.mp4",
+      "cover_url": "https://mangostore.net/media/week1_v61/covers/v61_15_cb08_linksys_wifi6_roku_68_cover.jpg",
+      "audio_name": "MangoStore Studio · 15 Cb08 Linksys Wifi6 Roku 68",
+      "caption": "De nada sirve pagar fibra rápida si un router básico frena toda tu casa 📡📺\n\n• Router Linksys AX2200 Gigabit Wi-Fi 6 + Mesh: $36\n• Roku Streaming Stick 4K / 4K+ con control por voz: $35\n• Combo Fibra Wi-Fi 6 + Roku 4K+: $68 (ahorras $32 vs. mercado $100)\n\nComenta FIBRA y te pasamos el enlace directo.\nDelivery en Maracaibo y envíos nacionales por MRW, Zoom y Tealca.\nCatálogo: https://mangostore.net/ | WhatsApp: +58 414-6470072"
+    },
+    {
+      "id": "w1-d6-v61_19_samsung25w_16_kingston128_13",
+      "enabled": true,
+      "date_utc": "2026-12-26",
+      "cron": "30 23 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/week1_v61/reels/v61_19_samsung25w_16_kingston128_13.mp4",
+      "cover_url": "https://mangostore.net/media/week1_v61/covers/v61_19_samsung25w_16_kingston128_13_cover.jpg",
+      "audio_name": "MangoStore Studio · 19 Samsung25W 16 Kingston128 13",
+      "caption": "Dos básicos originales que te ahorran rabias todos los días ⚡💾\n\n• Cargador Samsung 25W Original USB-C: $16 (con cable $24)\n• Pendrive Kingston 128 GB Tipo C Original: $13 (conecta directo al celular)\n\nComenta MEMORIA y te mandamos el enlace directo.\nDelivery en Maracaibo y envíos a toda Venezuela por MRW, Zoom y Tealca.\nCatálogo: https://mangostore.net/ | WhatsApp: +58 414-6470072"
+    },
+    {
+      "id": "w1-d6-st_d6_01_combo_creador",
+      "enabled": true,
+      "date_utc": "2026-12-26",
+      "cron": "0 15 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/week1_v61/stories/st_d6_01_combo_creador.jpg"
+    },
+    {
+      "id": "w1-d6-st_d6_02_fibra_linksys",
+      "enabled": true,
+      "date_utc": "2026-12-26",
+      "cron": "30 19 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/week1_v61/stories/st_d6_02_fibra_linksys.jpg"
+    },
+    {
+      "id": "w1-d6-st_d6_03_samsung_kingston",
+      "enabled": true,
+      "date_utc": "2026-12-26",
+      "cron": "30 23 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/week1_v61/stories/st_d6_03_samsung_kingston.jpg"
+    },
+    {
+      "id": "w1-d7-v61_09_comedia_autolavado_hidrojet_33",
+      "enabled": true,
+      "date_utc": "2026-12-27",
+      "cron": "0 15 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/week1_v61/reels/v61_09_comedia_autolavado_hidrojet_33.mp4",
+      "cover_url": "https://mangostore.net/media/week1_v61/covers/v61_09_comedia_autolavado_hidrojet_33_cover.jpg",
+      "audio_name": "MangoStore Studio · 09 Comedia Autolavado Hidrojet 33",
+      "caption": "Se paga solo en tres lavadas y sin hacer cola bajo el sol de Maracaibo 😂🚗💦\n\n• Hidrojet Portátil Inalámbrico Recargable con Espumero: $33 (mercado $44)\n• Aspiradora Inalámbrica Portátil 2 en 1: $16 (mercado $24)\n\nComenta CARRO y te enviamos el enlace directo.\nDelivery en Maracaibo y envíos a toda Venezuela por MRW, Zoom y Tealca.\nCatálogo: https://mangostore.net/ | WhatsApp: +58 414-6470072"
+    },
+    {
+      "id": "w1-d7-v61_18_cb05_moto_segura_18_intercom_25",
+      "enabled": true,
+      "date_utc": "2026-12-27",
+      "cron": "30 23 * * *",
+      "type": "REEL",
+      "video_url": "https://mangostore.net/media/week1_v61/reels/v61_18_cb05_moto_segura_18_intercom_25.mp4",
+      "cover_url": "https://mangostore.net/media/week1_v61/covers/v61_18_cb05_moto_segura_18_intercom_25_cover.jpg",
+      "audio_name": "MangoStore Studio · 18 Cb05 Moto Segura 18 Intercom 25",
+      "caption": "Protege tu teléfono en los huecos y tu moto donde la estaciones 🏍️🔒\n\n• Soporte Antivibración 6 Garras: $8\n• Candado de Alarma Sonora 110 dB: $12\n• Combo Moto Segura 2 en 1: $18 (mercado $29)\n• Intercomunicador Bluetooth para Casco: $25\n\nComenta MOTO y te enviamos el enlace directo.\nDelivery en Maracaibo y envíos nacionales por MRW, Zoom y Tealca.\nCatálogo: https://mangostore.net/ | WhatsApp: +58 414-6470072"
+    },
+    {
+      "id": "w1-d7-st_d7_01_encuesta_hidrojet",
+      "enabled": true,
+      "date_utc": "2026-12-27",
+      "cron": "0 15 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/week1_v61/stories/st_d7_01_encuesta_hidrojet.jpg"
+    },
+    {
+      "id": "w1-d7-st_d7_02_combo_moto",
+      "enabled": true,
+      "date_utc": "2026-12-27",
+      "cron": "30 19 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/week1_v61/stories/st_d7_02_combo_moto.jpg"
+    },
+    {
+      "id": "w1-d7-st_d7_03_tablets_padres",
+      "enabled": true,
+      "date_utc": "2026-12-27",
+      "cron": "30 23 * * *",
+      "type": "STORY",
+      "image_url": "https://mangostore.net/media/week1_v61/stories/st_d7_03_tablets_padres.jpg"
+    }
+  ]
 }
