@@ -5,7 +5,7 @@
   "items": [
     {
       "id": "story-2026-12-21-01",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-21",
       "cron": "0 15 * * *",
       "type": "STORY",
@@ -13,7 +13,7 @@
     },
     {
       "id": "story-2026-12-21-02",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-21",
       "cron": "30 19 * * *",
       "type": "STORY",
@@ -21,7 +21,7 @@
     },
     {
       "id": "story-2026-12-21-03",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-21",
       "cron": "30 23 * * *",
       "type": "STORY",
@@ -29,7 +29,7 @@
     },
     {
       "id": "story-2026-12-22-01",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-22",
       "cron": "0 15 * * *",
       "type": "STORY",
@@ -37,7 +37,7 @@
     },
     {
       "id": "story-2026-12-22-02",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-22",
       "cron": "30 19 * * *",
       "type": "STORY",
@@ -45,7 +45,7 @@
     },
     {
       "id": "story-2026-12-22-03",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-22",
       "cron": "30 23 * * *",
       "type": "STORY",
@@ -53,7 +53,7 @@
     },
     {
       "id": "story-2026-12-23-01",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-23",
       "cron": "0 15 * * *",
       "type": "STORY",
@@ -61,7 +61,7 @@
     },
     {
       "id": "story-2026-12-23-02",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-23",
       "cron": "30 19 * * *",
       "type": "STORY",
@@ -69,7 +69,7 @@
     },
     {
       "id": "story-2026-12-23-03",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-23",
       "cron": "30 23 * * *",
       "type": "STORY",
@@ -77,7 +77,7 @@
     },
     {
       "id": "story-2026-12-24-01",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-24",
       "cron": "0 15 * * *",
       "type": "STORY",
@@ -85,7 +85,7 @@
     },
     {
       "id": "story-2026-12-24-02",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-24",
       "cron": "30 19 * * *",
       "type": "STORY",
@@ -93,7 +93,7 @@
     },
     {
       "id": "story-2026-12-24-03",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-24",
       "cron": "30 23 * * *",
       "type": "STORY",
@@ -101,7 +101,7 @@
     },
     {
       "id": "story-2026-12-25-01",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-25",
       "cron": "0 15 * * *",
       "type": "STORY",
@@ -109,7 +109,7 @@
     },
     {
       "id": "story-2026-12-25-02",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-25",
       "cron": "30 19 * * *",
       "type": "STORY",
@@ -117,7 +117,7 @@
     },
     {
       "id": "story-2026-12-25-03",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-25",
       "cron": "30 23 * * *",
       "type": "STORY",
@@ -125,7 +125,7 @@
     },
     {
       "id": "studio-v4-2026-12-21-s4_01_ps5_dualsense",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-21",
       "cron": "0 15 * * *",
       "type": "REEL",
@@ -136,7 +136,7 @@
     },
     {
       "id": "studio-v4-2026-12-21-s4_16_comedia_dispensador",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-21",
       "cron": "30 19 * * *",
       "type": "REEL",
@@ -147,7 +147,7 @@
     },
     {
       "id": "studio-v4-2026-12-21-s4_03_apagon_ups",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-21",
       "cron": "30 23 * * *",
       "type": "TRIAL_REEL",
@@ -159,7 +159,7 @@
     },
     {
       "id": "studio-v4-2026-12-22-s4_04_firetv_vs_tienda",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-22",
       "cron": "0 15 * * *",
       "type": "REEL",
@@ -170,7 +170,7 @@
     },
     {
       "id": "studio-v4-2026-12-22-s4_05_comedia_alexa",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-22",
       "cron": "30 19 * * *",
       "type": "REEL",
@@ -181,7 +181,7 @@
     },
     {
       "id": "studio-v4-2026-12-22-s4_06_combo_gamer_39",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-22",
       "cron": "30 23 * * *",
       "type": "TRIAL_REEL",
@@ -193,7 +193,7 @@
     },
     {
       "id": "studio-v4-2026-12-23-s4_07_hidrojet_carro",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-23",
       "cron": "0 15 * * *",
       "type": "REEL",
@@ -204,7 +204,7 @@
     },
     {
       "id": "studio-v4-2026-12-23-s4_08_comedia_cargador",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-23",
       "cron": "30 19 * * *",
       "type": "REEL",
@@ -215,7 +215,7 @@
     },
     {
       "id": "studio-v4-2026-12-23-s4_09_moto_segura",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-23",
       "cron": "30 23 * * *",
       "type": "TRIAL_REEL",
@@ -227,7 +227,7 @@
     },
     {
       "id": "studio-v4-2026-12-24-s4_10_ssd_revive_laptop",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-24",
       "cron": "0 15 * * *",
       "type": "REEL",
@@ -238,7 +238,7 @@
     },
     {
       "id": "studio-v4-2026-12-24-s4_11_comedia_regalo",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-24",
       "cron": "30 19 * * *",
       "type": "REEL",
@@ -249,7 +249,7 @@
     },
     {
       "id": "studio-v4-2026-12-24-s4_12_xbox_ps4_controles",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-24",
       "cron": "30 23 * * *",
       "type": "TRIAL_REEL",
@@ -261,7 +261,7 @@
     },
     {
       "id": "studio-v4-2026-12-25-s4_13_lampara_solar",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-25",
       "cron": "0 15 * * *",
       "type": "REEL",
@@ -272,7 +272,7 @@
     },
     {
       "id": "studio-v4-2026-12-25-s4_14_comedia_wifi",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-25",
       "cron": "30 19 * * *",
       "type": "REEL",
@@ -283,7 +283,7 @@
     },
     {
       "id": "studio-v4-2026-12-25-s4_15_creador_contenido",
-      "enabled": true,
+      "enabled": false,
       "date_utc": "2026-12-25",
       "cron": "30 23 * * *",
       "type": "TRIAL_REEL",
@@ -293,5 +293,6 @@
       "caption": "Luz pareja + audio nítido = videos que sí venden 🎬🎙️✨\n\n🔥 [CB-06] Combo Creador de Contenido — $24 (Ref. mercado $42)\n• Aro de Luz LED 26 cm con trípode y soporte de teléfono ($14)\n• Kit de 2 Micrófonos Inalámbricos solapa con estuche de carga ($13)\n\n🛒 Pídelo en mangostore.net · WhatsApp +58 414-6470072.\n🛵 Delivery Maracaibo · 📦 Envíos a toda Venezuela.\n\n#EmprendedoresVenezuela #CreadoresDeContenido #Maracaibo #MangoStore",
       "graduation_strategy": "SS_PERFORMANCE"
     }
-  ]
+  ],
+  "paused_reason": "Pausado temporalmente mientras auditamos 100% de precios contra listas públicas reales de proveedores y esperamos aprobación de Fran."
 }
