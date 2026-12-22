@@ -1,5 +1,5 @@
 {
-  "version": "2.3.0",
+  "version": "2.3.1",
   "updated_at": "2026-12-22T18:20:00Z",
   "status": "ACTIVE_BIBLIA_V2_TURBO_10_DAYS",
   "approved_by": "Fran (2026-12-21: 'ACTUALIZA TODO, HAZ LOS CAMBIOS Q SE NECESITEN Y DEJA EL PLAN Y TODO PROGRAMADO Y PLANIFICADO')",
@@ -99,6 +99,23 @@
       "type": "STORY",
       "is_ai_generated": false,
       "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_prod_01_sony_dualsense.jpg"
+    },
+    {
+      "id": "v23-2026-12-23-trial-tl6_v1_modem_nocturno",
+      "enabled": true,
+      "date_utc": "2026-12-23",
+      "cron": "0 17 * * *",
+      "vet_time": "1:00 PM VET",
+      "type": "TRIAL_REEL",
+      "graduation_strategy": "MANUAL",
+      "is_ai_generated": false,
+      "content_origin": "editorial_no_ai",
+      "dm_keyword": "LUZ",
+      "note": "Experimento Trial Loop 6s V1 (Nocturno Esmeralda · 0 % IA)",
+      "video_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/trial_loop_6s/tl6_v1_modem_nocturno.mp4",
+      "cover_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/trial_loop_6s/tl6_v1_modem_nocturno_cover.jpg",
+      "audio_name": "MangoStore Loop · Guía Anti-Bajón V1",
+      "caption": "Guarda estos 5 pasos antes del próximo bajón en Maracaibo ⚡📡\n\n• Regleta Protectora 6 Tomas + 4 USB: $13\n• Mini UPS Fibra Óptica (hasta 8 horas): $29\n• Combo Anti-Apagón Pro (Mini UPS + Ventilador): $38 (llevas $40 por $38)\n\nComenta LUZ y te enviamos precios y stock hoy directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #zulia #miniups #fibraoptica #mangostoremcbo"
     },
     {
       "id": "v21-2026-12-23-30_13_x_x_x-st21_enc_01_tv_viejo",
@@ -270,6 +287,23 @@
       "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_prod_03_firetv_4k.jpg"
     },
     {
+      "id": "v23-2026-12-25-trial-tl6_v2_modem_editorial_crema",
+      "enabled": true,
+      "date_utc": "2026-12-25",
+      "cron": "0 17 * * *",
+      "vet_time": "1:00 PM VET",
+      "type": "TRIAL_REEL",
+      "graduation_strategy": "MANUAL",
+      "is_ai_generated": false,
+      "content_origin": "editorial_no_ai",
+      "dm_keyword": "LUZ",
+      "note": "Experimento Trial Loop 6s V2 (Editorial Crema · 0 % IA)",
+      "video_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/trial_loop_6s/tl6_v2_modem_editorial_crema.mp4",
+      "cover_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/trial_loop_6s/tl6_v2_modem_editorial_crema_cover.jpg",
+      "audio_name": "MangoStore Loop · 5 Errores Módem V2",
+      "caption": "Envíaselo a quien todavía conecta el módem directo a la pared en Maracaibo 📡⚠️\n\nEvita estos 5 errores en cada bajón:\n• Regleta Protectora 6 Tomas + 4 USB: $13\n• Mini UPS Fibra Óptica (hasta 8 horas): $29\n• Inversor 200W para carro / Starlink: $27\n\nComenta LUZ y te enviamos precios y enlace directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #internetvenezuela #antiapagon #miniups #mangostoremcbo"
+    },
+    {
       "id": "v21-2026-12-25-30_13_x_x_x-st21_enc_03_cargador_muere",
       "enabled": true,
       "date_utc": "2026-12-25",
@@ -432,6 +466,23 @@
       "type": "STORY",
       "is_ai_generated": false,
       "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_prod_05_powerbank_20k.jpg"
+    },
+    {
+      "id": "v23-2026-12-27-trial-tl6_v3_wifi_contraste_dorado",
+      "enabled": true,
+      "date_utc": "2026-12-27",
+      "cron": "0 17 * * *",
+      "vet_time": "1:00 PM VET",
+      "type": "TRIAL_REEL",
+      "graduation_strategy": "MANUAL",
+      "is_ai_generated": false,
+      "content_origin": "editorial_no_ai",
+      "dm_keyword": "LUZ",
+      "note": "Experimento Trial Loop 6s V3 (Contraste Dorado · 0 % IA)",
+      "video_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/trial_loop_6s/tl6_v3_wifi_contraste_dorado.mp4",
+      "cover_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/trial_loop_6s/tl6_v3_wifi_contraste_dorado_cover.jpg",
+      "audio_name": "MangoStore Loop · Checklist Wi-Fi V3",
+      "caption": "Guarda este checklist real para que el próximo apagón no te tumbe el Wi-Fi ni el trabajo 🔋⚡\n\n• Regleta Protectora 6 Tomas + 4 USB: $13\n• Mini UPS Fibra Óptica (hasta 8 horas): $29\n• Combo Anti-Apagón Pro (Mini UPS + Ventilador): $38 (llevas $40 por $38)\n• Inversor 200W para carro / Starlink: $27\n\nComenta LUZ y te pasamos disponibilidad hoy directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #zulia #comboantiapagon #tecnologiavenezuela #mangostoremcbo"
     },
     {
       "id": "v21-2026-12-27-30_13_x_x_x-st21_enc_05_regalo_15",
