@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0",
-  "updated_at": "2026-12-21T22:00:00Z",
+  "version": "2.1.0",
+  "updated_at": "2026-12-22T18:20:00Z",
   "status": "ACTIVE_BIBLIA_V2_TURBO_10_DAYS",
   "approved_by": "Fran (2026-12-21: 'ACTUALIZA TODO, HAZ LOS CAMBIOS Q SE NECESITEN Y DEJA EL PLAN Y TODO PROGRAMADO Y PLANIFICADO')",
   "graph_api": "v27.0",
@@ -62,20 +62,6 @@
       "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d1_01_encuesta_apagon.jpg"
     },
     {
-      "id": "v2-2027-01-03-reel-v62t_01_creador_cb06_28",
-      "enabled": true,
-      "date_utc": "2027-01-03",
-      "cron": "30 23 * * *",
-      "vet_time": "7:30 PM VET",
-      "type": "REEL",
-      "is_ai_generated": true,
-      "dm_keyword": "COMBO",
-      "video_url": "https://mangostore.net/media/v2_turbo/reels/v62t_01_creador_cb06_28.mp4",
-      "cover_url": "https://mangostore.net/media/v2_turbo/covers/v62t_01_creador_cb06_28_cover.jpg",
-      "audio_name": "MangoStore Turbo · COMBO CREADOR · $28",
-      "caption": "Si grabas Reels o vendes por redes, la luz y el audio venden antes que tú 🎙️✨\n\n• Aro de Luz LED 26 cm con trípode: $16\n• Micrófonos Inalámbricos Solapa Dual: $15\n• Combo Creador Completo: $28 (llevas $31 por $28 — ahorras $3 reales)\n\nComenta COMBO y te enviamos el enlace directo por privado.\nDelivery hoy en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nCatálogo: https://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #creadoresdecontenido #gadgetsvenezuela #emprendedoresvenezuela #mangostoremcbo"
-    },
-    {
       "id": "v2-2026-12-22-st2_d2_01_creador_cb06",
       "enabled": true,
       "date_utc": "2026-12-22",
@@ -84,6 +70,16 @@
       "type": "STORY",
       "is_ai_generated": false,
       "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d2_01_creador_cb06.jpg"
+    },
+    {
+      "id": "v21-2026-12-23-30_13_x_x_x-st21_enc_01_tv_viejo",
+      "enabled": true,
+      "date_utc": "2026-12-23",
+      "cron": "30 13 * * *",
+      "vet_time": "9:30 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_enc_01_tv_viejo.jpg"
     },
     {
       "id": "v2-2026-12-23-c03_regalos_bajo_20",
@@ -103,6 +99,16 @@
         "https://mangostore.net/media/v2_turbo/carousels/c03_regalos_bajo_20/slide_07.jpg"
       ],
       "caption": "Guarda estas 5 ideas de regalo útil por menos de $20 (desde $7) 🎁✨\n\n• Masajeador de Cuello con Calor USB-C: $18\n• Proyector Astronauta de Galaxia: $17\n• Lámpara Corneta Inteligente G63: $17\n• Llavero Air Tracker (Apple Find My): $8\n• Dispensador Eléctrico de Agua: $7\n\nComenta REGALO y te enviamos el enlace directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #regalosvenezuela #gadgetsutiles #regalosoriginales #mangostoremcbo"
+    },
+    {
+      "id": "v21-2026-12-23-0_17_x_x_x-st21_prod_01_sony_dualsense",
+      "enabled": true,
+      "date_utc": "2026-12-23",
+      "cron": "0 17 * * *",
+      "vet_time": "1:00 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_prod_01_sony_dualsense.jpg"
     },
     {
       "id": "v2-2026-12-23-trial-v62t_06_wifi_ups29_linksys36",
@@ -155,6 +161,16 @@
       "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d1_02_cierre_confianza.jpg"
     },
     {
+      "id": "v21-2026-12-24-30_13_x_x_x-st21_enc_02_ps5_cual",
+      "enabled": true,
+      "date_utc": "2026-12-24",
+      "cron": "30 13 * * *",
+      "vet_time": "9:30 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_enc_02_ps5_cual.jpg"
+    },
+    {
       "id": "v2-2026-12-24-st2_d3_01_encuesta_gaming",
       "enabled": true,
       "date_utc": "2026-12-24",
@@ -163,6 +179,16 @@
       "type": "STORY",
       "is_ai_generated": false,
       "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d3_01_encuesta_gaming.jpg"
+    },
+    {
+      "id": "v21-2026-12-24-0_17_x_x_x-st21_prod_02_roku_4k",
+      "enabled": true,
+      "date_utc": "2026-12-24",
+      "cron": "0 17 * * *",
+      "vet_time": "1:00 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_prod_02_roku_4k.jpg"
     },
     {
       "id": "v2-2026-12-24-trial-v62t_05_llaves_tracker8_kit6",
@@ -205,6 +231,26 @@
       "caption": "Envíaselo al que dice «es para el niño» y no suelta el control ni a las 2 AM 😂🎮\n\n• Control Inalámbrico PS4 DualShock 4: $15\n• Control Alternativo estilo PS5 (Réplica AAA): $52 · Sony DualSense Original sellado: $95\n• También disponibles: Switch 2 PowerA ($24) y Consola R36S ($45)\n\nComenta REGALO y te mandamos el enlace directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nCatálogo: https://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #gamersvenezuela #ps5venezuela #ps4venezuela #mangostoremcbo"
     },
     {
+      "id": "v21-2026-12-24-30_23_x_x_x-st21_cb_08_fibra_roku",
+      "enabled": true,
+      "date_utc": "2026-12-24",
+      "cron": "30 23 * * *",
+      "vet_time": "7:30 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_cb_08_fibra_roku.jpg"
+    },
+    {
+      "id": "v21-2026-12-25-30_13_x_x_x-st21_enc_03_cargador_muere",
+      "enabled": true,
+      "date_utc": "2026-12-25",
+      "cron": "30 13 * * *",
+      "vet_time": "9:30 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_enc_03_cargador_muere.jpg"
+    },
+    {
       "id": "v2-2026-12-25-c02_combos_ahorro_real",
       "enabled": true,
       "date_utc": "2026-12-25",
@@ -222,6 +268,16 @@
         "https://mangostore.net/media/v2_turbo/carousels/c02_combos_ahorro_real/slide_07.jpg"
       ],
       "caption": "Guarda nuestros 5 combos oficiales más pedidos (todos con ahorro real sobre precios individuales) 🔥📦\n\n• Combo Moto Segura 2 en 1: $18 ($20 → $18)\n• Combo Creador (Aro LED + 2 Mics): $28 ($31 → $28)\n• Combo Casa Práctica 3 en 1: $31 ($34 → $31)\n• Combo Anti-Apagón Pro: $38 ($40 → $38)\n• Combo Setup Gamer RGB 3 en 1: $45 ($50 → $45)\n\nComenta COMBO y te pasamos el enlace directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #combos #tecnologiavenezuela #enviosnacionales #mangostoremcbo"
+    },
+    {
+      "id": "v21-2026-12-25-0_17_x_x_x-st21_prod_03_firetv_4k",
+      "enabled": true,
+      "date_utc": "2026-12-25",
+      "cron": "0 17 * * *",
+      "vet_time": "1:00 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_prod_03_firetv_4k.jpg"
     },
     {
       "id": "v2-2026-12-25-trial-v62t_09_botellon_dispensador7_cb02",
@@ -274,6 +330,16 @@
       "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d4_01_fibra_ups.jpg"
     },
     {
+      "id": "v21-2026-12-26-30_13_x_x_x-st21_enc_04_apagon_prioridad",
+      "enabled": true,
+      "date_utc": "2026-12-26",
+      "cron": "30 13 * * *",
+      "vet_time": "9:30 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_enc_04_apagon_prioridad.jpg"
+    },
+    {
       "id": "v2-2026-12-26-c04_zona_gaming_2026",
       "enabled": true,
       "date_utc": "2026-12-26",
@@ -291,6 +357,16 @@
         "https://mangostore.net/media/v2_turbo/carousels/c04_zona_gaming_2026/slide_07.jpg"
       ],
       "caption": "Envíale este carrusel a tu pana gamer o guárdalo para armar tu escritorio 🎮🔥\n\n• Consola Portátil Retro R36S (+15.000 juegos): $45\n• Control Nintendo Switch 2 PowerA Advantage: $24\n• Combo Setup Gamer RGB 3 en 1: $45 (llevas $50 por $45)\n• Base Cargadora Doble PS5 LED: $19\n• Game Stick 4K Retro + 2 Controles: $28\n\nComenta REGALO y te mandamos el enlace directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #gamersvenezuela #r36s #ps5venezuela #mangostoremcbo"
+    },
+    {
+      "id": "v21-2026-12-26-0_17_x_x_x-st21_prod_04_r36s_retro",
+      "enabled": true,
+      "date_utc": "2026-12-26",
+      "cron": "0 17 * * *",
+      "vet_time": "1:00 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_prod_04_r36s_retro.jpg"
     },
     {
       "id": "v2-2026-12-26-trial-v62t_07_moto_segura_cb05_18",
@@ -319,20 +395,6 @@
       "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d3_02_llaves_8.jpg"
     },
     {
-      "id": "v2-2027-01-01-reel-v62t_05_llaves_tracker8_kit6",
-      "enabled": true,
-      "date_utc": "2027-01-01",
-      "cron": "30 23 * * *",
-      "vet_time": "7:30 PM VET",
-      "type": "REEL",
-      "is_ai_generated": true,
-      "dm_keyword": "CATALOGO",
-      "video_url": "https://mangostore.net/media/v2_turbo/reels/v62t_05_llaves_tracker8_kit6.mp4",
-      "cover_url": "https://mangostore.net/media/v2_turbo/covers/v62t_05_llaves_tracker8_kit6_cover.jpg",
-      "audio_name": "MangoStore Turbo · GADGETS · DESDE $6",
-      "caption": "Envíaselo a la persona que siempre te retrasa buscando las llaves antes de salir 😂🔑\n\n• Llavero Rastreador Inteligente Air Tracker (Apple Find My): $8\n• Kit Limpiador 7 en 1 para teclado, pantalla y audífonos: $6\n\nComenta CATALOGO y te enviamos el enlace directo a los 68 productos.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nCatálogo: https://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #gadgets #regalosutiles #tecnologiavenezuela #mangostoremcbo"
-    },
-    {
       "id": "v2-2026-12-26-st2_d6_02_samsung_kingston",
       "enabled": true,
       "date_utc": "2026-12-26",
@@ -341,6 +403,16 @@
       "type": "STORY",
       "is_ai_generated": false,
       "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d6_02_samsung_kingston.jpg"
+    },
+    {
+      "id": "v21-2026-12-27-30_13_x_x_x-st21_enc_05_regalo_15",
+      "enabled": true,
+      "date_utc": "2026-12-27",
+      "cron": "30 13 * * *",
+      "vet_time": "9:30 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_enc_05_regalo_15.jpg"
     },
     {
       "id": "v2-2026-12-27-c07_carros_motos_sin_colas",
@@ -360,6 +432,16 @@
         "https://mangostore.net/media/v2_turbo/carousels/c07_carros_motos_sin_colas/slide_07.jpg"
       ],
       "caption": "Todo lo práctico para tu carro o moto con envío a toda Venezuela 🚗🏍️🔥\n\n• Hidrojet Portátil Inalámbrico con Espumero: $33\n• Aspiradora Inalámbrica 2 en 1: $16\n• Combo Moto Segura 2 en 1: $18 ($20 → $18)\n• Intercomunicador Bluetooth para Casco: $25\n• Transmisor FM Bluetooth + Carga Rápida: $9\n\nComenta CARRO y te enviamos el enlace directo por privado.\nDelivery Maracaibo · Envíos MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #carrosvenezuela #motosvenezuela #hidrojet #mangostoremcbo"
+    },
+    {
+      "id": "v21-2026-12-27-0_17_x_x_x-st21_prod_05_powerbank_20k",
+      "enabled": true,
+      "date_utc": "2026-12-27",
+      "cron": "0 17 * * *",
+      "vet_time": "1:00 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_prod_05_powerbank_20k.jpg"
     },
     {
       "id": "v2-2026-12-27-trial-v62t_08_cuello_masajeador18_g63",
@@ -412,6 +494,16 @@
       "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d7_02_combo_moto.jpg"
     },
     {
+      "id": "v21-2026-12-28-30_13_x_x_x-st21_enc_06_oficina_pc",
+      "enabled": true,
+      "date_utc": "2026-12-28",
+      "cron": "30 13 * * *",
+      "vet_time": "9:30 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_enc_06_oficina_pc.jpg"
+    },
+    {
       "id": "v2-2026-12-28-st2_d6_01_combo_apple",
       "enabled": true,
       "date_utc": "2026-12-28",
@@ -420,6 +512,16 @@
       "type": "STORY",
       "is_ai_generated": false,
       "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d6_01_combo_apple.jpg"
+    },
+    {
+      "id": "v21-2026-12-28-0_17_x_x_x-st21_prod_06_jbl_grip",
+      "enabled": true,
+      "date_utc": "2026-12-28",
+      "cron": "0 17 * * *",
+      "vet_time": "1:00 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_prod_06_jbl_grip.jpg"
     },
     {
       "id": "v2-2026-12-28-trial-v62t_10_carga_apple35_philips17",
@@ -462,6 +564,26 @@
       "caption": "Envíaselo a quien termina cada jornada con el cuello tieso frente a la pantalla 💆‍♂️💻\n\n• Masajeador Eléctrico de Cuello y Hombros con Calor USB-C: $18\n• Lámpara Corneta Inteligente G63: $17\n\nComenta CATALOGO y te mandamos el enlace directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nCatálogo: https://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #oficinaencasa #bienestar #regalosvenezuela #mangostoremcbo"
     },
     {
+      "id": "v21-2026-12-28-30_23_x_x_x-st21_conf_01_envios_nac",
+      "enabled": true,
+      "date_utc": "2026-12-28",
+      "cron": "30 23 * * *",
+      "vet_time": "7:30 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_conf_01_envios_nac.jpg"
+    },
+    {
+      "id": "v21-2026-12-29-30_13_x_x_x-st2_d1_01_encuesta_apagon",
+      "enabled": true,
+      "date_utc": "2026-12-29",
+      "cron": "30 13 * * *",
+      "vet_time": "9:30 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d1_01_encuesta_apagon.jpg"
+    },
+    {
       "id": "v2-2026-12-29-c05_hogar_smart_sin_tecnicos",
       "enabled": true,
       "date_utc": "2026-12-29",
@@ -479,6 +601,16 @@
         "https://mangostore.net/media/v2_turbo/carousels/c05_hogar_smart_sin_tecnicos/slide_07.jpg"
       ],
       "caption": "No necesitas electricista para modernizar y vigilar tu casa desde el celular 🏠💡\n\n• Combo Casa Smart Alexa (Echo Pop + Bombillo): $54 ($57 → $54)\n• Cámara Bombillo Wi-Fi 360°: $18\n• Cámara Exterior Giratoria Full HD: $29\n• Reflector Solar Exterior con Sensor: $15\n• Combo Casa Práctica 3 en 1: $31 ($34 → $31)\n\nComenta COMBO y te enviamos el enlace directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #casainteligente #seguridadhogar #alexa #mangostoremcbo"
+    },
+    {
+      "id": "v21-2026-12-29-0_17_x_x_x-st21_prod_07_switch2_ctrl",
+      "enabled": true,
+      "date_utc": "2026-12-29",
+      "cron": "0 17 * * *",
+      "vet_time": "1:00 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_prod_07_switch2_ctrl.jpg"
     },
     {
       "id": "v2-2026-12-29-trial-v62t_01_creador_cb06_28",
@@ -531,6 +663,16 @@
       "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d1_02_cierre_confianza.jpg"
     },
     {
+      "id": "v21-2026-12-30-30_13_x_x_x-st2_d3_01_encuesta_gaming",
+      "enabled": true,
+      "date_utc": "2026-12-30",
+      "cron": "30 13 * * *",
+      "vet_time": "9:30 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d3_01_encuesta_gaming.jpg"
+    },
+    {
       "id": "v2-2026-12-30-c06_creadores_y_oficina_pro",
       "enabled": true,
       "date_utc": "2026-12-30",
@@ -548,6 +690,16 @@
         "https://mangostore.net/media/v2_turbo/carousels/c06_creadores_y_oficina_pro/slide_07.jpg"
       ],
       "caption": "Si vendes por redes, estudias o trabajas remoto, guarda este equipo esencial 🎙️💻\n\n• Combo Creador (Aro LED 26 cm + 2 Mics Solapa): $28 ($31 → $28)\n• Combo Fibra Wi-Fi 6 Linksys + Roku 4K+: $68 ($71 → $68)\n• Pendrive Kingston 128 GB Tipo C Original: $13\n• Cargador Samsung 25W Original: $16 (con cable $24)\n• Audífonos Diadema P9 Max Bluetooth: $14\n\nComenta COMBO y te enviamos el catálogo directo por privado.\nDelivery Maracaibo · Envíos MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #creadoresdecontenido #oficinaencasa #wifi6 #mangostoremcbo"
+    },
+    {
+      "id": "v21-2026-12-30-0_17_x_x_x-st21_prod_08_camara_ext",
+      "enabled": true,
+      "date_utc": "2026-12-30",
+      "cron": "0 17 * * *",
+      "vet_time": "1:00 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_prod_08_camara_ext.jpg"
     },
     {
       "id": "v2-2026-12-30-trial-v62t_02_auto_inversor27_hidrojet33",
@@ -576,20 +728,6 @@
       "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d4_01_fibra_ups.jpg"
     },
     {
-      "id": "v2-2027-01-02-reel-v62t_06_wifi_ups29_linksys36",
-      "enabled": true,
-      "date_utc": "2027-01-02",
-      "cron": "30 23 * * *",
-      "vet_time": "7:30 PM VET",
-      "type": "REEL",
-      "is_ai_generated": true,
-      "dm_keyword": "LUZ",
-      "video_url": "https://mangostore.net/media/v2_turbo/reels/v62t_06_wifi_ups29_linksys36.mp4",
-      "cover_url": "https://mangostore.net/media/v2_turbo/covers/v62t_06_wifi_ups29_linksys36_cover.jpg",
-      "audio_name": "MangoStore Turbo · FIBRA SIN CAÍDAS · $29",
-      "caption": "De nada sirve pagar buena fibra si se apaga al primer bajón o tu router viejo la frena 📡⚡\n\n• Mini UPS para Fibra Óptica (hasta 8 horas): $29\n• Router Linksys AX2200 Gigabit Wi-Fi 6 + Mesh: $36\n• También en Combo Wi-Fi 6 + Roku 4K+: $68 (llevas $71 por $68)\n\nComenta LUZ y te pasamos los detalles directos por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nCatálogo: https://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #fibraoptica #wifi6 #trabajoremoto #mangostoremcbo"
-    },
-    {
       "id": "v2-2026-12-30-st2_d6_02_samsung_kingston",
       "enabled": true,
       "date_utc": "2026-12-30",
@@ -600,6 +738,16 @@
       "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d6_02_samsung_kingston.jpg"
     },
     {
+      "id": "v21-2026-12-31-30_13_x_x_x-st2_d5_01_encuesta_masaje",
+      "enabled": true,
+      "date_utc": "2026-12-31",
+      "cron": "30 13 * * *",
+      "vet_time": "9:30 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d5_01_encuesta_masaje.jpg"
+    },
+    {
       "id": "v2-2026-12-31-st2_d6_01_combo_apple",
       "enabled": true,
       "date_utc": "2026-12-31",
@@ -608,6 +756,16 @@
       "type": "STORY",
       "is_ai_generated": false,
       "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d6_01_combo_apple.jpg"
+    },
+    {
+      "id": "v21-2026-12-31-0_17_x_x_x-st21_cb_01_alexa",
+      "enabled": true,
+      "date_utc": "2026-12-31",
+      "cron": "0 17 * * *",
+      "vet_time": "1:00 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_cb_01_alexa.jpg"
     },
     {
       "id": "v2-2026-12-31-trial-v62t_03_gamer_ps4_15_ps5_52",
@@ -624,6 +782,16 @@
       "cover_url": "https://mangostore.net/media/v2_turbo/covers/v62t_03_gamer_ps4_15_ps5_52_cover.jpg",
       "audio_name": "MangoStore Turbo · ZONA GAMER · DESDE $15",
       "caption": "Envíaselo al que dice «es para el niño» y no suelta el control ni a las 2 AM 😂🎮\n\n• Control Inalámbrico PS4 DualShock 4: $15\n• Control Alternativo estilo PS5 (Réplica AAA): $52 · Sony DualSense Original sellado: $95\n• También disponibles: Switch 2 PowerA ($24) y Consola R36S ($45)\n\nComenta REGALO y te mandamos el enlace directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nCatálogo: https://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #gamersvenezuela #ps5venezuela #ps4venezuela #mangostoremcbo"
+    },
+    {
+      "id": "v21-2026-12-31-30_19_x_x_x-st21_conf_02_delivery_mcbo",
+      "enabled": true,
+      "date_utc": "2026-12-31",
+      "cron": "30 19 * * *",
+      "vet_time": "3:30 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_conf_02_delivery_mcbo.jpg"
     },
     {
       "id": "v2-2026-12-31-reel-v62t_10_carga_apple35_philips17",
@@ -648,6 +816,198 @@
       "type": "STORY",
       "is_ai_generated": false,
       "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d1_01_encuesta_apagon.jpg"
+    },
+    {
+      "id": "v21-2027-01-01-30_13_x_x_x-st2_d7_01_encuesta_hidrojet",
+      "enabled": true,
+      "date_utc": "2027-01-01",
+      "cron": "30 13 * * *",
+      "vet_time": "9:30 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d7_01_encuesta_hidrojet.jpg"
+    },
+    {
+      "id": "v21-2027-01-01-0_15_x_x_x-st21_conf_03_pagos_bs_usd",
+      "enabled": true,
+      "date_utc": "2027-01-01",
+      "cron": "0 15 * * *",
+      "vet_time": "11:00 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_conf_03_pagos_bs_usd.jpg"
+    },
+    {
+      "id": "v21-2027-01-01-0_17_x_x_x-st21_cb_02_casa_practica",
+      "enabled": true,
+      "date_utc": "2027-01-01",
+      "cron": "0 17 * * *",
+      "vet_time": "1:00 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_cb_02_casa_practica.jpg"
+    },
+    {
+      "id": "v21-2027-01-01-30_19_x_x_x-st21_conf_04_catalogo_69",
+      "enabled": true,
+      "date_utc": "2027-01-01",
+      "cron": "30 19 * * *",
+      "vet_time": "3:30 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_conf_04_catalogo_69.jpg"
+    },
+    {
+      "id": "v2-2027-01-01-reel-v62t_05_llaves_tracker8_kit6",
+      "enabled": true,
+      "date_utc": "2027-01-01",
+      "cron": "30 23 * * *",
+      "vet_time": "7:30 PM VET",
+      "type": "REEL",
+      "is_ai_generated": true,
+      "dm_keyword": "CATALOGO",
+      "video_url": "https://mangostore.net/media/v2_turbo/reels/v62t_05_llaves_tracker8_kit6.mp4",
+      "cover_url": "https://mangostore.net/media/v2_turbo/covers/v62t_05_llaves_tracker8_kit6_cover.jpg",
+      "audio_name": "MangoStore Turbo · GADGETS · DESDE $6",
+      "caption": "Envíaselo a la persona que siempre te retrasa buscando las llaves antes de salir 😂🔑\n\n• Llavero Rastreador Inteligente Air Tracker (Apple Find My): $8\n• Kit Limpiador 7 en 1 para teclado, pantalla y audífonos: $6\n\nComenta CATALOGO y te enviamos el enlace directo a los 68 productos.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nCatálogo: https://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #gadgets #regalosutiles #tecnologiavenezuela #mangostoremcbo"
+    },
+    {
+      "id": "v21-2027-01-01-30_23_x_x_x-st21_conf_05_garantia_dm",
+      "enabled": true,
+      "date_utc": "2027-01-01",
+      "cron": "30 23 * * *",
+      "vet_time": "7:30 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_conf_05_garantia_dm.jpg"
+    },
+    {
+      "id": "v21-2027-01-02-30_13_x_x_x-st21_enc_02_ps5_cual",
+      "enabled": true,
+      "date_utc": "2027-01-02",
+      "cron": "30 13 * * *",
+      "vet_time": "9:30 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_enc_02_ps5_cual.jpg"
+    },
+    {
+      "id": "v21-2027-01-02-0_15_x_x_x-st21_cb_01_alexa",
+      "enabled": true,
+      "date_utc": "2027-01-02",
+      "cron": "0 15 * * *",
+      "vet_time": "11:00 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_cb_01_alexa.jpg"
+    },
+    {
+      "id": "v21-2027-01-02-0_17_x_x_x-st21_cb_04_antiapagon",
+      "enabled": true,
+      "date_utc": "2027-01-02",
+      "cron": "0 17 * * *",
+      "vet_time": "1:00 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_cb_04_antiapagon.jpg"
+    },
+    {
+      "id": "v21-2027-01-02-30_19_x_x_x-st21_cb_07_gamer_rgb",
+      "enabled": true,
+      "date_utc": "2027-01-02",
+      "cron": "30 19 * * *",
+      "vet_time": "3:30 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_cb_07_gamer_rgb.jpg"
+    },
+    {
+      "id": "v2-2027-01-02-reel-v62t_06_wifi_ups29_linksys36",
+      "enabled": true,
+      "date_utc": "2027-01-02",
+      "cron": "30 23 * * *",
+      "vet_time": "7:30 PM VET",
+      "type": "REEL",
+      "is_ai_generated": true,
+      "dm_keyword": "LUZ",
+      "video_url": "https://mangostore.net/media/v2_turbo/reels/v62t_06_wifi_ups29_linksys36.mp4",
+      "cover_url": "https://mangostore.net/media/v2_turbo/covers/v62t_06_wifi_ups29_linksys36_cover.jpg",
+      "audio_name": "MangoStore Turbo · FIBRA SIN CAÍDAS · $29",
+      "caption": "De nada sirve pagar buena fibra si se apaga al primer bajón o tu router viejo la frena 📡⚡\n\n• Mini UPS para Fibra Óptica (hasta 8 horas): $29\n• Router Linksys AX2200 Gigabit Wi-Fi 6 + Mesh: $36\n• También en Combo Wi-Fi 6 + Roku 4K+: $68 (llevas $71 por $68)\n\nComenta LUZ y te pasamos los detalles directos por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nCatálogo: https://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #fibraoptica #wifi6 #trabajoremoto #mangostoremcbo"
+    },
+    {
+      "id": "v21-2027-01-02-30_23_x_x_x-st21_prod_01_sony_dualsense",
+      "enabled": true,
+      "date_utc": "2027-01-02",
+      "cron": "30 23 * * *",
+      "vet_time": "7:30 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_prod_01_sony_dualsense.jpg"
+    },
+    {
+      "id": "v21-2027-01-03-30_13_x_x_x-st21_enc_04_apagon_prioridad",
+      "enabled": true,
+      "date_utc": "2027-01-03",
+      "cron": "30 13 * * *",
+      "vet_time": "9:30 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_enc_04_apagon_prioridad.jpg"
+    },
+    {
+      "id": "v21-2027-01-03-0_15_x_x_x-st21_prod_04_r36s_retro",
+      "enabled": true,
+      "date_utc": "2027-01-03",
+      "cron": "0 15 * * *",
+      "vet_time": "11:00 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_prod_04_r36s_retro.jpg"
+    },
+    {
+      "id": "v21-2027-01-03-0_17_x_x_x-st21_cb_07_gamer_rgb",
+      "enabled": true,
+      "date_utc": "2027-01-03",
+      "cron": "0 17 * * *",
+      "vet_time": "1:00 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_cb_07_gamer_rgb.jpg"
+    },
+    {
+      "id": "v21-2027-01-03-30_19_x_x_x-st21_prod_06_jbl_grip",
+      "enabled": true,
+      "date_utc": "2027-01-03",
+      "cron": "30 19 * * *",
+      "vet_time": "3:30 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_prod_06_jbl_grip.jpg"
+    },
+    {
+      "id": "v2-2027-01-03-reel-v62t_01_creador_cb06_28",
+      "enabled": true,
+      "date_utc": "2027-01-03",
+      "cron": "30 23 * * *",
+      "vet_time": "7:30 PM VET",
+      "type": "REEL",
+      "is_ai_generated": true,
+      "dm_keyword": "COMBO",
+      "video_url": "https://mangostore.net/media/v2_turbo/reels/v62t_01_creador_cb06_28.mp4",
+      "cover_url": "https://mangostore.net/media/v2_turbo/covers/v62t_01_creador_cb06_28_cover.jpg",
+      "audio_name": "MangoStore Turbo · COMBO CREADOR · $28",
+      "caption": "Si grabas Reels o vendes por redes, la luz y el audio venden antes que tú 🎙️✨\n\n• Aro de Luz LED 26 cm con trípode: $16\n• Micrófonos Inalámbricos Solapa Dual: $15\n• Combo Creador Completo: $28 (llevas $31 por $28 — ahorras $3 reales)\n\nComenta COMBO y te enviamos el enlace directo por privado.\nDelivery hoy en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nCatálogo: https://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #creadoresdecontenido #gadgetsvenezuela #emprendedoresvenezuela #mangostoremcbo"
+    },
+    {
+      "id": "v21-2027-01-03-30_23_x_x_x-st21_cb_02_casa_practica",
+      "enabled": true,
+      "date_utc": "2027-01-03",
+      "cron": "30 23 * * *",
+      "vet_time": "7:30 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_cb_02_casa_practica.jpg"
     }
   ]
 }
