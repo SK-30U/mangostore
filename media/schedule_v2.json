@@ -62,9 +62,9 @@
       "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d1_01_encuesta_apagon.jpg"
     },
     {
-      "id": "v2-2026-12-22-reel-v62t_01_creador_cb06_28",
+      "id": "v2-2027-01-03-reel-v62t_01_creador_cb06_28",
       "enabled": true,
-      "date_utc": "2026-12-22",
+      "date_utc": "2027-01-03",
       "cron": "30 23 * * *",
       "vet_time": "7:30 PM VET",
       "type": "REEL",
@@ -319,9 +319,9 @@
       "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d3_02_llaves_8.jpg"
     },
     {
-      "id": "v2-2026-12-26-reel-v62t_05_llaves_tracker8_kit6",
+      "id": "v2-2027-01-01-reel-v62t_05_llaves_tracker8_kit6",
       "enabled": true,
-      "date_utc": "2026-12-26",
+      "date_utc": "2027-01-01",
       "cron": "30 23 * * *",
       "vet_time": "7:30 PM VET",
       "type": "REEL",
@@ -576,9 +576,9 @@
       "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d4_01_fibra_ups.jpg"
     },
     {
-      "id": "v2-2026-12-30-reel-v62t_06_wifi_ups29_linksys36",
+      "id": "v2-2027-01-02-reel-v62t_06_wifi_ups29_linksys36",
       "enabled": true,
-      "date_utc": "2026-12-30",
+      "date_utc": "2027-01-02",
       "cron": "30 23 * * *",
       "vet_time": "7:30 PM VET",
       "type": "REEL",
