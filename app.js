@@ -5,28 +5,24 @@ let HERO_SPOTLIGHT = [
     "id": "prod-control-ps4",
     "label": "Control PS4 DualShock",
     "price": 15,
-    "marketPrice": 23,
     "image": "assets/products/prod_control_ps4.webp"
   },
   {
     "id": "prod-philips-60w-gan",
     "label": "Philips 60W GaN + 2m",
     "price": 17,
-    "marketPrice": 28,
     "image": "assets/products/prod_philips_60w_gan.webp"
   },
   {
     "id": "prod-roku-4k",
     "label": "Roku Stick 4K+",
     "price": 35,
-    "marketPrice": 52,
     "image": "assets/products/prod_roku_4k.webp"
   },
   {
     "id": "prod-fire-tv",
     "label": "Fire TV Stick 4K",
     "price": 38,
-    "marketPrice": 51,
     "image": "assets/products/prod_fire_tv_4k.webp"
   }
 ];
@@ -36,10 +32,10 @@ let COMBOS = [
     "id": "combo-fibra-streaming",
     "sku": "CB-08",
     "name": "Combo Fibra Wi-Fi 6 + Roku 4K+",
-    "badge": "Verificado · Ahorro Real",
+    "badge": "Ahorro en Combo",
     "badgeType": "green",
     "price": 68,
-    "oldPrice": 100,
+    "oldPrice": 71,
     "featured": true,
     "images": [
       "assets/products/prod_router_wifi6.webp",
@@ -60,7 +56,7 @@ let COMBOS = [
     "badge": "Favorito Smart",
     "badgeType": "green",
     "price": 54,
-    "oldPrice": 78,
+    "oldPrice": 57,
     "featured": true,
     "images": [
       "assets/products/prod_echo_pop.webp",
@@ -81,7 +77,7 @@ let COMBOS = [
     "badge": "Ahorro Real $31",
     "badgeType": "yellow",
     "price": 31,
-    "oldPrice": 48,
+    "oldPrice": 34,
     "featured": false,
     "images": [
       "assets/products/prod_bulb_cam.webp",
@@ -102,7 +98,7 @@ let COMBOS = [
     "badge": "Original Apple",
     "badgeType": "orange",
     "price": 35,
-    "oldPrice": 44,
+    "oldPrice": 37,
     "featured": false,
     "images": [
       "assets/products/prod_apple_20w_solo.webp",
@@ -123,7 +119,7 @@ let COMBOS = [
     "badge": "Más buscado",
     "badgeType": "green",
     "price": 38,
-    "oldPrice": 58,
+    "oldPrice": 40,
     "featured": false,
     "images": [
       "assets/products/prod_mini_ups.webp",
@@ -144,7 +140,7 @@ let COMBOS = [
     "badge": "Favorito Motos",
     "badgeType": "orange",
     "price": 18,
-    "oldPrice": 29,
+    "oldPrice": 20,
     "featured": false,
     "images": [
       "assets/products/prod_soporte_moto.webp",
@@ -156,8 +152,7 @@ let COMBOS = [
       "Protege tu celular y tu moto en un solo combo ($20 → $18)"
     ],
     "inStock": true,
-    "priceVerification": "lista_publica_verificada",
-    "marketPrice": 29
+    "priceVerification": "lista_publica_verificada"
   },
   {
     "id": "combo-creador",
@@ -166,7 +161,7 @@ let COMBOS = [
     "badge": "Ahorro Real",
     "badgeType": "green",
     "price": 28,
-    "oldPrice": 45,
+    "oldPrice": 31,
     "featured": false,
     "images": [
       "assets/products/prod_aro_luz_26cm.webp",
@@ -178,8 +173,7 @@ let COMBOS = [
       "Graba Reels, clases y ventas con luz y audio pro ($31 → $28)"
     ],
     "inStock": true,
-    "priceVerification": "lista_publica_verificada",
-    "marketPrice": 45
+    "priceVerification": "lista_publica_verificada"
   },
   {
     "id": "combo-setup-gamer-rgb",
@@ -188,7 +182,7 @@ let COMBOS = [
     "badge": "Nuevo · Gamer",
     "badgeType": "green",
     "price": 45,
-    "oldPrice": 81,
+    "oldPrice": 50,
     "featured": false,
     "images": [
       "assets/products/prod_combo_gamer_rgb.webp",
@@ -200,8 +194,7 @@ let COMBOS = [
       "Mousepad Gamer XL LED RGB 80×30 cm ($16) · Llevas $50 por $45"
     ],
     "inStock": true,
-    "priceVerification": "lista_publica_verificada",
-    "marketPrice": 81
+    "priceVerification": "lista_publica_verificada"
   }
 ];
 
@@ -213,12 +206,11 @@ let PRODUCTS = [
     "category": "tablets-tv",
     "categoryLabel": "Tablets y TV",
     "price": 38,
-    "marketPrice": 51,
     "image": "assets/products/prod_fire_tv_4k.webp",
     "summary": "Convierte cualquier televisor en Smart TV 4K rápida con control remoto por voz Alexa.",
     "points": [
       "Compatible con Netflix, YouTube, Disney+, Prime y más",
-      "Hasta $34 menos que en tiendas tradicionales ($51–$72)"
+      "Incluye control remoto por voz Alexa y conexión directa HDMI"
     ]
   },
   {
@@ -228,7 +220,6 @@ let PRODUCTS = [
     "category": "tablets-tv",
     "categoryLabel": "Tablets y TV",
     "price": 35,
-    "marketPrice": 52,
     "image": "assets/products/prod_roku_4k.webp",
     "summary": "Reproductor streaming 4K HDR ultrarrápido con control remoto por voz y botón de encendido para el televisor.",
     "points": [
@@ -243,7 +234,6 @@ let PRODUCTS = [
     "category": "oficina-gamer",
     "categoryLabel": "Oficina y Gamer",
     "price": 15,
-    "marketPrice": 23,
     "image": "assets/products/prod_control_ps4.webp",
     "summary": "Control inalámbrico para PlayStation 4 y PC con panel táctil, barra de luz LED, vibración doble y conector de audífonos de 3,5 mm.",
     "points": [
@@ -258,7 +248,6 @@ let PRODUCTS = [
     "category": "luz-apagones",
     "categoryLabel": "Luz y Apagones",
     "price": 17,
-    "marketPrice": 28,
     "image": "assets/products/prod_philips_60w_gan.webp",
     "summary": "Carga ultrarrápida de 60W con tecnología Nitruro de Galio (GaN) para laptops USB-C, tablets y celulares, con cable de 2 metros incluido.",
     "points": [
@@ -514,7 +503,6 @@ function getSpotlightItems() {
     label: p.name,
     categoryLabel: p.categoryLabel,
     price: p.price,
-    marketPrice: p.marketPrice,
     image: p.image
   }));
 }
@@ -525,10 +513,6 @@ function renderHeroShowcase() {
   if (state.spotlightIndex >= items.length) state.spotlightIndex = 0;
 
   const current = items[state.spotlightIndex];
-  const discPct =
-    current.marketPrice > current.price
-      ? Math.round(((current.marketPrice - current.price) / current.marketPrice) * 100)
-      : 0;
   const qty = state.cart[current.id] || 0;
 
   const activeWrap = document.getElementById("heroSpotlightActive");
@@ -545,14 +529,13 @@ function renderHeroShowcase() {
     activeWrap.innerHTML = `
       <div class="stage-card__img-wrap" data-action="quick-view" data-id="${current.id}" role="button" tabindex="0" aria-label="Ver detalles de ${current.label}">
         <img src="${current.image}" alt="${current.label}" />
-        ${discPct > 0 ? `<span class="stage-card__disc">-${discPct}%</span>` : ""}
       </div>
       <div class="stage-card__meta">
         <span class="stage-card__cat">${current.sku ? `${current.sku} · ` : ""}${current.categoryLabel}</span>
         <h3 class="stage-card__name" data-action="quick-view" data-id="${current.id}">${current.label}</h3>
         <div class="stage-card__prices">
           <span class="stage-card__price">$${current.price}</span>
-          ${current.marketPrice > current.price ? `<span class="stage-card__ref">Ref. $${current.marketPrice}</span>` : ""}
+          <span style="font-size:0.78rem;font-weight:700;color:var(--ms-ink-muted)">Precio único</span>
         </div>
         <div class="stage-card__actions">
           ${actionBtn}
@@ -641,7 +624,8 @@ function renderCombos() {
            </div>`
         : `<button type="button" class="btn btn--primary btn--sm" data-action="inc" data-id="${combo.id}">+ Agregar</button>`;
 
-    const savings = combo.oldPrice - combo.price;
+    const sepTotal = combo.internalSum || combo.oldPrice;
+    const savings = sepTotal - combo.price;
     return `
       <article class="combo-card ${combo.featured ? "combo-card--featured" : ""} ${isFlagship ? "combo-card--flagship" : ""}">
         <div>
@@ -661,7 +645,7 @@ function renderCombos() {
         <div class="combo-card__footer">
           <div class="price-row">
             <span class="price-current">$${combo.price}</span>
-            <span class="price-old">Ref. mercado $${combo.oldPrice}</span>
+            <span class="price-old">Por separado $${sepTotal}</span>
           </div>
           <div class="combo-card__actions">
             ${actionControl}
@@ -701,13 +685,8 @@ function renderProducts() {
     filtered = [...filtered].sort((a, b) => a.price - b.price);
   } else if (state.sort === "price-desc") {
     filtered = [...filtered].sort((a, b) => b.price - a.price);
-  } else if (state.sort === "savings") {
-    filtered = [...filtered].sort((a, b) => {
-      const pctA = a.marketPrice ? (a.marketPrice - a.price) / a.marketPrice : 0;
-      const pctB = b.marketPrice ? (b.marketPrice - b.price) / b.marketPrice : 0;
-      return pctB - pctA;
-    });
   }
+
 
   const counterEl = document.getElementById("catalogResultCount");
   if (counterEl) {
@@ -728,8 +707,7 @@ function renderProducts() {
     .map((p) => {
       const qty = state.cart[p.id] || 0;
       const agotado = p.inStock === false;
-      const saveAmt = p.marketPrice - p.price;
-      const savePct = p.marketPrice > 0 ? Math.round((saveAmt / p.marketPrice) * 100) : 0;
+
       const control = agotado
         ? `<button type="button" class="btn btn--secondary btn--sm" disabled style="opacity:.55;cursor:not-allowed">Agotado</button>`
         : qty > 0
@@ -745,13 +723,7 @@ function renderProducts() {
           <div class="product-card__media" data-action="quick-view" data-id="${p.id}">
             <img src="${p.image}" alt="${p.name}" loading="lazy" />
             <span class="product-card__tag">${p.sku} · ${p.categoryLabel}</span>
-            ${
-              agotado
-                ? `<span class="product-card__saving" style="background:#555">Agotado</span>`
-                : savePct > 0
-                  ? `<span class="product-card__saving">-${savePct}%</span>`
-                  : ""
-            }
+            ${agotado ? `<span class="product-card__saving" style="background:#555">Agotado</span>` : ""}
             <button type="button" class="product-card__qv" data-action="quick-view" data-id="${p.id}">Vista rápida</button>
           </div>
           <div class="product-card__body">
@@ -762,7 +734,7 @@ function renderProducts() {
             </ul>
             <div class="product-card__footer">
               <div class="product-card__price-wrap">
-                <span class="product-card__ref">Ref. $${p.marketPrice}</span>
+                <span style="font-size:0.72rem;font-weight:600;color:var(--ms-ink-muted);display:block">Precio único</span>
                 <span class="product-card__price">$${p.price}</span>
               </div>
               ${control}
@@ -780,8 +752,6 @@ function renderQuickViewBody(productId) {
   if (!p || !content) return;
 
   const qty = state.cart[p.id] || 0;
-  const saveAmt = Math.max(0, p.marketPrice - p.price);
-  const savePct = p.marketPrice > 0 ? Math.round((saveAmt / p.marketPrice) * 100) : 0;
 
   const addControl =
     qty > 0
@@ -799,7 +769,6 @@ function renderQuickViewBody(productId) {
     <div class="qv-info">
       <div class="qv-meta-row">
         <span class="badge badge--orange">${p.sku} · ${p.categoryLabel}</span>
-        ${savePct > 0 ? `<span class="badge badge--red">-${savePct}% vs mercado</span>` : ""}
       </div>
       <h2 id="qvTitle" class="qv-title">${p.name}</h2>
       <p class="qv-summary">${p.summary}</p>
@@ -808,10 +777,9 @@ function renderQuickViewBody(productId) {
       </ul>
       <div class="qv-price-box">
         <div>
-          <span class="product-card__ref" style="display:block">Referencia mercado $${p.marketPrice}</span>
+          <span style="font-size:0.76rem;font-weight:700;color:var(--ms-ink-muted);display:block">Precio único directo</span>
           <span class="qv-price-main">$${p.price}</span>
         </div>
-        ${saveAmt > 0 ? `<span class="qv-save-badge">Ahorras $${saveAmt} hoy</span>` : ""}
       </div>
       <div class="qv-actions">
         ${addControl}
@@ -909,7 +877,7 @@ function updateDynamicCounters() {
   const heroTotal = document.getElementById("heroTotalCount");
   if (heroTotal) heroTotal.textContent = String(total);
   const kicker = document.getElementById("catalogKicker");
-  if (kicker) kicker.textContent = `Catálogo Completo · ${total} Artículos con Código SKU`;
+  if (kicker) kicker.textContent = `Catálogo Completo · ${total} Artículos Disponibles`;
   const combosTitle = document.getElementById("combosTitle");
   if (combosTitle && COMBOS.length > 0) {
     const minPrice = Math.min(...COMBOS.map((c) => Number(c.price) || 999));
@@ -980,7 +948,7 @@ function renderHeaderMenus() {
       </div>
       <div class="dd-footer">
         <button type="button" class="dd-footer__link" data-action="shortcut-under15">Hasta $15</button>
-        <button type="button" class="dd-footer__link" data-action="shortcut-savings">Mayor descuento</button>
+        <button type="button" class="dd-footer__link" data-action="jump-combos">8 Combos Oficiales</button>
         <button type="button" class="dd-footer__link" data-action="reset-filters">Ver los ${PRODUCTS.length} artículos →</button>
       </div>
     `;
@@ -1005,13 +973,13 @@ function renderHeaderMenus() {
     desktopCombo.innerHTML = `
       <div class="dd-list">
         ${COMBOS.map((cb) => {
-          const save = cb.oldPrice - cb.price;
+          const save = (cb.internalSum || cb.oldPrice) - cb.price;
           return `
             <button type="button" class="dd-item" data-action="jump-combos">
               <img class="dd-item__img" src="${cb.images[0]}" alt="${cb.name}" />
               <span class="dd-item__body">
                 <span class="dd-item__title">${cb.name}</span>
-                <span class="dd-item__sub">${save > 0 ? `Ahorras $${save} vs mercado` : cb.badge}</span>
+                <span class="dd-item__sub">${save > 0 ? `Ahorras $${save} en combo` : cb.badge}</span>
               </span>
               <span class="dd-item__price">$${cb.price}</span>
             </button>
@@ -1235,16 +1203,7 @@ document.addEventListener("DOMContentLoaded", () => {
       document.getElementById("catalogo")?.scrollIntoView({ behavior: "smooth", block: "start" });
     } else if (action === "shortcut-savings") {
       closeAllHeaderMenus();
-      state.category = "all";
-      state.priceBand = "all";
-      state.sort = "savings";
-      document.getElementById("sortSelect").value = "savings";
-      document.querySelectorAll(".price-chip").forEach((el) => {
-        el.classList.toggle("is-active", el.dataset.price === "all");
-      });
-      updateDynamicCounters();
-      renderProducts();
-      document.getElementById("catalogo")?.scrollIntoView({ behavior: "smooth", block: "start" });
+      document.getElementById("combos")?.scrollIntoView({ behavior: "smooth", block: "start" });
     } else if (action === "reset-filters") {
       closeAllHeaderMenus();
       jumpToCategory("all");
