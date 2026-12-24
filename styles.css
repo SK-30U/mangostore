@@ -2667,3 +2667,67 @@ a {
   padding-top: 4px;
 }
 
+
+
+/* === Dual Pricing: Oferta en Divisas (Efectivo / Binance) + Pago Móvil BCV (v2.4) === */
+.price-divisa-tag {
+  display: inline-block;
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #166534;
+  background: #dcfce7;
+  border: 1px solid #86efac;
+  padding: 2px 7px;
+  border-radius: 999px;
+  margin-bottom: 3px;
+  line-height: 1.2;
+}
+.price-bcv-line {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--ms-ink-muted, #6b5349);
+  margin-top: 2px;
+  line-height: 1.25;
+}
+.price-bcv-line strong {
+  color: var(--ms-ink, #22100c);
+  font-weight: 700;
+}
+.qv-price-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.qv-price-bcv {
+  font-size: 0.84rem;
+  color: var(--ms-ink-muted, #5c4338);
+  background: rgba(132, 16, 0, 0.05);
+  border: 1px solid rgba(132, 16, 0, 0.14);
+  border-radius: 10px;
+  padding: 8px 11px;
+  line-height: 1.35;
+}
+.qv-price-bcv strong {
+  color: var(--ms-ink, #22100c);
+}
+.payment-box {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px dashed rgba(34, 16, 12, 0.14);
+}
+.payment-note {
+  font-size: 0.75rem;
+  color: var(--ms-ink-muted, #6b5349);
+  margin: 4px 0 10px;
+  line-height: 1.35;
+}
+.summary-bs {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #166534;
+  text-align: right;
+  margin: -4px 0 10px;
+}

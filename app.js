@@ -1,32 +1,30 @@
 let WHATSAPP_NUMBER = "584146470072";
-
 let HERO_SPOTLIGHT = [
   {
     "id": "prod-control-ps4",
     "label": "Control PS4 DualShock",
-    "price": 15,
+    "price": 20,
     "image": "assets/products/prod_control_ps4.webp"
   },
   {
     "id": "prod-philips-60w-gan",
     "label": "Philips 60W GaN + 2m",
-    "price": 17,
+    "price": 22,
     "image": "assets/products/prod_philips_60w_gan.webp"
   },
   {
     "id": "prod-roku-4k",
     "label": "Roku Stick 4K+",
-    "price": 35,
+    "price": 42,
     "image": "assets/products/prod_roku_4k.webp"
   },
   {
     "id": "prod-fire-tv",
     "label": "Fire TV Stick 4K",
-    "price": 38,
+    "price": 43,
     "image": "assets/products/prod_fire_tv_4k.webp"
   }
 ];
-
 let COMBOS = [
   {
     "id": "combo-fibra-streaming",
@@ -34,20 +32,21 @@ let COMBOS = [
     "name": "Combo Fibra Wi-Fi 6 + Roku 4K+",
     "badge": "Ahorro en Combo",
     "badgeType": "green",
-    "price": 68,
-    "oldPrice": 71,
+    "price": 81,
+    "oldPrice": 85,
     "featured": true,
     "images": [
       "assets/products/prod_router_wifi6.webp",
       "assets/products/prod_roku_4k.webp"
     ],
     "items": [
-      "Router Linksys AX2200 Gigabit Wi-Fi 6 + Mesh ($36)",
-      "Roku Streaming Stick 4K / 4K+ con Control por Voz ($35)",
-      "Ahorro real ($71 → $68) · Internet rápido y TV 4K sin lag"
+      "Router Linksys AX2200 Gigabit Wi-Fi 6 + Mesh ($43)",
+      "Roku Streaming Stick 4K / 4K+ con Control por Voz ($42)",
+      "Ahorro real ($85 → $81) · Internet Wi-Fi 6 estable y TV 4K sin lag"
     ],
     "inStock": true,
-    "priceVerification": "mayorista_confirmado"
+    "priceVerification": "mayorista_confirmado",
+    "internalSum": 85
   },
   {
     "id": "combo-alexa",
@@ -55,20 +54,21 @@ let COMBOS = [
     "name": "Combo Casa Smart Alexa",
     "badge": "Favorito Smart",
     "badgeType": "green",
-    "price": 54,
-    "oldPrice": 57,
+    "price": 58,
+    "oldPrice": 61,
     "featured": true,
     "images": [
       "assets/products/prod_echo_pop.webp",
       "assets/products/prod_bombillo_smart.webp"
     ],
     "items": [
-      "Amazon Echo Pop con asistente Alexa ($48)",
-      "Bombillo Inteligente Wi-Fi RGB ($9)",
-      "Ahorro real sobre precios individuales ($57 → $54)"
+      "Amazon Echo Pop con Alexa ($52)",
+      "Bombillo Inteligente Wi-Fi RGB (Alexa) ($9)",
+      "Ahorro real ($61 → $58) · Ahorro real sobre precios individuales"
     ],
     "inStock": true,
-    "priceVerification": "lista_publica_verificada"
+    "priceVerification": "lista_publica_verificada",
+    "internalSum": 61
   },
   {
     "id": "combo-casa",
@@ -76,20 +76,22 @@ let COMBOS = [
     "name": "Combo Casa Práctica 3 en 1",
     "badge": "Ahorro Real $31",
     "badgeType": "yellow",
-    "price": 31,
-    "oldPrice": 34,
+    "price": 39,
+    "oldPrice": 42,
     "featured": false,
     "images": [
       "assets/products/prod_bulb_cam.webp",
       "assets/products/prod_dispensador_agua.webp"
     ],
     "items": [
-      "Cámara Inalámbrica tipo Bombillo 360° ($18)",
-      "Dispensador Eléctrico de Agua ($7)",
-      "Bombillo Inteligente Wi-Fi RGB ($9) · Llevas $34 por $31"
+      "Cámara Inalámbrica tipo Bombillo 360° ($25)",
+      "Dispensador Eléctrico Recargable de Agua ($8)",
+      "Bombillo Inteligente Wi-Fi RGB (Alexa) ($9)",
+      "Ahorro real ($42 → $39) · Cámara 360° + Dispensador + Bombillo Smart"
     ],
     "inStock": true,
-    "priceVerification": "lista_publica_verificada"
+    "priceVerification": "lista_publica_verificada",
+    "internalSum": 42
   },
   {
     "id": "combo-apple",
@@ -97,20 +99,21 @@ let COMBOS = [
     "name": "Combo Carga Apple Original",
     "badge": "Original Apple",
     "badgeType": "orange",
-    "price": 35,
-    "oldPrice": 37,
+    "price": 46,
+    "oldPrice": 49,
     "featured": false,
     "images": [
       "assets/products/prod_apple_20w_solo.webp",
       "assets/products/prod_apple_cable_solo.webp"
     ],
     "items": [
-      "Cargador Apple 20W USB-C Original ($18)",
-      "Cable Apple USB-C a Lightning 1 m Original ($19)",
-      "Ahorro real ($37 → $35) · Protege la salud de tu batería"
+      "Cargador Apple 20W USB-C Original ($24)",
+      "Cable Apple USB-C a Lightning 1 m Original ($25)",
+      "Ahorro real ($49 → $46) · Protege la salud de tu batería con carga original"
     ],
     "inStock": true,
-    "priceVerification": "mayorista_confirmado"
+    "priceVerification": "mayorista_confirmado",
+    "internalSum": 49
   },
   {
     "id": "combo-apagon",
@@ -118,20 +121,21 @@ let COMBOS = [
     "name": "Combo Anti-Apagón Pro",
     "badge": "Más buscado",
     "badgeType": "green",
-    "price": 38,
-    "oldPrice": 40,
+    "price": 45,
+    "oldPrice": 48,
     "featured": false,
     "images": [
       "assets/products/prod_mini_ups.webp",
       "assets/products/prod_mini_fan.webp"
     ],
     "items": [
-      "Mini UPS fibra óptica (hasta 8 horas) ($29)",
-      "Mini Ventilador Turbo recargable ($11)",
-      "Internet activo y aire fresco sin luz ($40 → $38)"
+      "Mini UPS para Fibra Óptica (hasta 8 horas) ($36)",
+      "Mini Ventilador Turbo Recargable con Pantalla ($12)",
+      "Ahorro real ($48 → $45) · Internet activo y aire fresco sin luz"
     ],
     "inStock": true,
-    "priceVerification": "lista_publica_verificada"
+    "priceVerification": "lista_publica_verificada",
+    "internalSum": 48
   },
   {
     "id": "combo-moto",
@@ -139,20 +143,21 @@ let COMBOS = [
     "name": "Combo Moto Segura 2 en 1",
     "badge": "Favorito Motos",
     "badgeType": "orange",
-    "price": 18,
-    "oldPrice": 20,
+    "price": 19,
+    "oldPrice": 21,
     "featured": false,
     "images": [
       "assets/products/prod_soporte_moto.webp",
       "assets/products/prod_candado_alarma.webp"
     ],
     "items": [
-      "Soporte Antivibración 6 Garras para Moto ($8)",
-      "Candado de Alarma Sonora 110 dB ($12)",
-      "Protege tu celular y tu moto en un solo combo ($20 → $18)"
+      "Soporte Antivibración 6 Garras para Moto y Bicicleta ($9)",
+      "Candado de Alarma Sonora 110 dB (Moto y Portón) ($12)",
+      "Ahorro real ($21 → $19) · Protege tu celular y tu moto en un solo combo"
     ],
     "inStock": true,
-    "priceVerification": "lista_publica_verificada"
+    "priceVerification": "lista_publica_verificada",
+    "internalSum": 21
   },
   {
     "id": "combo-creador",
@@ -168,12 +173,13 @@ let COMBOS = [
       "assets/products/prod_microfono_inalambrico.webp"
     ],
     "items": [
-      "Aro de Luz LED 26 cm con Trípode ($16)",
-      "Micrófonos Inalámbricos Solapa Dual ($15)",
-      "Graba Reels, clases y ventas con luz y audio pro ($31 → $28)"
+      "Aro de Luz LED 26 cm con Trípode y Soporte ($16)",
+      "Micrófonos Inalámbricos Solapa Dual (2 Transmisores + Receptor) ($15)",
+      "Ahorro real ($31 → $28) · Graba Reels, clases y ventas con luz y audio pro"
     ],
     "inStock": true,
-    "priceVerification": "lista_publica_verificada"
+    "priceVerification": "lista_publica_verificada",
+    "internalSum": 31
   },
   {
     "id": "combo-setup-gamer-rgb",
@@ -181,7 +187,7 @@ let COMBOS = [
     "name": "Combo Setup Gamer RGB 3 en 1",
     "badge": "Nuevo · Gamer",
     "badgeType": "green",
-    "price": 45,
+    "price": 46,
     "oldPrice": 50,
     "featured": false,
     "images": [
@@ -189,15 +195,16 @@ let COMBOS = [
       "assets/products/prod_audifonos_gamer_rgb.webp"
     ],
     "items": [
-      "Combo Teclado y Mouse Gamer RGB ($15)",
-      "Audífonos Diadema Gamer RGB con Micrófono ($19)",
-      "Mousepad Gamer XL LED RGB 80×30 cm ($16) · Llevas $50 por $45"
+      "Combo Teclado + Mouse Gamer RGB Iluminado ($15)",
+      "Audífonos Diadema Gamer RGB con Micrófono (PS4 / PS5 / Xbox / PC) ($19)",
+      "Mousepad Gamer XL Antideslizante con Borde LED RGB (80 × 30 cm) ($16)",
+      "Ahorro real ($50 → $46) · Setup gamer RGB completo listo para jugar"
     ],
     "inStock": true,
-    "priceVerification": "lista_publica_verificada"
+    "priceVerification": "lista_publica_verificada",
+    "internalSum": 50
   }
 ];
-
 let PRODUCTS = [
   {
     "id": "prod-fire-tv",
@@ -205,55 +212,67 @@ let PRODUCTS = [
     "name": "Amazon Fire TV Stick 4K (3ra Generación)",
     "category": "tablets-tv",
     "categoryLabel": "Tablets y TV",
-    "price": 38,
+    "price": 43,
     "image": "assets/products/prod_fire_tv_4k.webp",
     "summary": "Convierte cualquier televisor en Smart TV 4K rápida con control remoto por voz Alexa.",
     "points": [
       "Compatible con Netflix, YouTube, Disney+, Prime y más",
       "Incluye control remoto por voz Alexa y conexión directa HDMI"
-    ]
+    ],
+    "inStock": true,
+    "priceVerification": "detal_1u_verificado_dic2026",
+    "marketPrice": 51
   },
   {
-    "id": "prod-roku-4k",
-    "sku": "MS-22",
-    "name": "Roku Streaming Stick 4K / 4K+ con Control por Voz",
+    "id": "prod-android-tv",
+    "sku": "MS-02",
+    "name": "Android TV Stick 4K Ultra HD",
     "category": "tablets-tv",
     "categoryLabel": "Tablets y TV",
-    "price": 35,
-    "image": "assets/products/prod_roku_4k.webp",
-    "summary": "Reproductor streaming 4K HDR ultrarrápido con control remoto por voz y botón de encendido para el televisor.",
+    "price": 38,
+    "image": "assets/products/prod_android_tv_stick.webp",
+    "summary": "Opción económica en resolución 4K con Google Play Store y control remoto incluido.",
     "points": [
-      "Compatible con Netflix, YouTube, Disney+, Max, Magis y más",
-      "Interfaz sencilla y fluida ideal para toda la familia"
-    ]
+      "Conexión Wi-Fi doble banda y puerto HDMI directo",
+      "Ideal para darle nueva vida a cualquier televisor"
+    ],
+    "inStock": true,
+    "priceVerification": "detal_1u_verificado_dic2026",
+    "marketPrice": 38
   },
   {
-    "id": "prod-control-ps4",
-    "sku": "MS-54",
-    "name": "Control Inalámbrico PS4 DualShock 4 (Negro)",
-    "category": "oficina-gamer",
-    "categoryLabel": "Oficina y Gamer",
-    "price": 15,
-    "image": "assets/products/prod_control_ps4.webp",
-    "summary": "Control inalámbrico para PlayStation 4 y PC con panel táctil, barra de luz LED, vibración doble y conector de audífonos de 3,5 mm.",
+    "id": "prod-tablet-alcatel",
+    "sku": "MS-03",
+    "name": "Tablet Alcatel Tab 7\" (32 GB · Android)",
+    "category": "tablets-tv",
+    "categoryLabel": "Tablets y TV",
+    "price": 57,
+    "image": "assets/products/prod_tablet_alcatel_7.webp",
+    "summary": "Tablet compacta con soporte trasero integrado, ideal para niños, tareas y videos.",
     "points": [
-      "Conexión Bluetooth estable para PS4, PC y teléfonos Android",
-      "Excelente relación calidad-precio para partidas locales de dos jugadores"
-    ]
+      "32 GB de almacenamiento, Wi-Fi y doble cámara",
+      "La opción más económica y confiable bajo $50"
+    ],
+    "inStock": true,
+    "priceVerification": "detal_1u_verificado_dic2026",
+    "marketPrice": 58
   },
   {
-    "id": "prod-philips-60w-gan",
-    "sku": "MS-61",
-    "name": "Cargador Philips 60W GaN Original + Cable USB-C 2 m",
-    "category": "luz-apagones",
-    "categoryLabel": "Luz y Apagones",
-    "price": 17,
-    "image": "assets/products/prod_philips_60w_gan.webp",
-    "summary": "Carga ultrarrápida de 60W con tecnología Nitruro de Galio (GaN) para laptops USB-C, tablets y celulares, con cable de 2 metros incluido.",
+    "id": "prod-tablet-kids",
+    "sku": "MS-04",
+    "name": "Tablet 7\" + Cover Protector (32 GB / 8 GB RAM)",
+    "category": "tablets-tv",
+    "categoryLabel": "Tablets y TV",
+    "price": 70,
+    "image": "assets/products/prod_tablet_kids.webp",
+    "summary": "Procesador Octa Core, Android, Wi-Fi, Bluetooth y estuche protector incluido.",
     "points": [
-      "1 puerto USB-C de 60W reales: sirve para laptops, MacBook Air, iPad y teléfonos",
-      "Incluye cable original USB-C a USB-C extra largo de 2 metros"
-    ]
+      "Lista para tareas escolares, YouTube Kids y juegos",
+      "Estuche resistente con soporte tipo atril incluido"
+    ],
+    "inStock": true,
+    "priceVerification": "detal_1u_verificado_dic2026",
+    "marketPrice": 75
   }
 ];
 
@@ -265,6 +284,71 @@ function rebuildAllItems() {
   ];
 }
 rebuildAllItems();
+
+const FX_CACHE_KEY = "mangostore_fx_v1";
+const FX_STATE = {
+  bcv: 948.97,
+  gapFactor: 1.17,
+  loaded: false
+};
+
+function getBcvUsd(divisaPrice) {
+  const n = Number(divisaPrice) || 0;
+  if (n <= 0) return 0;
+  return Math.ceil(n * FX_STATE.gapFactor);
+}
+
+function getBcvBs(divisaPrice) {
+  return Math.round(getBcvUsd(divisaPrice) * FX_STATE.bcv);
+}
+
+function formatBs(amount) {
+  return "Bs. " + Math.round(Number(amount) || 0).toLocaleString("es-VE");
+}
+
+function getActiveUnitPrice(divisaPrice) {
+  return state.paymentMethod === "bcv" ? getBcvUsd(divisaPrice) : Number(divisaPrice) || 0;
+}
+
+async function loadLiveFxRates() {
+  try {
+    const cached = JSON.parse(localStorage.getItem(FX_CACHE_KEY) || "null");
+    if (cached && cached.ts && Date.now() - cached.ts < 2 * 60 * 60 * 1000 && cached.bcv > 10 && cached.gapFactor >= 1.05) {
+      FX_STATE.bcv = cached.bcv;
+      FX_STATE.gapFactor = cached.gapFactor;
+      FX_STATE.loaded = true;
+      renderAll();
+      return;
+    }
+  } catch (_) {}
+  try {
+    const ctrl = new AbortController();
+    const t = setTimeout(() => ctrl.abort(), 5000);
+    const res = await fetch("https://ve.dolarapi.com/v1/dolares", { signal: ctrl.signal });
+    clearTimeout(t);
+    if (!res.ok) return;
+    const arr = await res.json();
+    if (!Array.isArray(arr)) return;
+    const ofi = arr.find((x) => x.fuente === "oficial");
+    const mkt = arr.find((x) => x.fuente === "paralelo");
+    const bcv = Number(ofi && ofi.promedio);
+    const refMkt = Number(mkt && mkt.promedio);
+    if (Number.isFinite(bcv) && bcv > 10) {
+      FX_STATE.bcv = bcv;
+      if (Number.isFinite(refMkt) && refMkt > bcv) {
+        const rawGap = refMkt / bcv;
+        const clamped = Math.min(1.65, Math.max(1.05, rawGap * 1.015));
+        FX_STATE.gapFactor = Number(clamped.toFixed(4));
+      }
+      FX_STATE.loaded = true;
+      try {
+        localStorage.setItem(FX_CACHE_KEY, JSON.stringify({ bcv: FX_STATE.bcv, gapFactor: FX_STATE.gapFactor, ts: Date.now() }));
+      } catch (_) {}
+      renderAll();
+      if (state.quickViewId) renderQuickViewBody(state.quickViewId);
+    }
+  } catch (_) {}
+}
 
 const CART_STORAGE_KEY = "mangostore_order_v2";
 
@@ -334,6 +418,7 @@ const state = {
   query: "",
   sort: "featured",
   cart: {},
+  paymentMethod: "divisas",
   delivery: "Delivery en Maracaibo",
   city: "",
   spotlightIndex: 0,
@@ -349,6 +434,7 @@ function restorePersistedState() {
     const saved = JSON.parse(localStorage.getItem(CART_STORAGE_KEY) || "null");
     if (!saved || typeof saved !== "object") return;
     if (saved.cart && typeof saved.cart === "object") state.cart = saved.cart;
+    if (saved.paymentMethod === "divisas" || saved.paymentMethod === "bcv") state.paymentMethod = saved.paymentMethod;
     if (typeof saved.delivery === "string") state.delivery = saved.delivery;
     if (typeof saved.city === "string") state.city = saved.city;
   } catch (_) {}
@@ -358,7 +444,7 @@ function persistState() {
   try {
     localStorage.setItem(
       CART_STORAGE_KEY,
-      JSON.stringify({ cart: state.cart, delivery: state.delivery, city: state.city })
+      JSON.stringify({ cart: state.cart, paymentMethod: state.paymentMethod, delivery: state.delivery, city: state.city })
     );
   } catch (_) {}
 }
@@ -380,6 +466,10 @@ async function loadExternalCatalog() {
     }
     if (Array.isArray(data.heroSpotlight) && data.heroSpotlight.length > 0) {
       HERO_SPOTLIGHT = data.heroSpotlight;
+    }
+    if (data.pricingPolicy && !FX_STATE.loaded) {
+      if (Number(data.pricingPolicy.fallbackBcvRate) > 10) FX_STATE.bcv = Number(data.pricingPolicy.fallbackBcvRate);
+      if (Number(data.pricingPolicy.fallbackGapFactor) >= 1.05) FX_STATE.gapFactor = Number(data.pricingPolicy.fallbackGapFactor);
     }
     rebuildAllItems();
     renderAll();
@@ -410,8 +500,11 @@ function getCartEntries() {
 function getCartTotals() {
   const entries = getCartEntries();
   const count = entries.reduce((sum, item) => sum + item.qty, 0);
-  const subtotal = entries.reduce((sum, item) => sum + item.price * item.qty, 0);
-  return { entries, count, subtotal };
+  const subtotalDivisas = entries.reduce((sum, item) => sum + item.price * item.qty, 0);
+  const subtotalBcv = entries.reduce((sum, item) => sum + getBcvUsd(item.price) * item.qty, 0);
+  const subtotal = state.paymentMethod === "bcv" ? subtotalBcv : subtotalDivisas;
+  const subtotalBs = Math.round(subtotalBcv * FX_STATE.bcv);
+  return { entries, count, subtotal, subtotalDivisas, subtotalBcv, subtotalBs };
 }
 
 function bumpCartButton() {
@@ -457,22 +550,31 @@ function addToCart(id, delta = 1, notify = true) {
 }
 
 function buildWhatsAppUrl(entries, subtotal) {
+  const isBcv = state.paymentMethod === "bcv";
   const lines = [
     "Hola MangoStore, vengo del Catálogo Web (mangostore.net) y quiero consultar/pedir:"
   ];
   if (entries.length > 0) {
     lines.push("");
     entries.forEach((item) => {
-      lines.push(`• ${item.qty}x [${item.sku}] ${item.name} ($${item.price * item.qty})`);
+      const unit = isBcv ? getBcvUsd(item.price) : item.price;
+      lines.push(`• ${item.qty}x [${item.sku}] ${item.name} ($${unit * item.qty}${isBcv ? " BCV" : " divisas"})`);
     });
     lines.push("");
-    lines.push(`Total estimado: $${subtotal}`);
+    if (isBcv) {
+      const totalBs = Math.round(subtotal * FX_STATE.bcv);
+      lines.push(`Método de pago: Bolívares — Pago Móvil / Transferencia (Tasa BCV)`);
+      lines.push(`Total BCV estimado: $${subtotal} (${formatBs(totalBs)})`);
+    } else {
+      lines.push(`Método de pago: Oferta en Divisas (Efectivo USD o Binance)`);
+      lines.push(`Total Oferta en Divisas: $${subtotal}`);
+    }
     lines.push(`Modalidad: ${state.delivery}`);
     if (state.city.trim()) {
       lines.push(`Ciudad / Zona: ${state.city.trim()}`);
     }
     lines.push("");
-    lines.push("¿Me confirman disponibilidad y métodos de pago (divisas o bolívares)?");
+    lines.push("¿Me confirman disponibilidad para concretar el pago?");
   } else {
     lines.push("Quisiera información de los productos y combos disponibles.");
   }
@@ -482,7 +584,8 @@ function buildWhatsAppUrl(entries, subtotal) {
 function quickWhatsAppItem(itemId) {
   const item = getItemById(itemId);
   if (!item) return;
-  const url = buildWhatsAppUrl([{ ...item, qty: 1 }], item.price);
+  const unit = getActiveUnitPrice(item.price);
+  const url = buildWhatsAppUrl([{ ...item, qty: 1 }], unit);
   window.open(url, "_blank", "noopener,noreferrer");
 }
 
@@ -533,9 +636,10 @@ function renderHeroShowcase() {
       <div class="stage-card__meta">
         <span class="stage-card__cat">${current.sku ? `${current.sku} · ` : ""}${current.categoryLabel}</span>
         <h3 class="stage-card__name" data-action="quick-view" data-id="${current.id}">${current.label}</h3>
-        <div class="stage-card__prices">
+        <div class="stage-card__prices" style="flex-direction:column;align-items:flex-start;gap:2px">
+          <span class="price-divisa-tag">Oferta en Divisas</span>
           <span class="stage-card__price">$${current.price}</span>
-          <span style="font-size:0.78rem;font-weight:700;color:var(--ms-ink-muted)">Precio único</span>
+          <span class="price-bcv-line">Pago Móvil BCV: <strong>$${getBcvUsd(current.price)}</strong></span>
         </div>
         <div class="stage-card__actions">
           ${actionBtn}
@@ -643,9 +747,13 @@ function renderCombos() {
           </ul>
         </div>
         <div class="combo-card__footer">
-          <div class="price-row">
-            <span class="price-current">$${combo.price}</span>
-            <span class="price-old">Por separado $${sepTotal}</span>
+          <div class="price-row" style="flex-direction:column;align-items:flex-start;gap:2px">
+            <span class="price-divisa-tag">Oferta en Divisas</span>
+            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap">
+              <span class="price-current">$${combo.price}</span>
+              <span class="price-old">Por separado $${sepTotal}</span>
+            </div>
+            <span class="price-bcv-line">Pago Móvil BCV: <strong>$${getBcvUsd(combo.price)}</strong></span>
           </div>
           <div class="combo-card__actions">
             ${actionControl}
@@ -734,8 +842,9 @@ function renderProducts() {
             </ul>
             <div class="product-card__footer">
               <div class="product-card__price-wrap">
-                <span style="font-size:0.72rem;font-weight:600;color:var(--ms-ink-muted);display:block">Precio único</span>
+                <span class="price-divisa-tag">Oferta en Divisas</span>
                 <span class="product-card__price">$${p.price}</span>
+                <span class="price-bcv-line">Pago Móvil BCV: <strong>$${getBcvUsd(p.price)}</strong></span>
               </div>
               ${control}
             </div>
@@ -777,8 +886,11 @@ function renderQuickViewBody(productId) {
       </ul>
       <div class="qv-price-box">
         <div>
-          <span style="font-size:0.76rem;font-weight:700;color:var(--ms-ink-muted);display:block">Precio único directo</span>
-          <span class="qv-price-main">$${p.price}</span>
+          <span class="price-divisa-tag">Oferta en Divisas · Efectivo USD o Binance</span>
+          <span class="qv-price-main" style="display:block">$${p.price}</span>
+        </div>
+        <div class="qv-price-bcv">
+          Pago Móvil / Transferencia (Tasa BCV): <strong>$${getBcvUsd(p.price)}</strong> · <strong>${formatBs(getBcvBs(p.price))}</strong>
         </div>
       </div>
       <div class="qv-actions">
@@ -811,14 +923,15 @@ function closeQuickView() {
 }
 
 function renderCartUI() {
-  const { entries, count, subtotal } = getCartTotals();
+  const { entries, count, subtotal, subtotalDivisas, subtotalBcv, subtotalBs } = getCartTotals();
+  const isBcv = state.paymentMethod === "bcv";
 
   document.getElementById("headerCartCount").textContent = String(count);
 
   const floatingBar = document.getElementById("floatingBar");
   document.getElementById("floatingCount").textContent =
     count === 1 ? "1 artículo en tu pedido" : `${count} artículos en tu pedido`;
-  document.getElementById("floatingTotal").textContent = `$${subtotal}`;
+  document.getElementById("floatingTotal").textContent = isBcv ? `$${subtotal} BCV` : `$${subtotal}`;
   floatingBar.classList.toggle("is-visible", count > 0);
 
   const meter = document.getElementById("comboMeter");
@@ -848,7 +961,7 @@ function renderCartUI() {
       <div class="cart-item">
         <div class="cart-item__info">
           <p class="cart-item__name">[${item.sku}] ${item.name}</p>
-          <span class="cart-item__price">$${item.price} c/u · Subtotal: $${item.price * item.qty}</span>
+          <span class="cart-item__price">$${isBcv ? getBcvUsd(item.price) : item.price} c/u · Subtotal: $${(isBcv ? getBcvUsd(item.price) : item.price) * item.qty}${isBcv ? " BCV" : " divisas"}</span>
         </div>
         <div class="qty-stepper">
           <button type="button" data-action="dec" data-id="${item.id}" aria-label="Restar">−</button>
@@ -861,12 +974,29 @@ function renderCartUI() {
       .join("");
   }
 
-  document.getElementById("drawerSubtotal").textContent = `$${subtotal}`;
+  const totalLbl = document.getElementById("drawerTotalLabel");
+  if (totalLbl) totalLbl.textContent = isBcv ? "Total Pago Móvil (BCV)" : "Total Oferta en Divisas";
+  const payNote = document.getElementById("paymentMethodNote");
+  if (payNote) {
+    payNote.textContent = isBcv
+      ? `Equivalente estimado a tasa oficial BCV vigente (Bs. ${FX_STATE.bcv.toFixed(2)}).`
+      : "Precio Oferta en Divisas: Efectivo USD o Binance.";
+  }
+  document.getElementById("drawerSubtotal").textContent = isBcv ? `$${subtotalBcv} BCV` : `$${subtotalDivisas}`;
+  const bsEl = document.getElementById("drawerSubtotalBs");
+  if (bsEl) {
+    if (isBcv && entries.length > 0) {
+      bsEl.textContent = `Aprox. ${formatBs(subtotalBs)}`;
+      bsEl.hidden = false;
+    } else {
+      bsEl.hidden = true;
+    }
+  }
   const waBtn = document.getElementById("drawerWhatsAppBtn");
   waBtn.href = buildWhatsAppUrl(entries, subtotal);
   waBtn.textContent =
     entries.length > 0
-      ? `Enviar pedido ($${subtotal}) por WhatsApp`
+      ? (isBcv ? `Enviar pedido ($${subtotalBcv} BCV) por WhatsApp` : `Enviar pedido ($${subtotalDivisas} divisas) por WhatsApp`)
       : "Consultar disponibilidad por WhatsApp";
 }
 
@@ -1083,8 +1213,15 @@ document.addEventListener("DOMContentLoaded", () => {
     if (pill) pill.classList.toggle("is-selected", radio.checked);
   });
 
+  document.querySelectorAll('input[name="paymentMethod"]').forEach((radio) => {
+    radio.checked = radio.value === state.paymentMethod;
+    const pill = radio.closest(".radio-pill");
+    if (pill) pill.classList.toggle("is-selected", radio.checked);
+  });
+
   loadExternalCatalog().then((loaded) => {
     if (!loaded) renderAll();
+    loadLiveFxRates();
   });
   startSpotlightRotation();
   initScrollReveal();
@@ -1254,10 +1391,21 @@ document.addEventListener("DOMContentLoaded", () => {
     renderProducts();
   });
 
+  document.querySelectorAll('input[name="paymentMethod"]').forEach((radio) => {
+    radio.addEventListener("change", (e) => {
+      state.paymentMethod = e.target.value === "bcv" ? "bcv" : "divisas";
+      document.querySelectorAll('.payment-box .radio-pill').forEach((pill) => {
+        pill.classList.toggle("is-selected", pill.querySelector("input").checked);
+      });
+      persistState();
+      renderCartUI();
+    });
+  });
+
   document.querySelectorAll('input[name="delivery"]').forEach((radio) => {
     radio.addEventListener("change", (e) => {
       state.delivery = e.target.value;
-      document.querySelectorAll(".radio-pill").forEach((pill) => {
+      document.querySelectorAll('.delivery-box .radio-pill').forEach((pill) => {
         pill.classList.toggle("is-selected", pill.querySelector("input").checked);
       });
       persistState();
