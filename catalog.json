@@ -242,7 +242,7 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 38
+      "marketPrice": 45
     },
     {
       "id": "prod-tablet-alcatel",
@@ -327,7 +327,7 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 75
+      "marketPrice": 95
     },
     {
       "id": "prod-bombillo-smart",
@@ -361,7 +361,7 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 24
+      "marketPrice": 30
     },
     {
       "id": "prod-redmi-buds",
@@ -497,7 +497,7 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 23
+      "marketPrice": 29
     },
     {
       "id": "prod-gamestick",
@@ -752,7 +752,7 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 25
+      "marketPrice": 30
     },
     {
       "id": "prod-apple-35w-dual",
@@ -1007,7 +1007,7 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 26
+      "marketPrice": 32
     },
     {
       "id": "prod-mouse-inalambrico",
