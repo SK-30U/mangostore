@@ -835,6 +835,11 @@ function renderProducts() {
             <button type="button" class="product-card__qv" data-action="quick-view" data-id="${p.id}">Vista rápida</button>
           </div>
           <div class="product-card__body">
+            ${p.dispatchTier === "verified_mcbo"
+              ? '<span class="dispatch-pill dispatch-pill--mcbo">✓ Entrega hoy · Maracaibo</span>'
+              : (p.dispatchTier === "on_request"
+                  ? '<span class="dispatch-pill dispatch-pill--ask">Consultar disponibilidad</span>'
+                  : "")}
             <h3 class="product-card__title" data-action="quick-view" data-id="${p.id}">${p.name}</h3>
             <p class="product-card__summary">${p.summary}</p>
             <ul class="product-card__points">
@@ -878,6 +883,11 @@ function renderQuickViewBody(productId) {
     <div class="qv-info">
       <div class="qv-meta-row">
         <span class="badge badge--orange">${p.sku} · ${p.categoryLabel}</span>
+        ${p.dispatchTier === "verified_mcbo"
+          ? '<span class="dispatch-pill dispatch-pill--mcbo" style="margin:0">✓ Entrega hoy · Maracaibo</span>'
+          : (p.dispatchTier === "on_request"
+              ? '<span class="dispatch-pill dispatch-pill--ask" style="margin:0">Consultar disponibilidad</span>'
+              : "")}
       </div>
       <h2 id="qvTitle" class="qv-title">${p.name}</h2>
       <p class="qv-summary">${p.summary}</p>

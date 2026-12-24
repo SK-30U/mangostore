@@ -2731,3 +2731,24 @@ a {
   text-align: right;
   margin: -4px 0 10px;
 }
+
+/* === Dispatch priority pills (v1.7.1: 32 verified 911 first, 26 on-request at end) === */
+.dispatch-pill {
+  display: inline-block;
+  font-size: 0.66rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  margin-bottom: 6px;
+  letter-spacing: 0.02em;
+}
+.dispatch-pill--mcbo {
+  background: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #6ee7b7;
+}
+.dispatch-pill--ask {
+  background: #fffbeb;
+  color: #92400e;
+  border: 1px solid #fcd34d;
+}

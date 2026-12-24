@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.7.0",
+  "schemaVersion": "1.7.1",
   "generatedAt": "2026-12-24T14:46:04Z",
   "catalogUrl": "https://mangostore.net/",
   "whatsappNumber": "584146470072",
@@ -225,7 +225,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 51
+      "marketPrice": 51,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-android-tv",
@@ -242,7 +244,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 45
+      "marketPrice": 45,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-tablet-alcatel",
@@ -259,7 +263,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 58
+      "marketPrice": 58,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-tablet-kids",
@@ -276,7 +282,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 75
+      "marketPrice": 75,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-tablet-10",
@@ -293,7 +301,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 130
+      "marketPrice": 130,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-echo-pop",
@@ -310,7 +320,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 62
+      "marketPrice": 62,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-echo-dot-5",
@@ -327,24 +339,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 95
-    },
-    {
-      "id": "prod-bombillo-smart",
-      "sku": "MS-08",
-      "name": "Bombillo Inteligente Wi-Fi RGB (Alexa)",
-      "category": "alexa-smart",
-      "categoryLabel": "Alexa y Smart",
-      "price": 9,
-      "image": "assets/products/prod_bombillo_smart.webp",
-      "summary": "Enciende, apaga y cambia colores desde el teléfono o con tu voz usando Alexa.",
-      "points": [
-        "Luz blanca cálida, fría y 16 millones de colores",
-        "Se conecta directo al Wi-Fi sin concentradores extra"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 13
+      "marketPrice": 95,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-cam",
@@ -361,75 +358,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 30
-    },
-    {
-      "id": "prod-redmi-buds",
-      "sku": "MS-10",
-      "name": "Audífonos Inalámbricos Bluetooth (Estuche Carga)",
-      "category": "audio-relojes",
-      "categoryLabel": "Audio y Relojes",
-      "price": 11,
-      "image": "assets/products/prod_redmi_buds.webp",
-      "summary": "Ligeros, cómodos y con estuche de carga portátil para música y llamadas claras.",
-      "points": [
-        "Precio agresivo de lanzamiento para música y llamadas",
-        "Emparejamiento rápido con Android y iPhone"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 18
-    },
-    {
-      "id": "prod-smartwatch",
-      "sku": "MS-11",
-      "name": "Reloj Inteligente Ultra (Llamadas y WhatsApp)",
-      "category": "audio-relojes",
-      "categoryLabel": "Audio y Relojes",
-      "price": 18,
-      "image": "assets/products/prod_smartwatch.webp",
-      "summary": "Pantalla grande brillante con recepción de llamadas, notificaciones y modos deportivos.",
-      "points": [
-        "Lee mensajes de WhatsApp y contesta desde la muñeca",
-        "Correa de silicona intercambiable y carga magnética"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 28
-    },
-    {
-      "id": "prod-corneta-bt",
-      "sku": "MS-12",
-      "name": "Corneta Portátil Bluetooth Resistente al Agua",
-      "category": "audio-relojes",
-      "categoryLabel": "Audio y Relojes",
-      "price": 16,
-      "image": "assets/products/prod_corneta_bt.webp",
-      "summary": "Sonido potente en tamaño compacto con cordón para llevar a casa, playa o piscina.",
-      "points": [
-        "Resistente a salpicaduras y batería de larga duración",
-        "Conexión Bluetooth estable y puerto de carga USB-C"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 22
-    },
-    {
-      "id": "prod-mic-solapa",
-      "sku": "MS-21",
-      "name": "Micrófonos Inalámbricos Solapa Dual (2 Transmisores + Receptor)",
-      "category": "audio-relojes",
-      "categoryLabel": "Audio y Relojes",
-      "price": 15,
-      "image": "assets/products/prod_microfono_inalambrico.webp",
-      "summary": "Par de micrófonos inalámbricos para grabar Reels, TikTok, clases y entrevistas con audio limpio.",
-      "points": [
-        "Incluye 2 micrófonos inalámbricos y receptor directo sin aplicaciones",
-        "Cancelación de ruido para Reels, clases y ventas (disponible USB-C / iPhone)"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 22
+      "marketPrice": 30,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-ups",
@@ -446,41 +377,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 42
-    },
-    {
-      "id": "prod-powerbank",
-      "sku": "MS-14",
-      "name": "Batería Portátil (Power Bank) 20.000 mAh",
-      "category": "luz-apagones",
-      "categoryLabel": "Luz y Apagones",
-      "price": 25,
-      "image": "assets/products/prod_powerbank.webp",
-      "summary": "Hasta 4 cargas completas para tu celular con pantalla digital de porcentaje exacto.",
-      "points": [
-        "Carga rápida por puerto USB-C para dos equipos a la vez",
-        "Imprescindible para cortes eléctricos y viajes"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 38
-    },
-    {
-      "id": "prod-fan",
-      "sku": "MS-15",
-      "name": "Mini Ventilador Turbo Recargable con Pantalla",
-      "category": "luz-apagones",
-      "categoryLabel": "Luz y Apagones",
-      "price": 12,
-      "image": "assets/products/prod_mini_fan.webp",
-      "summary": "Flujo de aire concentrado con pantalla digital de batería para cartera o escritorio.",
-      "points": [
-        "Sopla mucho más fuerte que los ventiladores básicos",
-        "Recargable por cable USB-C, ligero y silencioso"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 16
+      "marketPrice": 42,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-cargador-apple",
@@ -497,7 +396,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 29
+      "marketPrice": 29,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-gamestick",
@@ -514,58 +415,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 36
-    },
-    {
-      "id": "prod-astro",
-      "sku": "MS-18",
-      "name": "Proyector Astronauta de Galaxia",
-      "category": "gadgets-regalos",
-      "categoryLabel": "Gadgets y Regalos",
-      "price": 17,
-      "image": "assets/products/prod_astronauta.webp",
-      "summary": "Proyecta nebulosas y estrellas en el techo con cabeza magnética orientable.",
-      "points": [
-        "Incluye control remoto y temporizador de apagado",
-        "Regalo favorito para niños, jóvenes y habitaciones"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 22
-    },
-    {
-      "id": "prod-g63",
-      "sku": "MS-19",
-      "name": "Lámpara Corneta Inteligente G63",
-      "category": "gadgets-regalos",
-      "categoryLabel": "Gadgets y Regalos",
-      "price": 17,
-      "image": "assets/products/prod_lampara_g63.webp",
-      "summary": "Luz ambiental suave, corneta Bluetooth y base de carga inalámbrica en un equipo.",
-      "points": [
-        "Elimina el enredo de cables en tu mesa de noche",
-        "Colores regulables y sonido claro para tu cuarto"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 22
-    },
-    {
-      "id": "prod-agua",
-      "sku": "MS-20",
-      "name": "Dispensador Eléctrico Recargable de Agua",
-      "category": "gadgets-regalos",
-      "categoryLabel": "Gadgets y Regalos",
-      "price": 8,
-      "image": "assets/products/prod_dispensador_agua.webp",
-      "summary": "Sirve agua del botellón con un toque sin levantar peso en la cocina.",
-      "points": [
-        "Compatible con botellones estándar de 20 litros",
-        "Batería recargable y tubo de acero inoxidable"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 11
+      "marketPrice": 36,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-roku-4k",
@@ -582,7 +434,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 52
+      "marketPrice": 52,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-fire-tv-max",
@@ -599,7 +453,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 72
+      "marketPrice": 72,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-router-wifi6",
@@ -616,41 +472,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 48
-    },
-    {
-      "id": "prod-camara-ext-wifi",
-      "sku": "MS-25",
-      "name": "Cámara de Seguridad Wi-Fi Exterior Giratoria Full HD",
-      "category": "alexa-smart",
-      "categoryLabel": "Alexa y Smart",
-      "price": 29,
-      "image": "assets/products/prod_camara_ext_wifi.webp",
-      "summary": "Vigila tu frente, garaje o negocio desde el celular con giro 360°, resistencia a lluvia y visión nocturna a color.",
-      "points": [
-        "Alertas de movimiento en vivo y audio bidireccional desde la app",
-        "Doble antena externa para mejor alcance Wi-Fi en exteriores"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 42
-    },
-    {
-      "id": "prod-cinta-led-rgb",
-      "sku": "MS-26",
-      "name": "Cinta de Luces LED RGB 5 Metros (Control y App)",
-      "category": "alexa-smart",
-      "categoryLabel": "Alexa y Smart",
-      "price": 11,
-      "image": "assets/products/prod_cinta_led_rgb.webp",
-      "summary": "Transforma habitaciones, televisores o escritorios gamer con millones de colores y modos rítmicos.",
-      "points": [
-        "Rollo autoadhesivo de 5 metros con fuente de poder y control",
-        "Instalación en 5 minutos sin herramientas"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 16
+      "marketPrice": 48,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-enchufe-smart",
@@ -667,75 +491,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 22
-    },
-    {
-      "id": "prod-audifonos-p9max",
-      "sku": "MS-28",
-      "name": "Audífonos de Diadema P9 Max Bluetooth",
-      "category": "audio-relojes",
-      "categoryLabel": "Audio y Relojes",
-      "price": 14,
-      "image": "assets/products/prod_audifonos_p9max.webp",
-      "summary": "Diseño moderno de diadema acolchada con bajos potentes, micrófono para llamadas y ranura MicroSD.",
-      "points": [
-        "Comodidad para estudio, gimnasio, oficina o viajes",
-        "Conexión Bluetooth estable, ranura MicroSD y audio inalámbrico"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 20
-    },
-    {
-      "id": "prod-karaoke-dual",
-      "sku": "MS-29",
-      "name": "Kit Micrófonos Inalámbricos Karaoke Dual",
-      "category": "audio-relojes",
-      "categoryLabel": "Audio y Relojes",
-      "price": 18,
-      "image": "assets/products/prod_karaoke_dual.webp",
-      "summary": "Dos micrófonos inalámbricos recargables con mini receptor directo para tu corneta: arma el karaoke sin cables.",
-      "points": [
-        "Cero enredos: enchufa el receptor y canta en segundos",
-        "Éxito en fiestas familiares, reuniones y animación"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 26
-    },
-    {
-      "id": "prod-audifonos-openear",
-      "sku": "MS-30",
-      "name": "Audífonos Deportivos Bluetooth Open-Ear",
-      "category": "audio-relojes",
-      "categoryLabel": "Audio y Relojes",
-      "price": 15,
-      "image": "assets/products/prod_audifonos_openear.webp",
-      "summary": "Sujeción ergonómica anti-caídas resistentes al sudor con estuche de carga portátil para correr o entrenar.",
-      "points": [
-        "No se caen al correr ni te aíslan del tráfico en la calle",
-        "Bluetooth 5.3 estable con manos libres integrado"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 22
-    },
-    {
-      "id": "prod-aro-luz-26cm",
-      "sku": "MS-31",
-      "name": "Aro de Luz LED 26 cm con Trípode y Soporte",
-      "category": "audio-relojes",
-      "categoryLabel": "Audio y Relojes",
-      "price": 16,
-      "image": "assets/products/prod_aro_luz_26cm.webp",
-      "summary": "Iluminación profesional regulable en 3 tonos (cálida, neutra y fría) para Reels, videollamadas y maquillaje.",
-      "points": [
-        "Incluye soporte flexible central para cualquier teléfono",
-        "Alimentación USB compatible con cargador o Power Bank"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 23
+      "marketPrice": 22,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-cable-apple",
@@ -752,7 +510,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 30
+      "marketPrice": 30,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-apple-35w-dual",
@@ -769,75 +529,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 55
-    },
-    {
-      "id": "prod-powerbank-magsafe",
-      "sku": "MS-34",
-      "name": "Power Bank Magnética MagSafe 10.000 mAh",
-      "category": "luz-apagones",
-      "categoryLabel": "Luz y Apagones",
-      "price": 23,
-      "image": "assets/products/prod_powerbank_magsafe.webp",
-      "summary": "Se adhiere imantada a la espalda de tu iPhone para recargar sin cables mientras caminas o trabajas.",
-      "points": [
-        "Carga inalámbrica magnética + puerto USB-C carga rápida",
-        "Compacta y liviana para el bolsillo o cartera"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 32
-    },
-    {
-      "id": "prod-lampara-emergencia",
-      "sku": "MS-35",
-      "name": "Lámpara LED de Emergencia 30W Recargable USB-C",
-      "category": "luz-apagones",
-      "categoryLabel": "Luz y Apagones",
-      "price": 11,
-      "image": "assets/products/prod_lampara_emergencia_30w.webp",
-      "summary": "Ilumina habitaciones completas cuando se va la luz con gancho colgante y carga directa USB-C.",
-      "points": [
-        "Batería recargable de larga duración y múltiples niveles de brillo",
-        "Ideal para apagones, pasillos, cocina y acampar"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 16
-    },
-    {
-      "id": "prod-reflector-solar",
-      "sku": "MS-36",
-      "name": "Reflector Solar Exterior LED con Sensor de Movimiento",
-      "category": "luz-apagones",
-      "categoryLabel": "Luz y Apagones",
-      "price": 15,
-      "image": "assets/products/prod_reflector_solar.webp",
-      "summary": "Se carga todo el día con el sol de Maracaibo y enciende automático al detectar movimiento, incluso sin luz.",
-      "points": [
-        "Cero cables eléctricos y resistente a sol y lluvia",
-        "Seguridad automática para frentes, patios y garajes"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 22
-    },
-    {
-      "id": "prod-regleta-usb",
-      "sku": "MS-37",
-      "name": "Regleta Protectora de Voltaje 6 Tomas + 4 USB",
-      "category": "luz-apagones",
-      "categoryLabel": "Luz y Apagones",
-      "price": 14,
-      "image": "assets/products/prod_regleta_usb.webp",
-      "summary": "Conecta hasta 10 equipos a la vez (6 tomas + 3 USB-A + 1 USB-C) con protección contra picos y bajones.",
-      "points": [
-        "Interruptor de seguridad contra sobrecargas",
-        "Ahorra cargadores cargando celulares directo en sus puertos USB"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 19
+      "marketPrice": 55,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-inversor-200w",
@@ -854,126 +548,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 38
-    },
-    {
-      "id": "prod-aspiradora-portatil",
-      "sku": "MS-39",
-      "name": "Aspiradora Inalámbrica Portátil 2 en 1 (Carro y Casa)",
-      "category": "carros-motos",
-      "categoryLabel": "Carros y Motos",
-      "price": 16,
-      "image": "assets/products/prod_aspiradora_portatil.webp",
-      "summary": "Limpia asientos del carro, alfombras, escritorios y rincones sin cables con boquillas intercambiables y filtro lavable.",
-      "points": [
-        "Compacta para guardar en la guantera y recargable por USB",
-        "Incluye boquilla fina y cepillo para polvo y migas"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 24
-    },
-    {
-      "id": "prod-hidrojet-portatil",
-      "sku": "MS-40",
-      "name": "Hidrojet Portátil Inalámbrico Recargable (Con Espumero)",
-      "category": "carros-motos",
-      "categoryLabel": "Carros y Motos",
-      "price": 39,
-      "image": "assets/products/prod_hidrojet_portatil.webp",
-      "summary": "Lava tu carro, moto, patio o aire acondicionado sacando agua de un simple tobo — sin electricidad ni autolavados caros.",
-      "points": [
-        "Incluye batería recargable, manguera con filtro y botella espumera",
-        "Se paga solo en 2 lavadas de carro en Maracaibo"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 44
-    },
-    {
-      "id": "prod-transmisor-fm",
-      "sku": "MS-41",
-      "name": "Transmisor FM Bluetooth para Carro + Carga Rápida",
-      "category": "carros-motos",
-      "categoryLabel": "Carros y Motos",
-      "price": 9,
-      "image": "assets/products/prod_transmisor_fm.webp",
-      "summary": "Pon Spotify y llamadas manos libres por Bluetooth en cualquier radio de carro mientras cargas dos teléfonos.",
-      "points": [
-        "Pantalla LED de frecuencia + puerto USB-A y USB-C carga rápida",
-        "Se conecta directo al encendedor en 10 segundos"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 14
-    },
-    {
-      "id": "prod-soporte-moto",
-      "sku": "MS-42",
-      "name": "Soporte Antivibración 6 Garras para Moto y Bicicleta",
-      "category": "carros-motos",
-      "categoryLabel": "Carros y Motos",
-      "price": 9,
-      "image": "assets/products/prod_soporte_moto.webp",
-      "summary": "Agarre mecánico de 6 garras con gomas protectoras que asegura tu teléfono en huecos, lluvia y deliveries.",
-      "points": [
-        "Ajuste universal para cualquier tamaño de celular",
-        "Ideal para motorizados, delivery y ciclistas"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 12
-    },
-    {
-      "id": "prod-intercom-moto",
-      "sku": "MS-43",
-      "name": "Intercomunicador Bluetooth para Casco de Moto",
-      "category": "carros-motos",
-      "categoryLabel": "Carros y Motos",
-      "price": 29,
-      "image": "assets/products/prod_intercom_moto.webp",
-      "summary": "Escucha música, GPS y responde llamadas sin soltar el manubrio ni quitarte el casco, con reducción de viento.",
-      "points": [
-        "Instalación sencilla con parlantes delgados dentro del casco",
-        "Batería de larga duración resistente a salpicaduras"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 34
-    },
-    {
-      "id": "prod-candado-alarma",
-      "sku": "MS-44",
-      "name": "Candado de Alarma Sonora 110 dB (Moto y Portón)",
-      "category": "carros-motos",
-      "categoryLabel": "Carros y Motos",
-      "price": 12,
-      "image": "assets/products/prod_candado_alarma.webp",
-      "summary": "Acero endurecido con sensor de vibración: dispara una sirena ensordecedora de 110 dB al primer intento de robo.",
-      "points": [
-        "Funciona en modo normal o modo alarma activa con doble llave",
-        "Perfecto para motos, bicicletas, santamarías y rejas"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 17
-    },
-    {
-      "id": "prod-combo-gamer-rgb",
-      "sku": "MS-45",
-      "name": "Combo Teclado + Mouse Gamer RGB Iluminado",
-      "category": "oficina-gamer",
-      "categoryLabel": "Oficina y Gamer",
-      "price": 15,
-      "image": "assets/products/prod_combo_gamer_rgb.webp",
-      "summary": "Renueva tu escritorio con teclado retroiluminado arcoíris y mouse óptico gamer listos para conectar por USB.",
-      "points": [
-        "Compatible con PC, laptops y consolas sin instalar programas",
-        "Diseño ergonómico ideal para jugar, estudiar o trabajar de noche"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 24
+      "marketPrice": 38,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-ssd-480gb",
@@ -990,7 +567,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 98
+      "marketPrice": 98,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-microsd-128gb",
@@ -1007,58 +586,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 32
-    },
-    {
-      "id": "prod-mouse-inalambrico",
-      "sku": "MS-48",
-      "name": "Mouse Inalámbrico Ergonómico Recargable Silencioso",
-      "category": "oficina-gamer",
-      "categoryLabel": "Oficina y Gamer",
-      "price": 8,
-      "image": "assets/products/prod_mouse_inalambrico.webp",
-      "summary": "Olvídate de comprar pilas: diseño delgado con clic silencioso, batería recargable y mini receptor USB.",
-      "points": [
-        "Ideal para oficina, universidad, viajes y teletrabajo",
-        "Se carga rápido y funciona en Windows, Mac y tablets"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 14
-    },
-    {
-      "id": "prod-kit-limpiador-7en1",
-      "sku": "MS-49",
-      "name": "Kit Limpiador 7 en 1 para Teclado, Audífonos y Pantalla",
-      "category": "oficina-gamer",
-      "categoryLabel": "Oficina y Gamer",
-      "price": 7,
-      "image": "assets/products/prod_kit_limpiador_7en1.webp",
-      "summary": "Estuche compacto con cepillo retráctil, lápiz limpiador para audífonos, spray, microfibra y extractor de teclas.",
-      "points": [
-        "Precio imán de $6 ideal para completar tu pedido o regalar",
-        "Deja como nuevos celulares, AirPods, laptops y teclados"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 9
-    },
-    {
-      "id": "prod-selfie-tripode",
-      "sku": "MS-50",
-      "name": "Selfie Stick Trípode Bluetooth con Control Remoto",
-      "category": "gadgets-regalos",
-      "categoryLabel": "Gadgets y Regalos",
-      "price": 9,
-      "image": "assets/products/prod_selfie_tripode.webp",
-      "summary": "Palo selfie extensible que se convierte en trípode estable con disparador Bluetooth desmontable para fotos y videos.",
-      "points": [
-        "Cabe plegado en cualquier bolso para viajes, paseos y Reels",
-        "Top viral de Maracaibo (+32K vistas en competencia local)"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 15
+      "marketPrice": 32,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-llavero-gps",
@@ -1075,24 +605,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 12
-    },
-    {
-      "id": "prod-masajeador-cuello",
-      "sku": "MS-52",
-      "name": "Masajeador Eléctrico de Cuello y Hombros con Calor USB-C",
-      "category": "gadgets-regalos",
-      "categoryLabel": "Gadgets y Regalos",
-      "price": 18,
-      "image": "assets/products/prod_masajeador_cuello.webp",
-      "summary": "Alivia la tensión del cuello, espalda y hombros con nodos giratorios shiatsu y calor relajante sin cables.",
-      "points": [
-        "Batería recargable USB-C y 3 niveles de intensidad",
-        "Regalo estrella para papás, oficina y descanso en casa"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 28
+      "marketPrice": 12,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-control-ps5",
@@ -1109,7 +624,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 75
+      "marketPrice": 75,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-control-ps5-sony-original",
@@ -1126,7 +643,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 110
+      "marketPrice": 110,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-control-ps4",
@@ -1143,109 +662,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 23
-    },
-    {
-      "id": "prod-control-xbox",
-      "sku": "MS-55",
-      "name": "Control Inalámbrico Xbox Series X|S (Negro Carbón · Xbox y PC)",
-      "category": "oficina-gamer",
-      "categoryLabel": "Oficina y Gamer",
-      "price": 79,
-      "image": "assets/products/prod_control_xbox.webp",
-      "summary": "Control inalámbrico oficial Xbox Series X|S con agarre texturizado, cruceta híbrida de alta precisión y emparejamiento rápido Bluetooth.",
-      "points": [
-        "Compatible con Xbox Series X|S, Xbox One, Windows PC, Android e iOS",
-        "Botón dedicado Compartir y entrada directa de audífonos de 3,5 mm"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 98
-    },
-    {
-      "id": "prod-base-carga-ps5",
-      "sku": "MS-56",
-      "name": "Base Cargadora Doble para Controles PS5 (Indicador LED)",
-      "category": "oficina-gamer",
-      "categoryLabel": "Oficina y Gamer",
-      "price": 19,
-      "image": "assets/products/prod_base_carga_ps5.webp",
-      "summary": "Carga dos controles DualSense de PS5 al mismo tiempo sin ocupar puertos frontales de la consola, con indicador LED frontal de estado.",
-      "points": [
-        "Carga rápida por pines inferiores: solo apoya el control y empieza a cargar",
-        "Incluye cable trenzado USB-C a USB-A y mantiene tu zona de juego ordenada"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 26
-    },
-    {
-      "id": "prod-audifonos-gamer-rgb",
-      "sku": "MS-57",
-      "name": "Audífonos Diadema Gamer RGB con Micrófono (PS4 / PS5 / Xbox / PC)",
-      "category": "oficina-gamer",
-      "categoryLabel": "Oficina y Gamer",
-      "price": 19,
-      "image": "assets/products/prod_audifonos_gamer_rgb.webp",
-      "summary": "Diadema gamer acolchada con sonido envolvente, micrófono articulado con filtro de espuma y aros iluminados LED RGB en ambas copas.",
-      "points": [
-        "Conector universal 3,5 mm de 4 polos (audio + micrófono) para PS4, PS5, Xbox y PC",
-        "Conector USB-A dedicado para encender la iluminación LED RGB"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 29
-    },
-    {
-      "id": "prod-mousepad-xl-rgb",
-      "sku": "MS-58",
-      "name": "Mousepad Gamer XL Antideslizante con Borde LED RGB (80 × 30 cm)",
-      "category": "oficina-gamer",
-      "categoryLabel": "Oficina y Gamer",
-      "price": 16,
-      "image": "assets/products/prod_mousepad_xl_rgb.webp",
-      "summary": "Alfombrilla panorámica de 80 × 30 cm para teclado y mouse con superficie microtexturizada, base de goma antideslizante y borde LED RGB.",
-      "points": [
-        "Botón físico integrado para alternar colores fijos y efectos RGB",
-        "Borde reforzado resistente y conexión directa USB-A sin programas"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 24
-    },
-    {
-      "id": "prod-base-enfriadora-rgb",
-      "sku": "MS-59",
-      "name": "Base Enfriadora RGB con 5 Ventiladores para Laptop Gamer (Hasta 17\")",
-      "category": "oficina-gamer",
-      "categoryLabel": "Oficina y Gamer",
-      "price": 19,
-      "image": "assets/products/prod_base_enfriadora_rgb.webp",
-      "summary": "Protege tu laptop del calor venezolano con 5 ventiladores silenciosos iluminados, rejilla metálica, soporte ergonómico y tiras laterales RGB.",
-      "points": [
-        "Panel frontal de control (encendido, velocidad -/+ y modo RGB) con 2 topes antideslizantes",
-        "Compatible con laptops de 12\" a 17\" e incluye cable de alimentación USB-A"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 28
-    },
-    {
-      "id": "prod-consola-r36s",
-      "sku": "MS-60",
-      "name": "Consola Portátil Retro R36S (Pantalla 3,5\" IPS · +15.000 Juegos)",
-      "category": "oficina-gamer",
-      "categoryLabel": "Oficina y Gamer",
-      "price": 45,
-      "image": "assets/products/prod_consola_r36s.webp",
-      "summary": "Consola portátil viral con carcasa translúcida, pantalla IPS nítida de 3,5 pulgadas, doble joystick analógico y más de 15.000 clásicos integrados.",
-      "points": [
-        "Emula PS1, PSP, Nintendo 64, Super Nintendo, Game Boy Advance y Arcade",
-        "Batería recargable USB-C de larga duración ideal para viajes y apagones"
-      ],
-      "inStock": true,
-      "priceVerification": "lista_publica_verificada",
-      "marketPrice": 60
+      "marketPrice": 23,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-philips-60w-gan",
@@ -1262,7 +681,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 28
+      "marketPrice": 28,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-samsung-25w-solo",
@@ -1279,7 +700,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 22
+      "marketPrice": 22,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-samsung-25w-cable",
@@ -1296,7 +719,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 32
+      "marketPrice": 32,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-motorola-68w-turbo",
@@ -1313,7 +738,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 35
+      "marketPrice": 35,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-kingston-128gb-usbc",
@@ -1330,7 +757,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 20
+      "marketPrice": 20,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-roku-hd-player",
@@ -1347,7 +776,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 44
+      "marketPrice": 44,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-control-switch2-powera",
@@ -1364,7 +795,9 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 34
+      "marketPrice": 34,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
     },
     {
       "id": "prod-corneta-jbl-grip",
@@ -1381,7 +814,712 @@
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
-      "marketPrice": 75
+      "marketPrice": 75,
+      "featuredPriority": 1,
+      "dispatchTier": "verified_mcbo"
+    },
+    {
+      "id": "prod-smartwatch",
+      "sku": "MS-11",
+      "name": "Reloj Inteligente Ultra (Llamadas y WhatsApp)",
+      "category": "audio-relojes",
+      "categoryLabel": "Audio y Relojes",
+      "price": 18,
+      "image": "assets/products/prod_smartwatch.webp",
+      "summary": "Pantalla grande brillante con recepción de llamadas, notificaciones y modos deportivos.",
+      "points": [
+        "Lee mensajes de WhatsApp y contesta desde la muñeca",
+        "Correa de silicona intercambiable y carga magnética"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 28,
+      "featuredPriority": 2,
+      "dispatchTier": "local_mcbo"
+    },
+    {
+      "id": "prod-corneta-bt",
+      "sku": "MS-12",
+      "name": "Corneta Portátil Bluetooth Resistente al Agua",
+      "category": "audio-relojes",
+      "categoryLabel": "Audio y Relojes",
+      "price": 16,
+      "image": "assets/products/prod_corneta_bt.webp",
+      "summary": "Sonido potente en tamaño compacto con cordón para llevar a casa, playa o piscina.",
+      "points": [
+        "Resistente a salpicaduras y batería de larga duración",
+        "Conexión Bluetooth estable y puerto de carga USB-C"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 22,
+      "featuredPriority": 2,
+      "dispatchTier": "local_mcbo"
+    },
+    {
+      "id": "prod-fan",
+      "sku": "MS-15",
+      "name": "Mini Ventilador Turbo Recargable con Pantalla",
+      "category": "luz-apagones",
+      "categoryLabel": "Luz y Apagones",
+      "price": 12,
+      "image": "assets/products/prod_mini_fan.webp",
+      "summary": "Flujo de aire concentrado con pantalla digital de batería para cartera o escritorio.",
+      "points": [
+        "Sopla mucho más fuerte que los ventiladores básicos",
+        "Recargable por cable USB-C, ligero y silencioso"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 16,
+      "featuredPriority": 2,
+      "dispatchTier": "local_mcbo"
+    },
+    {
+      "id": "prod-g63",
+      "sku": "MS-19",
+      "name": "Lámpara Corneta Inteligente G63",
+      "category": "gadgets-regalos",
+      "categoryLabel": "Gadgets y Regalos",
+      "price": 17,
+      "image": "assets/products/prod_lampara_g63.webp",
+      "summary": "Luz ambiental suave, corneta Bluetooth y base de carga inalámbrica en un equipo.",
+      "points": [
+        "Elimina el enredo de cables en tu mesa de noche",
+        "Colores regulables y sonido claro para tu cuarto"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 22,
+      "featuredPriority": 2,
+      "dispatchTier": "local_mcbo"
+    },
+    {
+      "id": "prod-powerbank-magsafe",
+      "sku": "MS-34",
+      "name": "Power Bank Magnética MagSafe 10.000 mAh",
+      "category": "luz-apagones",
+      "categoryLabel": "Luz y Apagones",
+      "price": 23,
+      "image": "assets/products/prod_powerbank_magsafe.webp",
+      "summary": "Se adhiere imantada a la espalda de tu iPhone para recargar sin cables mientras caminas o trabajas.",
+      "points": [
+        "Carga inalámbrica magnética + puerto USB-C carga rápida",
+        "Compacta y liviana para el bolsillo o cartera"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 32,
+      "featuredPriority": 2,
+      "dispatchTier": "local_mcbo"
+    },
+    {
+      "id": "prod-soporte-moto",
+      "sku": "MS-42",
+      "name": "Soporte Antivibración 6 Garras para Moto y Bicicleta",
+      "category": "carros-motos",
+      "categoryLabel": "Carros y Motos",
+      "price": 9,
+      "image": "assets/products/prod_soporte_moto.webp",
+      "summary": "Agarre mecánico de 6 garras con gomas protectoras que asegura tu teléfono en huecos, lluvia y deliveries.",
+      "points": [
+        "Ajuste universal para cualquier tamaño de celular",
+        "Ideal para motorizados, delivery y ciclistas"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 12,
+      "featuredPriority": 2,
+      "dispatchTier": "local_mcbo"
+    },
+    {
+      "id": "prod-combo-gamer-rgb",
+      "sku": "MS-45",
+      "name": "Combo Teclado + Mouse Gamer RGB Iluminado",
+      "category": "oficina-gamer",
+      "categoryLabel": "Oficina y Gamer",
+      "price": 15,
+      "image": "assets/products/prod_combo_gamer_rgb.webp",
+      "summary": "Renueva tu escritorio con teclado retroiluminado arcoíris y mouse óptico gamer listos para conectar por USB.",
+      "points": [
+        "Compatible con PC, laptops y consolas sin instalar programas",
+        "Diseño ergonómico ideal para jugar, estudiar o trabajar de noche"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 24,
+      "featuredPriority": 2,
+      "dispatchTier": "local_mcbo"
+    },
+    {
+      "id": "prod-mouse-inalambrico",
+      "sku": "MS-48",
+      "name": "Mouse Inalámbrico Ergonómico Recargable Silencioso",
+      "category": "oficina-gamer",
+      "categoryLabel": "Oficina y Gamer",
+      "price": 8,
+      "image": "assets/products/prod_mouse_inalambrico.webp",
+      "summary": "Olvídate de comprar pilas: diseño delgado con clic silencioso, batería recargable y mini receptor USB.",
+      "points": [
+        "Ideal para oficina, universidad, viajes y teletrabajo",
+        "Se carga rápido y funciona en Windows, Mac y tablets"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 14,
+      "featuredPriority": 2,
+      "dispatchTier": "local_mcbo"
+    },
+    {
+      "id": "prod-control-xbox",
+      "sku": "MS-55",
+      "name": "Control Inalámbrico Xbox Series X|S (Negro Carbón · Xbox y PC)",
+      "category": "oficina-gamer",
+      "categoryLabel": "Oficina y Gamer",
+      "price": 79,
+      "image": "assets/products/prod_control_xbox.webp",
+      "summary": "Control inalámbrico oficial Xbox Series X|S con agarre texturizado, cruceta híbrida de alta precisión y emparejamiento rápido Bluetooth.",
+      "points": [
+        "Compatible con Xbox Series X|S, Xbox One, Windows PC, Android e iOS",
+        "Botón dedicado Compartir y entrada directa de audífonos de 3,5 mm"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 98,
+      "featuredPriority": 2,
+      "dispatchTier": "local_mcbo"
+    },
+    {
+      "id": "prod-base-carga-ps5",
+      "sku": "MS-56",
+      "name": "Base Cargadora Doble para Controles PS5 (Indicador LED)",
+      "category": "oficina-gamer",
+      "categoryLabel": "Oficina y Gamer",
+      "price": 19,
+      "image": "assets/products/prod_base_carga_ps5.webp",
+      "summary": "Carga dos controles DualSense de PS5 al mismo tiempo sin ocupar puertos frontales de la consola, con indicador LED frontal de estado.",
+      "points": [
+        "Carga rápida por pines inferiores: solo apoya el control y empieza a cargar",
+        "Incluye cable trenzado USB-C a USB-A y mantiene tu zona de juego ordenada"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 26,
+      "featuredPriority": 2,
+      "dispatchTier": "local_mcbo"
+    },
+    {
+      "id": "prod-consola-r36s",
+      "sku": "MS-60",
+      "name": "Consola Portátil Retro R36S (Pantalla 3,5\" IPS · +15.000 Juegos)",
+      "category": "oficina-gamer",
+      "categoryLabel": "Oficina y Gamer",
+      "price": 45,
+      "image": "assets/products/prod_consola_r36s.webp",
+      "summary": "Consola portátil viral con carcasa translúcida, pantalla IPS nítida de 3,5 pulgadas, doble joystick analógico y más de 15.000 clásicos integrados.",
+      "points": [
+        "Emula PS1, PSP, Nintendo 64, Super Nintendo, Game Boy Advance y Arcade",
+        "Batería recargable USB-C de larga duración ideal para viajes y apagones"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 60,
+      "featuredPriority": 2,
+      "dispatchTier": "local_mcbo"
+    },
+    {
+      "id": "prod-bombillo-smart",
+      "sku": "MS-08",
+      "name": "Bombillo Inteligente Wi-Fi RGB (Alexa)",
+      "category": "alexa-smart",
+      "categoryLabel": "Alexa y Smart",
+      "price": 9,
+      "image": "assets/products/prod_bombillo_smart.webp",
+      "summary": "Enciende, apaga y cambia colores desde el teléfono o con tu voz usando Alexa.",
+      "points": [
+        "Luz blanca cálida, fría y 16 millones de colores",
+        "Se conecta directo al Wi-Fi sin concentradores extra"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 13,
+      "featuredPriority": 3,
+      "dispatchTier": "on_request"
+    },
+    {
+      "id": "prod-redmi-buds",
+      "sku": "MS-10",
+      "name": "Audífonos Inalámbricos Bluetooth (Estuche Carga)",
+      "category": "audio-relojes",
+      "categoryLabel": "Audio y Relojes",
+      "price": 11,
+      "image": "assets/products/prod_redmi_buds.webp",
+      "summary": "Ligeros, cómodos y con estuche de carga portátil para música y llamadas claras.",
+      "points": [
+        "Precio agresivo de lanzamiento para música y llamadas",
+        "Emparejamiento rápido con Android y iPhone"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 18,
+      "featuredPriority": 3,
+      "dispatchTier": "on_request"
+    },
+    {
+      "id": "prod-mic-solapa",
+      "sku": "MS-21",
+      "name": "Micrófonos Inalámbricos Solapa Dual (2 Transmisores + Receptor)",
+      "category": "audio-relojes",
+      "categoryLabel": "Audio y Relojes",
+      "price": 15,
+      "image": "assets/products/prod_microfono_inalambrico.webp",
+      "summary": "Par de micrófonos inalámbricos para grabar Reels, TikTok, clases y entrevistas con audio limpio.",
+      "points": [
+        "Incluye 2 micrófonos inalámbricos y receptor directo sin aplicaciones",
+        "Cancelación de ruido para Reels, clases y ventas (disponible USB-C / iPhone)"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 22,
+      "featuredPriority": 3,
+      "dispatchTier": "on_request"
+    },
+    {
+      "id": "prod-powerbank",
+      "sku": "MS-14",
+      "name": "Batería Portátil (Power Bank) 20.000 mAh",
+      "category": "luz-apagones",
+      "categoryLabel": "Luz y Apagones",
+      "price": 25,
+      "image": "assets/products/prod_powerbank.webp",
+      "summary": "Hasta 4 cargas completas para tu celular con pantalla digital de porcentaje exacto.",
+      "points": [
+        "Carga rápida por puerto USB-C para dos equipos a la vez",
+        "Imprescindible para cortes eléctricos y viajes"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 38,
+      "featuredPriority": 3,
+      "dispatchTier": "on_request"
+    },
+    {
+      "id": "prod-astro",
+      "sku": "MS-18",
+      "name": "Proyector Astronauta de Galaxia",
+      "category": "gadgets-regalos",
+      "categoryLabel": "Gadgets y Regalos",
+      "price": 17,
+      "image": "assets/products/prod_astronauta.webp",
+      "summary": "Proyecta nebulosas y estrellas en el techo con cabeza magnética orientable.",
+      "points": [
+        "Incluye control remoto y temporizador de apagado",
+        "Regalo favorito para niños, jóvenes y habitaciones"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 22,
+      "featuredPriority": 3,
+      "dispatchTier": "on_request"
+    },
+    {
+      "id": "prod-agua",
+      "sku": "MS-20",
+      "name": "Dispensador Eléctrico Recargable de Agua",
+      "category": "gadgets-regalos",
+      "categoryLabel": "Gadgets y Regalos",
+      "price": 8,
+      "image": "assets/products/prod_dispensador_agua.webp",
+      "summary": "Sirve agua del botellón con un toque sin levantar peso en la cocina.",
+      "points": [
+        "Compatible con botellones estándar de 20 litros",
+        "Batería recargable y tubo de acero inoxidable"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 11,
+      "featuredPriority": 3,
+      "dispatchTier": "on_request"
+    },
+    {
+      "id": "prod-camara-ext-wifi",
+      "sku": "MS-25",
+      "name": "Cámara de Seguridad Wi-Fi Exterior Giratoria Full HD",
+      "category": "alexa-smart",
+      "categoryLabel": "Alexa y Smart",
+      "price": 29,
+      "image": "assets/products/prod_camara_ext_wifi.webp",
+      "summary": "Vigila tu frente, garaje o negocio desde el celular con giro 360°, resistencia a lluvia y visión nocturna a color.",
+      "points": [
+        "Alertas de movimiento en vivo y audio bidireccional desde la app",
+        "Doble antena externa para mejor alcance Wi-Fi en exteriores"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 42,
+      "featuredPriority": 3,
+      "dispatchTier": "on_request"
+    },
+    {
+      "id": "prod-cinta-led-rgb",
+      "sku": "MS-26",
+      "name": "Cinta de Luces LED RGB 5 Metros (Control y App)",
+      "category": "alexa-smart",
+      "categoryLabel": "Alexa y Smart",
+      "price": 11,
+      "image": "assets/products/prod_cinta_led_rgb.webp",
+      "summary": "Transforma habitaciones, televisores o escritorios gamer con millones de colores y modos rítmicos.",
+      "points": [
+        "Rollo autoadhesivo de 5 metros con fuente de poder y control",
+        "Instalación en 5 minutos sin herramientas"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 16,
+      "featuredPriority": 3,
+      "dispatchTier": "on_request"
+    },
+    {
+      "id": "prod-audifonos-p9max",
+      "sku": "MS-28",
+      "name": "Audífonos de Diadema P9 Max Bluetooth",
+      "category": "audio-relojes",
+      "categoryLabel": "Audio y Relojes",
+      "price": 14,
+      "image": "assets/products/prod_audifonos_p9max.webp",
+      "summary": "Diseño moderno de diadema acolchada con bajos potentes, micrófono para llamadas y ranura MicroSD.",
+      "points": [
+        "Comodidad para estudio, gimnasio, oficina o viajes",
+        "Conexión Bluetooth estable, ranura MicroSD y audio inalámbrico"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 20,
+      "featuredPriority": 3,
+      "dispatchTier": "on_request"
+    },
+    {
+      "id": "prod-karaoke-dual",
+      "sku": "MS-29",
+      "name": "Kit Micrófonos Inalámbricos Karaoke Dual",
+      "category": "audio-relojes",
+      "categoryLabel": "Audio y Relojes",
+      "price": 18,
+      "image": "assets/products/prod_karaoke_dual.webp",
+      "summary": "Dos micrófonos inalámbricos recargables con mini receptor directo para tu corneta: arma el karaoke sin cables.",
+      "points": [
+        "Cero enredos: enchufa el receptor y canta en segundos",
+        "Éxito en fiestas familiares, reuniones y animación"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 26,
+      "featuredPriority": 3,
+      "dispatchTier": "on_request"
+    },
+    {
+      "id": "prod-audifonos-openear",
+      "sku": "MS-30",
+      "name": "Audífonos Deportivos Bluetooth Open-Ear",
+      "category": "audio-relojes",
+      "categoryLabel": "Audio y Relojes",
+      "price": 15,
+      "image": "assets/products/prod_audifonos_openear.webp",
+      "summary": "Sujeción ergonómica anti-caídas resistentes al sudor con estuche de carga portátil para correr o entrenar.",
+      "points": [
+        "No se caen al correr ni te aíslan del tráfico en la calle",
+        "Bluetooth 5.3 estable con manos libres integrado"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 22,
+      "featuredPriority": 3,
+      "dispatchTier": "on_request"
+    },
+    {
+      "id": "prod-aro-luz-26cm",
+      "sku": "MS-31",
+      "name": "Aro de Luz LED 26 cm con Trípode y Soporte",
+      "category": "audio-relojes",
+      "categoryLabel": "Audio y Relojes",
+      "price": 16,
+      "image": "assets/products/prod_aro_luz_26cm.webp",
+      "summary": "Iluminación profesional regulable en 3 tonos (cálida, neutra y fría) para Reels, videollamadas y maquillaje.",
+      "points": [
+        "Incluye soporte flexible central para cualquier teléfono",
+        "Alimentación USB compatible con cargador o Power Bank"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 23,
+      "featuredPriority": 3,
+      "dispatchTier": "on_request"
+    },
+    {
+      "id": "prod-lampara-emergencia",
+      "sku": "MS-35",
+      "name": "Lámpara LED de Emergencia 30W Recargable USB-C",
+      "category": "luz-apagones",
+      "categoryLabel": "Luz y Apagones",
+      "price": 11,
+      "image": "assets/products/prod_lampara_emergencia_30w.webp",
+      "summary": "Ilumina habitaciones completas cuando se va la luz con gancho colgante y carga directa USB-C.",
+      "points": [
+        "Batería recargable de larga duración y múltiples niveles de brillo",
+        "Ideal para apagones, pasillos, cocina y acampar"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 16,
+      "featuredPriority": 3,
+      "dispatchTier": "on_request"
+    },
+    {
+      "id": "prod-reflector-solar",
+      "sku": "MS-36",
+      "name": "Reflector Solar Exterior LED con Sensor de Movimiento",
+      "category": "luz-apagones",
+      "categoryLabel": "Luz y Apagones",
+      "price": 15,
+      "image": "assets/products/prod_reflector_solar.webp",
+      "summary": "Se carga todo el día con el sol de Maracaibo y enciende automático al detectar movimiento, incluso sin luz.",
+      "points": [
+        "Cero cables eléctricos y resistente a sol y lluvia",
+        "Seguridad automática para frentes, patios y garajes"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 22,
+      "featuredPriority": 3,
+      "dispatchTier": "on_request"
+    },
+    {
+      "id": "prod-regleta-usb",
+      "sku": "MS-37",
+      "name": "Regleta Protectora de Voltaje 6 Tomas + 4 USB",
+      "category": "luz-apagones",
+      "categoryLabel": "Luz y Apagones",
+      "price": 14,
+      "image": "assets/products/prod_regleta_usb.webp",
+      "summary": "Conecta hasta 10 equipos a la vez (6 tomas + 3 USB-A + 1 USB-C) con protección contra picos y bajones.",
+      "points": [
+        "Interruptor de seguridad contra sobrecargas",
+        "Ahorra cargadores cargando celulares directo en sus puertos USB"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 19,
+      "featuredPriority": 3,
+      "dispatchTier": "on_request"
+    },
+    {
+      "id": "prod-aspiradora-portatil",
+      "sku": "MS-39",
+      "name": "Aspiradora Inalámbrica Portátil 2 en 1 (Carro y Casa)",
+      "category": "carros-motos",
+      "categoryLabel": "Carros y Motos",
+      "price": 16,
+      "image": "assets/products/prod_aspiradora_portatil.webp",
+      "summary": "Limpia asientos del carro, alfombras, escritorios y rincones sin cables con boquillas intercambiables y filtro lavable.",
+      "points": [
+        "Compacta para guardar en la guantera y recargable por USB",
+        "Incluye boquilla fina y cepillo para polvo y migas"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 24,
+      "featuredPriority": 3,
+      "dispatchTier": "on_request"
+    },
+    {
+      "id": "prod-hidrojet-portatil",
+      "sku": "MS-40",
+      "name": "Hidrojet Portátil Inalámbrico Recargable (Con Espumero)",
+      "category": "carros-motos",
+      "categoryLabel": "Carros y Motos",
+      "price": 39,
+      "image": "assets/products/prod_hidrojet_portatil.webp",
+      "summary": "Lava tu carro, moto, patio o aire acondicionado sacando agua de un simple tobo — sin electricidad ni autolavados caros.",
+      "points": [
+        "Incluye batería recargable, manguera con filtro y botella espumera",
+        "Se paga solo en 2 lavadas de carro en Maracaibo"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 44,
+      "featuredPriority": 3,
+      "dispatchTier": "on_request"
+    },
+    {
+      "id": "prod-transmisor-fm",
+      "sku": "MS-41",
+      "name": "Transmisor FM Bluetooth para Carro + Carga Rápida",
+      "category": "carros-motos",
+      "categoryLabel": "Carros y Motos",
+      "price": 9,
+      "image": "assets/products/prod_transmisor_fm.webp",
+      "summary": "Pon Spotify y llamadas manos libres por Bluetooth en cualquier radio de carro mientras cargas dos teléfonos.",
+      "points": [
+        "Pantalla LED de frecuencia + puerto USB-A y USB-C carga rápida",
+        "Se conecta directo al encendedor en 10 segundos"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 14,
+      "featuredPriority": 3,
+      "dispatchTier": "on_request"
+    },
+    {
+      "id": "prod-intercom-moto",
+      "sku": "MS-43",
+      "name": "Intercomunicador Bluetooth para Casco de Moto",
+      "category": "carros-motos",
+      "categoryLabel": "Carros y Motos",
+      "price": 29,
+      "image": "assets/products/prod_intercom_moto.webp",
+      "summary": "Escucha música, GPS y responde llamadas sin soltar el manubrio ni quitarte el casco, con reducción de viento.",
+      "points": [
+        "Instalación sencilla con parlantes delgados dentro del casco",
+        "Batería de larga duración resistente a salpicaduras"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 34,
+      "featuredPriority": 3,
+      "dispatchTier": "on_request"
+    },
+    {
+      "id": "prod-candado-alarma",
+      "sku": "MS-44",
+      "name": "Candado de Alarma Sonora 110 dB (Moto y Portón)",
+      "category": "carros-motos",
+      "categoryLabel": "Carros y Motos",
+      "price": 12,
+      "image": "assets/products/prod_candado_alarma.webp",
+      "summary": "Acero endurecido con sensor de vibración: dispara una sirena ensordecedora de 110 dB al primer intento de robo.",
+      "points": [
+        "Funciona en modo normal o modo alarma activa con doble llave",
+        "Perfecto para motos, bicicletas, santamarías y rejas"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 17,
+      "featuredPriority": 3,
+      "dispatchTier": "on_request"
+    },
+    {
+      "id": "prod-kit-limpiador-7en1",
+      "sku": "MS-49",
+      "name": "Kit Limpiador 7 en 1 para Teclado, Audífonos y Pantalla",
+      "category": "oficina-gamer",
+      "categoryLabel": "Oficina y Gamer",
+      "price": 7,
+      "image": "assets/products/prod_kit_limpiador_7en1.webp",
+      "summary": "Estuche compacto con cepillo retráctil, lápiz limpiador para audífonos, spray, microfibra y extractor de teclas.",
+      "points": [
+        "Precio imán de $6 ideal para completar tu pedido o regalar",
+        "Deja como nuevos celulares, AirPods, laptops y teclados"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 9,
+      "featuredPriority": 3,
+      "dispatchTier": "on_request"
+    },
+    {
+      "id": "prod-selfie-tripode",
+      "sku": "MS-50",
+      "name": "Selfie Stick Trípode Bluetooth con Control Remoto",
+      "category": "gadgets-regalos",
+      "categoryLabel": "Gadgets y Regalos",
+      "price": 9,
+      "image": "assets/products/prod_selfie_tripode.webp",
+      "summary": "Palo selfie extensible que se convierte en trípode estable con disparador Bluetooth desmontable para fotos y videos.",
+      "points": [
+        "Cabe plegado en cualquier bolso para viajes, paseos y Reels",
+        "Top viral de Maracaibo (+32K vistas en competencia local)"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 15,
+      "featuredPriority": 3,
+      "dispatchTier": "on_request"
+    },
+    {
+      "id": "prod-masajeador-cuello",
+      "sku": "MS-52",
+      "name": "Masajeador Eléctrico de Cuello y Hombros con Calor USB-C",
+      "category": "gadgets-regalos",
+      "categoryLabel": "Gadgets y Regalos",
+      "price": 18,
+      "image": "assets/products/prod_masajeador_cuello.webp",
+      "summary": "Alivia la tensión del cuello, espalda y hombros con nodos giratorios shiatsu y calor relajante sin cables.",
+      "points": [
+        "Batería recargable USB-C y 3 niveles de intensidad",
+        "Regalo estrella para papás, oficina y descanso en casa"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 28,
+      "featuredPriority": 3,
+      "dispatchTier": "on_request"
+    },
+    {
+      "id": "prod-audifonos-gamer-rgb",
+      "sku": "MS-57",
+      "name": "Audífonos Diadema Gamer RGB con Micrófono (PS4 / PS5 / Xbox / PC)",
+      "category": "oficina-gamer",
+      "categoryLabel": "Oficina y Gamer",
+      "price": 19,
+      "image": "assets/products/prod_audifonos_gamer_rgb.webp",
+      "summary": "Diadema gamer acolchada con sonido envolvente, micrófono articulado con filtro de espuma y aros iluminados LED RGB en ambas copas.",
+      "points": [
+        "Conector universal 3,5 mm de 4 polos (audio + micrófono) para PS4, PS5, Xbox y PC",
+        "Conector USB-A dedicado para encender la iluminación LED RGB"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 29,
+      "featuredPriority": 3,
+      "dispatchTier": "on_request"
+    },
+    {
+      "id": "prod-mousepad-xl-rgb",
+      "sku": "MS-58",
+      "name": "Mousepad Gamer XL Antideslizante con Borde LED RGB (80 × 30 cm)",
+      "category": "oficina-gamer",
+      "categoryLabel": "Oficina y Gamer",
+      "price": 16,
+      "image": "assets/products/prod_mousepad_xl_rgb.webp",
+      "summary": "Alfombrilla panorámica de 80 × 30 cm para teclado y mouse con superficie microtexturizada, base de goma antideslizante y borde LED RGB.",
+      "points": [
+        "Botón físico integrado para alternar colores fijos y efectos RGB",
+        "Borde reforzado resistente y conexión directa USB-A sin programas"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 24,
+      "featuredPriority": 3,
+      "dispatchTier": "on_request"
+    },
+    {
+      "id": "prod-base-enfriadora-rgb",
+      "sku": "MS-59",
+      "name": "Base Enfriadora RGB con 5 Ventiladores para Laptop Gamer (Hasta 17\")",
+      "category": "oficina-gamer",
+      "categoryLabel": "Oficina y Gamer",
+      "price": 19,
+      "image": "assets/products/prod_base_enfriadora_rgb.webp",
+      "summary": "Protege tu laptop del calor venezolano con 5 ventiladores silenciosos iluminados, rejilla metálica, soporte ergonómico y tiras laterales RGB.",
+      "points": [
+        "Panel frontal de control (encendido, velocidad -/+ y modo RGB) con 2 topes antideslizantes",
+        "Compatible con laptops de 12\" a 17\" e incluye cable de alimentación USB-A"
+      ],
+      "inStock": true,
+      "priceVerification": "lista_publica_verificada",
+      "marketPrice": 28,
+      "featuredPriority": 3,
+      "dispatchTier": "on_request"
     }
   ],
   "pricingPolicy": {
