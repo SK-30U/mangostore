@@ -74,7 +74,7 @@ let COMBOS = [
     "id": "combo-casa",
     "sku": "CB-02",
     "name": "Combo Casa Práctica 3 en 1",
-    "badge": "Ahorro Real $31",
+    "badge": "Ahorro Real $39",
     "badgeType": "yellow",
     "price": 39,
     "oldPrice": 42,
@@ -251,7 +251,7 @@ let PRODUCTS = [
     "summary": "Tablet compacta con soporte trasero integrado, ideal para niños, tareas y videos.",
     "points": [
       "32 GB de almacenamiento, Wi-Fi y doble cámara",
-      "La opción más económica y confiable bajo $50"
+      "La opción más económica y confiable de nuestra línea de tablets"
     ],
     "inStock": true,
     "priceVerification": "detal_1u_verificado_dic2026",
@@ -1231,6 +1231,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
   loadExternalCatalog().then((loaded) => {
     if (!loaded) renderAll();
+    const urlCat = new URLSearchParams(window.location.search).get("cat");
+    if (urlCat && CATEGORY_META.some((c) => c.slug === urlCat)) {
+      jumpToCategory(urlCat);
+    }
     loadLiveFxRates();
   });
   startSpotlightRotation();

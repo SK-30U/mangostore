@@ -78,7 +78,7 @@
       "id": "combo-casa",
       "sku": "CB-02",
       "name": "Combo Casa Práctica 3 en 1",
-      "badge": "Ahorro Real $31",
+      "badge": "Ahorro Real $39",
       "badgeType": "yellow",
       "price": 39,
       "oldPrice": 42,
@@ -259,7 +259,7 @@
       "summary": "Tablet compacta con soporte trasero integrado, ideal para niños, tareas y videos.",
       "points": [
         "32 GB de almacenamiento, Wi-Fi y doble cámara",
-        "La opción más económica y confiable bajo $50"
+        "La opción más económica y confiable de nuestra línea de tablets"
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
@@ -392,7 +392,7 @@
       "summary": "Adaptador original Apple de carga rápida 20W para iPhone y iPad (disponible con cable).",
       "points": [
         "Carga rápida segura que cuida la salud de tu batería",
-        "Llévatelo en combo con Cable Apple Original por $35"
+        "Llévatelo en combo con Cable Apple Original por $46 (ahorras $3)"
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
@@ -506,7 +506,7 @@
       "summary": "Cable original Apple de carga rápida y transferencia de datos estable que protege la batería de tu iPhone.",
       "points": [
         "Compatible con cargadores rápidos USB-C 20W y 35W",
-        "Ahorra combinándolo con el Cubo Apple 20W en el Combo CB-03 ($35)"
+        "Ahorra combinándolo con el Cubo Apple 20W en el Combo CB-03 ($46)"
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
@@ -598,10 +598,10 @@
       "categoryLabel": "Gadgets y Regalos",
       "price": 10,
       "image": "assets/products/prod_llavero_gps.webp",
-      "summary": "Ubica tus llaves, cartera, bolso o mochila desde tu iPhone en segundos (disponible individual o en Pack x4 por $26).",
+      "summary": "Ubica tus llaves, cartera, bolso o mochila desde tu iPhone en segundos.",
       "points": [
-        "Compatible con la red Buscar (Find My) · Precio individual $8",
-        "También disponible en Pack x4 cerrado por $26 ($6,50 c/u)"
+        "Compatible con la red Buscar (Find My) de Apple · Precio individual $10",
+        "También disponible en pack familiar (consulta disponibilidad por WhatsApp)"
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
@@ -714,7 +714,7 @@
       "image": "assets/products/prod_samsung_25w_cable.webp",
       "summary": "Kit completo original Samsung de carga súper rápida 25W con cubo USB-C y cable original USB-C a USB-C incluido.",
       "points": [
-        "Combo sellado cubo + cable original Samsung ($1 por debajo del detal local)",
+        "Combo sellado cubo + cable original Samsung",
         "Voltaje estable que cuida la vida útil de tu batería Galaxy"
       ],
       "inStock": true,
@@ -753,7 +753,7 @@
       "summary": "Libera espacio de tu celular, tablet o laptop al instante con 128 GB reales de almacenamiento directo por puerto USB-C.",
       "points": [
         "Conéctalo directo a celulares Android, iPhone 15/16/17, Mac y laptops modernos",
-        "Marca Kingston original con garantía (por debajo de Mopi $19,99)"
+        "Marca Kingston original con garantía"
       ],
       "inStock": true,
       "priceVerification": "detal_1u_verificado_dic2026",
@@ -1417,7 +1417,7 @@
       "image": "assets/products/prod_kit_limpiador_7en1.webp",
       "summary": "Estuche compacto con cepillo retráctil, lápiz limpiador para audífonos, spray, microfibra y extractor de teclas.",
       "points": [
-        "Precio imán de $6 ideal para completar tu pedido o regalar",
+        "Detalle práctico de $7 ideal para completar tu pedido o regalar",
         "Deja como nuevos celulares, AirPods, laptops y teclados"
       ],
       "inStock": true,

@@ -1,0 +1,7 @@
+# MangoStore (@mangostoremcbo) — https://mangostore.net/
+User-agent: *
+Allow: /
+Disallow: /media/schedule.json
+Disallow: /media/schedule_v2.json
+
+Sitemap: https://mangostore.net/sitemap.xml
