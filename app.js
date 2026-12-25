@@ -631,7 +631,7 @@ function renderHeroShowcase() {
 
     activeWrap.innerHTML = `
       <div class="stage-card__img-wrap" data-action="quick-view" data-id="${current.id}" role="button" tabindex="0" aria-label="Ver detalles de ${current.label}">
-        <img src="${current.image}" alt="${current.label}" />
+        <img src="${current.image}" alt="${current.label}" width="360" height="360" decoding="async" fetchpriority="high" />
       </div>
       <div class="stage-card__meta">
         <span class="stage-card__cat">${current.sku ? `${current.sku} · ` : ""}${current.categoryLabel}</span>
@@ -663,7 +663,7 @@ function renderHeroShowcase() {
           data-index="${idx}"
           aria-label="Destacar ${item.label} por $${item.price}"
         >
-          <img src="${item.image}" alt="${item.label}" />
+          <img src="${item.image}" alt="${item.label}" width="88" height="88" decoding="async" />
           <span class="stage-thumb__price">$${item.price}</span>
         </button>
       `
@@ -701,7 +701,7 @@ function renderCategoryExplorer() {
           <span class="cat-card__cta">${cat.tagline}</span>
         </div>
         <div class="cat-card__thumb">
-          <img src="${cat.image}" alt="${cat.label}" loading="lazy" />
+          <img src="${cat.image}" alt="${cat.label}" width="120" height="120" loading="lazy" decoding="async" />
         </div>
       </button>
     `;
@@ -738,8 +738,8 @@ function renderCombos() {
             ${savings > 0 ? `<span class="badge badge--red">Ahorras $${savings}</span>` : ""}
           </div>
           <div class="combo-card__thumbs">
-            <img src="${combo.images[0]}" alt="${combo.name} artículo 1" loading="lazy" />
-            <img src="${combo.images[1]}" alt="${combo.name} artículo 2" loading="lazy" />
+            <img src="${combo.images[0]}" alt="${combo.name} artículo 1" width="140" height="140" loading="lazy" decoding="async" />
+            <img src="${combo.images[1]}" alt="${combo.name} artículo 2" width="140" height="140" loading="lazy" decoding="async" />
           </div>
           <h3 class="combo-card__title">${combo.name}</h3>
           <ul class="combo-card__items">
@@ -829,7 +829,7 @@ function renderProducts() {
       return `
         <article class="product-card"${agotado ? ' style="opacity:.72"' : ""}>
           <div class="product-card__media" data-action="quick-view" data-id="${p.id}">
-            <img src="${p.image}" alt="${p.name}" loading="lazy" />
+            <img src="${p.image}" alt="${p.name}" width="360" height="360" loading="lazy" decoding="async" />
             <span class="product-card__tag">${p.sku} · ${p.categoryLabel}</span>
             ${agotado ? `<span class="product-card__saving" style="background:#555">Agotado</span>` : ""}
             <button type="button" class="product-card__qv" data-action="quick-view" data-id="${p.id}">Vista rápida</button>
@@ -878,7 +878,7 @@ function renderQuickViewBody(productId) {
 
   content.innerHTML = `
     <div class="qv-media">
-      <img src="${p.image}" alt="${p.name}" />
+      <img src="${p.image}" alt="${p.name}" width="420" height="420" decoding="async" />
     </div>
     <div class="qv-info">
       <div class="qv-meta-row">
@@ -1077,7 +1077,7 @@ function renderHeaderMenus() {
           const cnt = PRODUCTS.filter((p) => p.category === cat.slug).length;
           return `
             <button type="button" class="dd-item" data-action="jump-category" data-cat="${cat.slug}">
-              <img class="dd-item__img" src="${cat.image}" alt="${cat.label}" />
+              <img class="dd-item__img" src="${cat.image}" alt="${cat.label}" width="44" height="44" loading="lazy" decoding="async" />
               <span class="dd-item__body">
                 <span class="dd-item__title">${cat.label} (${cnt})</span>
                 <span class="dd-item__sub">${cat.tagline}</span>
@@ -1099,7 +1099,7 @@ function renderHeaderMenus() {
       const cnt = PRODUCTS.filter((p) => p.category === cat.slug).length;
       return `
         <button type="button" class="mobile-cat-item" data-action="jump-category" data-cat="${cat.slug}">
-          <img src="${cat.image}" alt="${cat.label}" />
+          <img src="${cat.image}" alt="${cat.label}" width="44" height="44" loading="lazy" decoding="async" />
           <div>
             <strong>${cat.label}</strong>
             <span>${cnt} artículos</span>
@@ -1116,7 +1116,7 @@ function renderHeaderMenus() {
           const save = (cb.internalSum || cb.oldPrice) - cb.price;
           return `
             <button type="button" class="dd-item" data-action="jump-combos">
-              <img class="dd-item__img" src="${cb.images[0]}" alt="${cb.name}" />
+              <img class="dd-item__img" src="${cb.images[0]}" alt="${cb.name}" width="44" height="44" loading="lazy" decoding="async" />
               <span class="dd-item__body">
                 <span class="dd-item__title">${cb.name}</span>
                 <span class="dd-item__sub">${save > 0 ? `Ahorras $${save} en combo` : cb.badge}</span>

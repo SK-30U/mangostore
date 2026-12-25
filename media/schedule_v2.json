@@ -1,19 +1,21 @@
 {
-  "version": "2.3.5",
-  "updated_at": "2026-12-25T21:25:00Z",
-  "status": "ACTIVE_BIBLIA_V2_TURBO_10_DAYS",
-  "approved_by": "Fran (2026-12-21: 'ACTUALIZA TODO, HAZ LOS CAMBIOS Q SE NECESITEN Y DEJA EL PLAN Y TODO PROGRAMADO Y PLANIFICADO')",
+  "version": "2.4.0",
+  "updated_at": "2026-12-25T22:35:00Z",
+  "status": "ACTIVE_V171_FULL_CALENDAR_2026-12-26_TO_2027-01-10",
+  "approved_by": "Fran (2026-12-25: 'Dale play a TODO' · Ola 2 v1.7.1 + Semana 3 activa hasta 2027-01-10)",
   "graph_api": "v27.0",
-  "architecture": "Biblia Definitiva v2.0 + Blindaje de precios v1.7.1 · 100 % Cloudflare Worker ($0/mes, Meta Graph API v27.0 + is_ai_generated=true): Captions futuros (>=2026-12-26) 100 % sincronizados a catalog.json v1.7.1 (Oferta en divisas Efectivo USD o Binance + Pago Móvil BCV) y piezas con precios viejos pre-v1.7.1 quemados en imagen/video pausadas automáticamente por protección de margen.",
+  "architecture": "Biblia Definitiva v2.0 + Remasterización Total v1.7.1 · Cloudflare Worker v2.3.2 ($0/mes, Meta Graph API v27.0) + Cloudflare R2 (scheduled/v171/ cero caché): 100 % piezas futuras (2026-12-26 a 2027-01-10) sincronizadas a catalog.json v1.7.1 (Oferta en divisas Efectivo USD o Binance + Pago Móvil BCV), Reels de voz vieja pausados por margen, y noches del 2026-12-30 (Ep. 2) y 2027-01-06 (Ep. 3) reservadas libres de Reels de perfil para División Videojuego.",
   "weekly_cadence_summary": {
-    "profile_reels_per_week": 7,
-    "carousels_per_week": 5,
-    "total_profile_posts_per_week": 12,
-    "trial_reels_per_week": 7,
-    "stories_per_week": 12,
-    "min_profile_spacing_hours": 8.5,
-    "all_reels_duration_window_s": "10.89-11.48",
-    "ai_disclosure_flag": "is_ai_generated=true (100 % Reels & Trial Reels)"
+    "active_window_v171": "2026-12-26 to 2027-01-10 (16 dias)",
+    "profile_reels_unique_v171": 6,
+    "carousels_v171": 13,
+    "trial_reels_v171": 14,
+    "stories_v171": 62,
+    "sacred_videojuego_nights_no_profile_reel": [
+      "2026-12-30 (Ep. 2)",
+      "2027-01-06 (Ep. 3)"
+    ],
+    "ai_disclosure_policy": "is_ai_generated=true solo en piezas con voz/clip IA (v62t_01, v62t_08); is_ai_generated=false + editorial_no_ai en Trial Loop 6s y graficos 0 % IA"
   },
   "items": [
     {
@@ -89,26 +91,6 @@
       "caption": "Guarda estos 5 pasos antes del próximo bajón en Maracaibo ⚡📡\n\n• Regleta Protectora 6 Tomas + 4 USB: $13\n• Mini UPS Fibra Óptica (hasta 8 horas): $29\n• Combo Anti-Apagón Pro (Mini UPS + Ventilador): $38 (llevas $40 por $38)\n\nComenta LUZ y te enviamos precios y stock hoy directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #zulia #miniups #fibraoptica #mangostoremcbo"
     },
     {
-      "id": "v2-2026-12-31-c03_regalos_bajo_20",
-      "enabled": false,
-      "date_utc": "2026-12-31",
-      "cron": "0 16 * * *",
-      "vet_time": "12:00 PM VET",
-      "type": "CAROUSEL",
-      "is_ai_generated": false,
-      "image_urls": [
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c03_regalos_bajo_20/slide_01.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c03_regalos_bajo_20/slide_02.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c03_regalos_bajo_20/slide_03.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c03_regalos_bajo_20/slide_04.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c03_regalos_bajo_20/slide_05.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c03_regalos_bajo_20/slide_06.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c03_regalos_bajo_20/slide_07.jpg"
-      ],
-      "caption": "Guarda estas 5 ideas de regalo útil por menos de $20 (desde $8) 🎁✨\n\n• Masajeador de Cuello con Calor USB-C: $18\n• Proyector Astronauta de Galaxia: $17\n• Lámpara Corneta Inteligente G63: $17\n• Llavero Air Tracker (Apple Find My): $10\n• Dispensador Eléctrico de Agua: $8\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta REGALO y te enviamos el enlace directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #regalosvenezuela #gadgetsutiles #regalosoriginales #mangostoremcbo",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
-    },
-    {
       "id": "v21-2026-12-23-0_17_x_x_x-st21_prod_01_sony_dualsense",
       "enabled": true,
       "date_utc": "2026-12-23",
@@ -117,24 +99,6 @@
       "type": "STORY",
       "is_ai_generated": false,
       "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_prod_01_sony_dualsense.jpg"
-    },
-    {
-      "id": "v23-2026-12-26-trial-tl6_v2_modem_editorial_crema",
-      "enabled": false,
-      "date_utc": "2026-12-26",
-      "cron": "0 18 * * *",
-      "vet_time": "2:00 PM VET",
-      "type": "TRIAL_REEL",
-      "graduation_strategy": "MANUAL",
-      "is_ai_generated": false,
-      "content_origin": "editorial_no_ai",
-      "dm_keyword": "LUZ",
-      "note": "Tanda 4 · V2 Editorial Crema (0 % IA)",
-      "video_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/trial_loop_6s/tl6_v2_modem_editorial_crema.mp4",
-      "cover_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/trial_loop_6s/tl6_v2_modem_editorial_crema_cover.jpg",
-      "audio_name": "MangoStore Loop · 5 Errores Módem V2",
-      "caption": "Envíaselo a quien todavía conecta el módem directo a la pared en Maracaibo 📡⚠️\n\nEvita estos 5 errores en cada bajón:\n• Regleta Protectora 6 Tomas + 4 USB: $14\n• Mini UPS Fibra Óptica (hasta 8 horas): $36\n• Inversor 200W para carro / Starlink: $35\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta LUZ y te enviamos precios y enlace directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #internetvenezuela #antiapagon #miniups #mangostoremcbo",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
     },
     {
       "id": "v21-2026-12-23-30_13_x_x_x-st21_enc_01_tv_viejo",
@@ -215,24 +179,6 @@
       "type": "STORY",
       "is_ai_generated": false,
       "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_prod_02_roku_4k.jpg"
-    },
-    {
-      "id": "v23-2026-12-27-trial-tl6_v3_wifi_contraste_dorado",
-      "enabled": false,
-      "date_utc": "2026-12-27",
-      "cron": "0 18 * * *",
-      "vet_time": "2:00 PM VET",
-      "type": "TRIAL_REEL",
-      "graduation_strategy": "MANUAL",
-      "is_ai_generated": false,
-      "content_origin": "editorial_no_ai",
-      "dm_keyword": "LUZ",
-      "note": "Tanda 4 · V3 Contraste Dorado (0 % IA)",
-      "video_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/trial_loop_6s/tl6_v3_wifi_contraste_dorado.mp4",
-      "cover_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/trial_loop_6s/tl6_v3_wifi_contraste_dorado_cover.jpg",
-      "audio_name": "MangoStore Loop · Checklist Wi-Fi V3",
-      "caption": "Guarda este checklist real para que el próximo apagón no te tumbe el Wi-Fi ni el trabajo 🔋⚡\n\n• Regleta Protectora 6 Tomas + 4 USB: $14\n• Mini UPS Fibra Óptica (hasta 8 horas): $36\n• Combo Anti-Apagón Pro (Mini UPS + Ventilador): $45 (llevas $48 por $45)\n• Inversor 200W para carro / Starlink: $35\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta LUZ y te pasamos disponibilidad hoy directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #zulia #comboantiapagon #tecnologiavenezuela #mangostoremcbo",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
     },
     {
       "id": "v21-2026-12-24-30_13_x_x_x-st21_enc_02_ps5_cual",
@@ -401,24 +347,34 @@
       "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d4_01_fibra_ups.jpg"
     },
     {
+      "id": "v21-2026-12-26-30_13_x_x_x-st21_enc_04_apagon_prioridad",
+      "enabled": true,
+      "date_utc": "2026-12-26",
+      "cron": "30 13 * * *",
+      "vet_time": "9:30 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_enc_04_apagon_prioridad.jpg"
+    },
+    {
       "id": "v2-2026-12-26-c04_zona_gaming_2026",
-      "enabled": false,
+      "enabled": true,
       "date_utc": "2026-12-26",
       "cron": "0 15 * * *",
       "vet_time": "11:00 AM VET",
       "type": "CAROUSEL",
       "is_ai_generated": false,
       "image_urls": [
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c04_zona_gaming_2026/slide_01.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c04_zona_gaming_2026/slide_02.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c04_zona_gaming_2026/slide_03.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c04_zona_gaming_2026/slide_04.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c04_zona_gaming_2026/slide_05.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c04_zona_gaming_2026/slide_06.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c04_zona_gaming_2026/slide_07.jpg"
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c04_zona_gaming_2026/slide_01.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c04_zona_gaming_2026/slide_02.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c04_zona_gaming_2026/slide_03.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c04_zona_gaming_2026/slide_04.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c04_zona_gaming_2026/slide_05.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c04_zona_gaming_2026/slide_06.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c04_zona_gaming_2026/slide_07.jpg"
       ],
       "caption": "Envíale este carrusel a tu pana gamer o guárdalo para armar tu escritorio 🎮🔥\n\n• Consola Portátil Retro R36S (+15.000 juegos): $45\n• Control Nintendo Switch 2 PowerA Advantage: $29\n• Combo Setup Gamer RGB 3 en 1: $46 (llevas $50 por $46)\n• Base Cargadora Doble PS5 LED: $19\n• Game Stick 4K Retro + 2 Controles: $31\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta REGALO y te mandamos el enlace directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #gamersvenezuela #r36s #ps5venezuela #mangostoremcbo",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
+      "dm_keyword": "REGALO"
     },
     {
       "id": "v21-2026-12-26-0_17_x_x_x-st21_prod_04_r36s_retro",
@@ -428,29 +384,34 @@
       "vet_time": "1:00 PM VET",
       "type": "STORY",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_prod_04_r36s_retro.jpg"
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_prod_04_r36s_retro.jpg"
     },
     {
-      "id": "v21-2026-12-26-30_13_x_x_x-st21_enc_04_apagon_prioridad",
-      "enabled": false,
+      "id": "v23-2026-12-26-trial-tl6_v2_modem_editorial_crema",
+      "enabled": true,
       "date_utc": "2026-12-26",
-      "cron": "30 13 * * *",
-      "vet_time": "9:30 AM VET",
-      "type": "STORY",
+      "cron": "0 18 * * *",
+      "vet_time": "2:00 PM VET",
+      "type": "TRIAL_REEL",
+      "graduation_strategy": "MANUAL",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_enc_04_apagon_prioridad.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
+      "content_origin": "editorial_no_ai",
+      "dm_keyword": "LUZ",
+      "note": "Trial Loop 6s v1.7.1 · V2 Editorial Crema (0 % IA)",
+      "video_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/trial_loop_6s/tl6_v2_modem_editorial_crema.mp4",
+      "cover_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/trial_loop_6s/tl6_v2_modem_editorial_crema_cover.jpg",
+      "audio_name": "MangoStore Loop · 5 Errores Módem V2",
+      "caption": "Envíaselo a quien todavía conecta el módem directo a la pared en Maracaibo 📡⚠️\n\nEvita estos 5 errores en cada bajón:\n• Regleta Protectora 6 Tomas + 4 USB: $14\n• Mini UPS Fibra Óptica (hasta 8 horas): $36\n• Inversor 200W para carro / Starlink: $35\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta LUZ y te enviamos precios y enlace directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #internetvenezuela #antiapagon #miniups #mangostoremcbo"
     },
     {
       "id": "v2-2026-12-26-st2_d3_02_llaves_8",
-      "enabled": false,
+      "enabled": true,
       "date_utc": "2026-12-26",
       "cron": "30 19 * * *",
       "vet_time": "3:30 PM VET",
       "type": "STORY",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d3_02_llaves_8.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st2_d3_02_llaves_8.jpg"
     },
     {
       "id": "v2-2026-12-26-trial-v62t_07_moto_segura_cb05_18",
@@ -471,44 +432,13 @@
     },
     {
       "id": "v2-2026-12-26-st2_d6_02_samsung_kingston",
-      "enabled": false,
+      "enabled": true,
       "date_utc": "2026-12-26",
       "cron": "30 23 * * *",
       "vet_time": "7:30 PM VET",
       "type": "STORY",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d6_02_samsung_kingston.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
-    },
-    {
-      "id": "v2-2026-12-27-c07_carros_motos_sin_colas",
-      "enabled": false,
-      "date_utc": "2026-12-27",
-      "cron": "0 15 * * *",
-      "vet_time": "11:00 AM VET",
-      "type": "CAROUSEL",
-      "is_ai_generated": false,
-      "image_urls": [
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c07_carros_motos_sin_colas/slide_01.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c07_carros_motos_sin_colas/slide_02.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c07_carros_motos_sin_colas/slide_03.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c07_carros_motos_sin_colas/slide_04.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c07_carros_motos_sin_colas/slide_05.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c07_carros_motos_sin_colas/slide_06.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c07_carros_motos_sin_colas/slide_07.jpg"
-      ],
-      "caption": "Todo lo práctico para tu carro o moto con envío a toda Venezuela 🚗🏍️🔥\n\n• Hidrojet Portátil Inalámbrico con Espumero: $39\n• Aspiradora Inalámbrica 2 en 1: $16\n• Combo Moto Segura 2 en 1: $19 ($21 → $19)\n• Intercomunicador Bluetooth para Casco: $29\n• Transmisor FM Bluetooth + Carga Rápida: $9\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta CARRO y te enviamos el enlace directo por privado.\nDelivery Maracaibo · Envíos MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #carrosvenezuela #motosvenezuela #hidrojet #mangostoremcbo",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
-    },
-    {
-      "id": "v21-2026-12-27-0_17_x_x_x-st21_prod_05_powerbank_20k",
-      "enabled": true,
-      "date_utc": "2026-12-27",
-      "cron": "0 17 * * *",
-      "vet_time": "1:00 PM VET",
-      "type": "STORY",
-      "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_prod_05_powerbank_20k.jpg"
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st2_d6_02_samsung_kingston.jpg"
     },
     {
       "id": "v21-2026-12-27-30_13_x_x_x-st21_enc_05_regalo_15",
@@ -518,18 +448,64 @@
       "vet_time": "9:30 AM VET",
       "type": "STORY",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_enc_05_regalo_15.jpg"
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_enc_05_regalo_15.jpg"
+    },
+    {
+      "id": "v2-2026-12-27-c07_carros_motos_sin_colas",
+      "enabled": true,
+      "date_utc": "2026-12-27",
+      "cron": "0 15 * * *",
+      "vet_time": "11:00 AM VET",
+      "type": "CAROUSEL",
+      "is_ai_generated": false,
+      "image_urls": [
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c07_carros_motos_sin_colas/slide_01.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c07_carros_motos_sin_colas/slide_02.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c07_carros_motos_sin_colas/slide_03.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c07_carros_motos_sin_colas/slide_04.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c07_carros_motos_sin_colas/slide_05.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c07_carros_motos_sin_colas/slide_06.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c07_carros_motos_sin_colas/slide_07.jpg"
+      ],
+      "caption": "Todo lo práctico para tu carro o moto con envío a toda Venezuela 🚗🏍️🔥\n\n• Hidrojet Portátil Inalámbrico con Espumero: $39\n• Aspiradora Inalámbrica 2 en 1: $16\n• Combo Moto Segura 2 en 1: $19 ($21 → $19)\n• Intercomunicador Bluetooth para Casco: $29\n• Transmisor FM Bluetooth + Carga Rápida: $9\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta CARRO y te enviamos el enlace directo por privado.\nDelivery Maracaibo · Envíos MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #carrosvenezuela #motosvenezuela #hidrojet #mangostoremcbo",
+      "dm_keyword": "CARRO"
+    },
+    {
+      "id": "v21-2026-12-27-0_17_x_x_x-st21_prod_05_powerbank_20k",
+      "enabled": true,
+      "date_utc": "2026-12-27",
+      "cron": "0 17 * * *",
+      "vet_time": "1:00 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_prod_05_powerbank_20k.jpg"
+    },
+    {
+      "id": "v23-2026-12-27-trial-tl6_v3_wifi_contraste_dorado",
+      "enabled": true,
+      "date_utc": "2026-12-27",
+      "cron": "0 18 * * *",
+      "vet_time": "2:00 PM VET",
+      "type": "TRIAL_REEL",
+      "graduation_strategy": "MANUAL",
+      "is_ai_generated": false,
+      "content_origin": "editorial_no_ai",
+      "dm_keyword": "LUZ",
+      "note": "Trial Loop 6s v1.7.1 · V3 Contraste Dorado (0 % IA)",
+      "video_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/trial_loop_6s/tl6_v3_wifi_contraste_dorado.mp4",
+      "cover_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/trial_loop_6s/tl6_v3_wifi_contraste_dorado_cover.jpg",
+      "audio_name": "MangoStore Loop · Checklist Wi-Fi V3",
+      "caption": "Guarda este checklist real para que el próximo apagón no te tumbe el Wi-Fi ni el trabajo 🔋⚡\n\n• Regleta Protectora 6 Tomas + 4 USB: $14\n• Mini UPS Fibra Óptica (hasta 8 horas): $36\n• Combo Anti-Apagón Pro (Mini UPS + Ventilador): $45 (llevas $48 por $45)\n• Inversor 200W para carro / Starlink: $35\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta LUZ y te pasamos disponibilidad hoy directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #zulia #comboantiapagon #tecnologiavenezuela #mangostoremcbo"
     },
     {
       "id": "v2-2026-12-27-st2_d7_01_encuesta_hidrojet",
-      "enabled": false,
+      "enabled": true,
       "date_utc": "2026-12-27",
       "cron": "30 19 * * *",
       "vet_time": "3:30 PM VET",
       "type": "STORY",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d7_01_encuesta_hidrojet.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st2_d7_01_encuesta_hidrojet.jpg"
     },
     {
       "id": "v2-2026-12-27-trial-v62t_08_cuello_masajeador18_g63",
@@ -564,36 +540,29 @@
     },
     {
       "id": "v2-2026-12-27-st2_d7_02_combo_moto",
-      "enabled": false,
+      "enabled": true,
       "date_utc": "2026-12-27",
       "cron": "30 23 * * *",
       "vet_time": "7:30 PM VET",
       "type": "STORY",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d7_02_combo_moto.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st2_d7_02_combo_moto.jpg"
     },
     {
-      "id": "v2-2026-12-28-st2_d6_01_combo_apple",
-      "enabled": false,
-      "date_utc": "2026-12-28",
-      "cron": "0 15 * * *",
-      "vet_time": "11:00 AM VET",
-      "type": "STORY",
+      "id": "v24-2026-12-27-reel-tl6_v1_modem_nocturno",
+      "enabled": true,
+      "date_utc": "2026-12-27",
+      "cron": "30 23 * * *",
+      "vet_time": "7:30 PM VET",
+      "type": "REEL",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d6_01_combo_apple.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
-    },
-    {
-      "id": "v21-2026-12-28-0_17_x_x_x-st21_prod_06_jbl_grip",
-      "enabled": false,
-      "date_utc": "2026-12-28",
-      "cron": "0 17 * * *",
-      "vet_time": "1:00 PM VET",
-      "type": "STORY",
-      "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_prod_06_jbl_grip.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
+      "content_origin": "editorial_no_ai",
+      "dm_keyword": "LUZ",
+      "note": "Trial Loop 6s v1.7.1 · V1 Nocturno Esmeralda (0 % IA)",
+      "video_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/trial_loop_6s/tl6_v1_modem_nocturno.mp4",
+      "cover_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/trial_loop_6s/tl6_v1_modem_nocturno_cover.jpg",
+      "audio_name": "MangoStore Loop · Guía Anti-Bajón V1",
+      "caption": "Guarda estos 5 pasos antes del próximo bajón en Maracaibo ⚡📡\n\n• Regleta Protectora 6 Tomas + 4 USB: $14\n• Mini UPS Fibra Óptica (hasta 8 horas): $36\n• Combo Anti-Apagón Pro (Mini UPS + Ventilador): $45 (llevas $48 por $45)\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta LUZ y te enviamos precios y stock hoy directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #zulia #miniups #fibraoptica #mangostoremcbo"
     },
     {
       "id": "v21-2026-12-28-30_13_x_x_x-st21_enc_06_oficina_pc",
@@ -603,7 +572,27 @@
       "vet_time": "9:30 AM VET",
       "type": "STORY",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_enc_06_oficina_pc.jpg"
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_enc_06_oficina_pc.jpg"
+    },
+    {
+      "id": "v2-2026-12-28-st2_d6_01_combo_apple",
+      "enabled": true,
+      "date_utc": "2026-12-28",
+      "cron": "0 15 * * *",
+      "vet_time": "11:00 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st2_d6_01_combo_apple.jpg"
+    },
+    {
+      "id": "v21-2026-12-28-0_17_x_x_x-st21_prod_06_jbl_grip",
+      "enabled": true,
+      "date_utc": "2026-12-28",
+      "cron": "0 17 * * *",
+      "vet_time": "1:00 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_prod_06_jbl_grip.jpg"
     },
     {
       "id": "v2-2026-12-28-st2_d5_01_encuesta_masaje",
@@ -613,7 +602,7 @@
       "vet_time": "3:30 PM VET",
       "type": "STORY",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d5_01_encuesta_masaje.jpg"
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st2_d5_01_encuesta_masaje.jpg"
     },
     {
       "id": "v2-2026-12-28-trial-v62t_10_carga_apple35_philips17",
@@ -633,6 +622,23 @@
       "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
     },
     {
+      "id": "v24-2026-12-28-trial-tl6_v4_mito_vs_realidad",
+      "enabled": true,
+      "date_utc": "2026-12-28",
+      "cron": "30 19 * * *",
+      "vet_time": "3:30 PM VET",
+      "type": "TRIAL_REEL",
+      "graduation_strategy": "MANUAL",
+      "is_ai_generated": false,
+      "content_origin": "editorial_no_ai",
+      "dm_keyword": "LUZ",
+      "note": "Trial Loop 6s v1.7.1 · V4 Mito vs Realidad 2 Col (0 % IA)",
+      "video_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/trial_loop_6s/tl6_v4_mito_vs_realidad.mp4",
+      "cover_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/trial_loop_6s/tl6_v4_mito_vs_realidad_cover.jpg",
+      "audio_name": "MangoStore Loop · Mito vs Realidad V4",
+      "caption": "Mito vs. Realidad en un apagón en Maracaibo ⚡📡 (guárdalo antes del próximo bajón)\n\n• Regleta Protectora 6 Tomas + 4 USB: $14\n• Mini UPS Fibra Óptica (hasta 8 horas): $36\n• Combo Anti-Apagón Pro (Mini UPS + Ventilador): $45 (llevas $48 por $45)\n• Inversor 200W para carro / Starlink: $35\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta LUZ y te enviamos precios y stock hoy directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #zulia #antiapagon #miniups #mangostoremcbo"
+    },
+    {
       "id": "v2-2026-12-28-reel-v62t_08_cuello_masajeador18_g63",
       "enabled": true,
       "date_utc": "2026-12-28",
@@ -648,56 +654,53 @@
     },
     {
       "id": "v21-2026-12-28-30_23_x_x_x-st21_conf_01_envios_nac",
-      "enabled": false,
+      "enabled": true,
       "date_utc": "2026-12-28",
       "cron": "30 23 * * *",
       "vet_time": "7:30 PM VET",
       "type": "STORY",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_conf_01_envios_nac.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_conf_01_envios_nac.jpg"
+    },
+    {
+      "id": "v21-2026-12-29-30_13_x_x_x-st2_d1_01_encuesta_apagon",
+      "enabled": true,
+      "date_utc": "2026-12-29",
+      "cron": "30 13 * * *",
+      "vet_time": "9:30 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st2_d1_01_encuesta_apagon.jpg"
     },
     {
       "id": "v2-2026-12-29-c05_hogar_smart_sin_tecnicos",
-      "enabled": false,
+      "enabled": true,
       "date_utc": "2026-12-29",
       "cron": "0 15 * * *",
       "vet_time": "11:00 AM VET",
       "type": "CAROUSEL",
       "is_ai_generated": false,
       "image_urls": [
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c05_hogar_smart_sin_tecnicos/slide_01.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c05_hogar_smart_sin_tecnicos/slide_02.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c05_hogar_smart_sin_tecnicos/slide_03.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c05_hogar_smart_sin_tecnicos/slide_04.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c05_hogar_smart_sin_tecnicos/slide_05.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c05_hogar_smart_sin_tecnicos/slide_06.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c05_hogar_smart_sin_tecnicos/slide_07.jpg"
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c05_hogar_smart_sin_tecnicos/slide_01.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c05_hogar_smart_sin_tecnicos/slide_02.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c05_hogar_smart_sin_tecnicos/slide_03.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c05_hogar_smart_sin_tecnicos/slide_04.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c05_hogar_smart_sin_tecnicos/slide_05.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c05_hogar_smart_sin_tecnicos/slide_06.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c05_hogar_smart_sin_tecnicos/slide_07.jpg"
       ],
       "caption": "No necesitas electricista para modernizar y vigilar tu casa desde el celular 🏠💡\n\n• Combo Casa Smart Alexa (Echo Pop + Bombillo): $58 ($61 → $58)\n• Cámara Bombillo Wi-Fi 360°: $25\n• Cámara Exterior Giratoria Full HD: $29\n• Reflector Solar Exterior con Sensor: $15\n• Combo Casa Práctica 3 en 1: $39 ($42 → $39)\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta COMBO y te enviamos el enlace directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #casainteligente #seguridadhogar #alexa #mangostoremcbo",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
+      "dm_keyword": "COMBO"
     },
     {
       "id": "v21-2026-12-29-0_17_x_x_x-st21_prod_07_switch2_ctrl",
-      "enabled": false,
+      "enabled": true,
       "date_utc": "2026-12-29",
       "cron": "0 17 * * *",
       "vet_time": "1:00 PM VET",
       "type": "STORY",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_prod_07_switch2_ctrl.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
-    },
-    {
-      "id": "v21-2026-12-29-30_13_x_x_x-st2_d1_01_encuesta_apagon",
-      "enabled": false,
-      "date_utc": "2026-12-29",
-      "cron": "30 13 * * *",
-      "vet_time": "9:30 AM VET",
-      "type": "STORY",
-      "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d1_01_encuesta_apagon.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_prod_07_switch2_ctrl.jpg"
     },
     {
       "id": "v2-2026-12-29-st2_d2_01_creador_cb06",
@@ -707,7 +710,7 @@
       "vet_time": "3:30 PM VET",
       "type": "STORY",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d2_01_creador_cb06.jpg"
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st2_d2_01_creador_cb06.jpg"
     },
     {
       "id": "v2-2026-12-29-trial-v62t_01_creador_cb06_28",
@@ -742,67 +745,63 @@
     },
     {
       "id": "v2-2026-12-29-st2_d1_02_cierre_confianza",
-      "enabled": false,
+      "enabled": true,
       "date_utc": "2026-12-29",
       "cron": "30 23 * * *",
       "vet_time": "7:30 PM VET",
       "type": "STORY",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d1_02_cierre_confianza.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st2_d1_02_cierre_confianza.jpg"
+    },
+    {
+      "id": "v21-2026-12-30-30_13_x_x_x-st2_d3_01_encuesta_gaming",
+      "enabled": true,
+      "date_utc": "2026-12-30",
+      "cron": "30 13 * * *",
+      "vet_time": "9:30 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st2_d3_01_encuesta_gaming.jpg"
     },
     {
       "id": "v2-2026-12-30-c06_creadores_y_oficina_pro",
-      "enabled": false,
+      "enabled": true,
       "date_utc": "2026-12-30",
       "cron": "0 15 * * *",
       "vet_time": "11:00 AM VET",
       "type": "CAROUSEL",
       "is_ai_generated": false,
       "image_urls": [
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c06_creadores_y_oficina_pro/slide_01.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c06_creadores_y_oficina_pro/slide_02.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c06_creadores_y_oficina_pro/slide_03.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c06_creadores_y_oficina_pro/slide_04.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c06_creadores_y_oficina_pro/slide_05.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c06_creadores_y_oficina_pro/slide_06.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c06_creadores_y_oficina_pro/slide_07.jpg"
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c06_creadores_y_oficina_pro/slide_01.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c06_creadores_y_oficina_pro/slide_02.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c06_creadores_y_oficina_pro/slide_03.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c06_creadores_y_oficina_pro/slide_04.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c06_creadores_y_oficina_pro/slide_05.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c06_creadores_y_oficina_pro/slide_06.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c06_creadores_y_oficina_pro/slide_07.jpg"
       ],
       "caption": "Si vendes por redes, estudias o trabajas remoto, guarda este equipo esencial 🎙️💻\n\n• Combo Creador (Aro LED 26 cm + 2 Mics Solapa): $28 ($31 → $28)\n• Combo Fibra Wi-Fi 6 Linksys + Roku 4K+: $81 ($85 → $81)\n• Pendrive Kingston 128 GB Tipo C Original: $18\n• Cargador Samsung 25W Original: $21 (con cable $31)\n• Audífonos Diadema P9 Max Bluetooth: $14\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta COMBO y te enviamos el catálogo directo por privado.\nDelivery Maracaibo · Envíos MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #creadoresdecontenido #oficinaencasa #wifi6 #mangostoremcbo",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
+      "dm_keyword": "COMBO"
     },
     {
       "id": "v21-2026-12-30-0_17_x_x_x-st21_prod_08_camara_ext",
-      "enabled": false,
+      "enabled": true,
       "date_utc": "2026-12-30",
       "cron": "0 17 * * *",
       "vet_time": "1:00 PM VET",
       "type": "STORY",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_prod_08_camara_ext.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
-    },
-    {
-      "id": "v21-2026-12-30-30_13_x_x_x-st2_d3_01_encuesta_gaming",
-      "enabled": false,
-      "date_utc": "2026-12-30",
-      "cron": "30 13 * * *",
-      "vet_time": "9:30 AM VET",
-      "type": "STORY",
-      "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d3_01_encuesta_gaming.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_prod_08_camara_ext.jpg"
     },
     {
       "id": "v2-2026-12-30-st2_d4_01_fibra_ups",
-      "enabled": false,
+      "enabled": true,
       "date_utc": "2026-12-30",
       "cron": "30 19 * * *",
       "vet_time": "3:30 PM VET",
       "type": "STORY",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d4_01_fibra_ups.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st2_d4_01_fibra_ups.jpg"
     },
     {
       "id": "v2-2026-12-30-trial-v62t_02_auto_inversor27_hidrojet33",
@@ -822,37 +821,31 @@
       "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
     },
     {
+      "id": "v24-2026-12-30-trial-tl6_v1_modem_nocturno",
+      "enabled": true,
+      "date_utc": "2026-12-30",
+      "cron": "30 19 * * *",
+      "vet_time": "3:30 PM VET",
+      "type": "TRIAL_REEL",
+      "graduation_strategy": "MANUAL",
+      "is_ai_generated": false,
+      "content_origin": "editorial_no_ai",
+      "dm_keyword": "LUZ",
+      "note": "Trial Loop 6s v1.7.1 · V1 Nocturno Esmeralda (0 % IA)",
+      "video_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/trial_loop_6s/tl6_v1_modem_nocturno.mp4",
+      "cover_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/trial_loop_6s/tl6_v1_modem_nocturno_cover.jpg",
+      "audio_name": "MangoStore Loop · Guía Anti-Bajón V1",
+      "caption": "Guarda estos 5 pasos antes del próximo bajón en Maracaibo ⚡📡\n\n• Regleta Protectora 6 Tomas + 4 USB: $14\n• Mini UPS Fibra Óptica (hasta 8 horas): $36\n• Combo Anti-Apagón Pro (Mini UPS + Ventilador): $45 (llevas $48 por $45)\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta LUZ y te enviamos precios y stock hoy directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #zulia #miniups #fibraoptica #mangostoremcbo"
+    },
+    {
       "id": "v2-2026-12-30-st2_d6_02_samsung_kingston",
-      "enabled": false,
+      "enabled": true,
       "date_utc": "2026-12-30",
       "cron": "30 23 * * *",
       "vet_time": "7:30 PM VET",
       "type": "STORY",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d6_02_samsung_kingston.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
-    },
-    {
-      "id": "v2-2026-12-31-st2_d6_01_combo_apple",
-      "enabled": false,
-      "date_utc": "2026-12-31",
-      "cron": "0 15 * * *",
-      "vet_time": "11:00 AM VET",
-      "type": "STORY",
-      "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d6_01_combo_apple.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
-    },
-    {
-      "id": "v21-2026-12-31-0_17_x_x_x-st21_cb_01_alexa",
-      "enabled": false,
-      "date_utc": "2026-12-31",
-      "cron": "0 17 * * *",
-      "vet_time": "1:00 PM VET",
-      "type": "STORY",
-      "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_cb_01_alexa.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st2_d6_02_samsung_kingston.jpg"
     },
     {
       "id": "v21-2026-12-31-30_13_x_x_x-st2_d5_01_encuesta_masaje",
@@ -862,7 +855,47 @@
       "vet_time": "9:30 AM VET",
       "type": "STORY",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d5_01_encuesta_masaje.jpg"
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st2_d5_01_encuesta_masaje.jpg"
+    },
+    {
+      "id": "v2-2026-12-31-st2_d6_01_combo_apple",
+      "enabled": true,
+      "date_utc": "2026-12-31",
+      "cron": "0 15 * * *",
+      "vet_time": "11:00 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st2_d6_01_combo_apple.jpg"
+    },
+    {
+      "id": "v2-2026-12-31-c03_regalos_bajo_20",
+      "enabled": true,
+      "date_utc": "2026-12-31",
+      "cron": "0 16 * * *",
+      "vet_time": "12:00 PM VET",
+      "type": "CAROUSEL",
+      "is_ai_generated": false,
+      "image_urls": [
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c03_regalos_bajo_20/slide_01.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c03_regalos_bajo_20/slide_02.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c03_regalos_bajo_20/slide_03.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c03_regalos_bajo_20/slide_04.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c03_regalos_bajo_20/slide_05.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c03_regalos_bajo_20/slide_06.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c03_regalos_bajo_20/slide_07.jpg"
+      ],
+      "caption": "Guarda estas 5 ideas de regalo útil por menos de $20 (desde $8) 🎁✨\n\n• Masajeador de Cuello con Calor USB-C: $18\n• Proyector Astronauta de Galaxia: $17\n• Lámpara Corneta Inteligente G63: $17\n• Llavero Air Tracker (Apple Find My): $10\n• Dispensador Eléctrico de Agua: $8\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta REGALO y te enviamos el enlace directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #regalosvenezuela #gadgetsutiles #regalosoriginales #mangostoremcbo",
+      "dm_keyword": "REGALO"
+    },
+    {
+      "id": "v21-2026-12-31-0_17_x_x_x-st21_cb_01_alexa",
+      "enabled": true,
+      "date_utc": "2026-12-31",
+      "cron": "0 17 * * *",
+      "vet_time": "1:00 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_cb_01_alexa.jpg"
     },
     {
       "id": "v2-2026-12-31-trial-v62t_03_gamer_ps4_15_ps5_52",
@@ -889,7 +922,24 @@
       "vet_time": "3:30 PM VET",
       "type": "STORY",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_conf_02_delivery_mcbo.jpg"
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_conf_02_delivery_mcbo.jpg"
+    },
+    {
+      "id": "v24-2026-12-31-trial-tl6_v3_wifi_contraste_dorado",
+      "enabled": true,
+      "date_utc": "2026-12-31",
+      "cron": "30 19 * * *",
+      "vet_time": "3:30 PM VET",
+      "type": "TRIAL_REEL",
+      "graduation_strategy": "MANUAL",
+      "is_ai_generated": false,
+      "content_origin": "editorial_no_ai",
+      "dm_keyword": "LUZ",
+      "note": "Trial Loop 6s v1.7.1 · V3 Contraste Dorado (0 % IA)",
+      "video_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/trial_loop_6s/tl6_v3_wifi_contraste_dorado.mp4",
+      "cover_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/trial_loop_6s/tl6_v3_wifi_contraste_dorado_cover.jpg",
+      "audio_name": "MangoStore Loop · Checklist Wi-Fi V3",
+      "caption": "Guarda este checklist real para que el próximo apagón no te tumbe el Wi-Fi ni el trabajo 🔋⚡\n\n• Regleta Protectora 6 Tomas + 4 USB: $14\n• Mini UPS Fibra Óptica (hasta 8 horas): $36\n• Combo Anti-Apagón Pro (Mini UPS + Ventilador): $45 (llevas $48 por $45)\n• Inversor 200W para carro / Starlink: $35\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta LUZ y te pasamos disponibilidad hoy directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #zulia #comboantiapagon #tecnologiavenezuela #mangostoremcbo"
     },
     {
       "id": "v2-2026-12-31-reel-v62t_10_carga_apple35_philips17",
@@ -908,18 +958,43 @@
     },
     {
       "id": "v2-2026-12-31-st2_d1_01_encuesta_apagon",
-      "enabled": false,
+      "enabled": true,
       "date_utc": "2026-12-31",
       "cron": "30 23 * * *",
       "vet_time": "7:30 PM VET",
       "type": "STORY",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d1_01_encuesta_apagon.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st2_d1_01_encuesta_apagon.jpg"
+    },
+    {
+      "id": "v24-2026-12-31-reel-tl6_v2_modem_editorial_crema",
+      "enabled": true,
+      "date_utc": "2026-12-31",
+      "cron": "30 23 * * *",
+      "vet_time": "7:30 PM VET",
+      "type": "REEL",
+      "is_ai_generated": false,
+      "content_origin": "editorial_no_ai",
+      "dm_keyword": "LUZ",
+      "note": "Trial Loop 6s v1.7.1 · V2 Editorial Crema (0 % IA)",
+      "video_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/trial_loop_6s/tl6_v2_modem_editorial_crema.mp4",
+      "cover_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/trial_loop_6s/tl6_v2_modem_editorial_crema_cover.jpg",
+      "audio_name": "MangoStore Loop · 5 Errores Módem V2",
+      "caption": "Envíaselo a quien todavía conecta el módem directo a la pared en Maracaibo 📡⚠️\n\nEvita estos 5 errores en cada bajón:\n• Regleta Protectora 6 Tomas + 4 USB: $14\n• Mini UPS Fibra Óptica (hasta 8 horas): $36\n• Inversor 200W para carro / Starlink: $35\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta LUZ y te enviamos precios y enlace directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #internetvenezuela #antiapagon #miniups #mangostoremcbo"
+    },
+    {
+      "id": "v21-2027-01-01-30_13_x_x_x-st2_d7_01_encuesta_hidrojet",
+      "enabled": true,
+      "date_utc": "2027-01-01",
+      "cron": "30 13 * * *",
+      "vet_time": "9:30 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st2_d7_01_encuesta_hidrojet.jpg"
     },
     {
       "id": "v22-2027-01-01-c08_guia_proteger_modem_bajon",
-      "enabled": false,
+      "enabled": true,
       "date_utc": "2027-01-01",
       "cron": "0 15 * * *",
       "vet_time": "11:00 AM VET",
@@ -927,49 +1002,52 @@
       "is_ai_generated": false,
       "dm_keyword": "LUZ",
       "image_urls": [
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c08_guia_proteger_modem_bajon/slide_01.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c08_guia_proteger_modem_bajon/slide_02.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c08_guia_proteger_modem_bajon/slide_03.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c08_guia_proteger_modem_bajon/slide_04.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c08_guia_proteger_modem_bajon/slide_05.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c08_guia_proteger_modem_bajon/slide_06.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c08_guia_proteger_modem_bajon/slide_07.jpg"
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c08_guia_proteger_modem_bajon/slide_01.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c08_guia_proteger_modem_bajon/slide_02.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c08_guia_proteger_modem_bajon/slide_03.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c08_guia_proteger_modem_bajon/slide_04.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c08_guia_proteger_modem_bajon/slide_05.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c08_guia_proteger_modem_bajon/slide_06.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c08_guia_proteger_modem_bajon/slide_07.jpg"
       ],
-      "caption": "Guarda esta guía real para no quemar tu módem ni quedarte sin Wi-Fi en el próximo bajón en Maracaibo ⚡📡\n\n1. Corta el pico de retorno → Regleta Protectora 6 Tomas + 4 USB: $14\n2. Evita apagados bruscos → Mini UPS Fibra (hasta 8 horas): $36\n3. Libera tu fibra óptica → Router Linksys AX2200 Wi-Fi 6: $43\n4. Plan B en cortes largos → Inversor 200W para carro / Starlink: $35\n5. Kit completo → Combo Anti-Apagón Pro (Mini UPS + Ventilador): $45 (llevas $48 por $45)\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta LUZ y nuestro sistema te envía precios y disponibilidad directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #zulia #miniups #fibraoptica #mangostoremcbo",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
-    },
-    {
-      "id": "v21-2027-01-01-0_17_x_x_x-st21_cb_02_casa_practica",
-      "enabled": false,
-      "date_utc": "2027-01-01",
-      "cron": "0 17 * * *",
-      "vet_time": "1:00 PM VET",
-      "type": "STORY",
-      "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_cb_02_casa_practica.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
-    },
-    {
-      "id": "v21-2027-01-01-30_13_x_x_x-st2_d7_01_encuesta_hidrojet",
-      "enabled": false,
-      "date_utc": "2027-01-01",
-      "cron": "30 13 * * *",
-      "vet_time": "9:30 AM VET",
-      "type": "STORY",
-      "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st2_d7_01_encuesta_hidrojet.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
+      "caption": "Guarda esta guía real para no quemar tu módem ni quedarte sin Wi-Fi en el próximo bajón en Maracaibo ⚡📡\n\n1. Corta el pico de retorno → Regleta Protectora 6 Tomas + 4 USB: $14\n2. Evita apagados bruscos → Mini UPS Fibra (hasta 8 horas): $36\n3. Libera tu fibra óptica → Router Linksys AX2200 Wi-Fi 6: $43\n4. Plan B en cortes largos → Inversor 200W para carro / Starlink: $35\n5. Kit completo → Combo Anti-Apagón Pro (Mini UPS + Ventilador): $45 (llevas $48 por $45)\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta LUZ y nuestro sistema te envía precios y disponibilidad directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #zulia #miniups #fibraoptica #mangostoremcbo"
     },
     {
       "id": "v21-2027-01-01-0_15_x_x_x-st21_conf_03_pagos_bs_usd",
-      "enabled": false,
+      "enabled": true,
       "date_utc": "2027-01-01",
       "cron": "30 15 * * *",
       "vet_time": "11:30 AM VET",
       "type": "STORY",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_conf_03_pagos_bs_usd.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_conf_03_pagos_bs_usd.jpg"
+    },
+    {
+      "id": "v21-2027-01-01-0_17_x_x_x-st21_cb_02_casa_practica",
+      "enabled": true,
+      "date_utc": "2027-01-01",
+      "cron": "0 17 * * *",
+      "vet_time": "1:00 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_cb_02_casa_practica.jpg"
+    },
+    {
+      "id": "v24-2027-01-01-trial-tl6_v4_mito_vs_realidad",
+      "enabled": true,
+      "date_utc": "2027-01-01",
+      "cron": "0 18 * * *",
+      "vet_time": "2:00 PM VET",
+      "type": "TRIAL_REEL",
+      "graduation_strategy": "MANUAL",
+      "is_ai_generated": false,
+      "content_origin": "editorial_no_ai",
+      "dm_keyword": "LUZ",
+      "note": "Trial Loop 6s v1.7.1 · V4 Mito vs Realidad 2 Col (0 % IA)",
+      "video_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/trial_loop_6s/tl6_v4_mito_vs_realidad.mp4",
+      "cover_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/trial_loop_6s/tl6_v4_mito_vs_realidad_cover.jpg",
+      "audio_name": "MangoStore Loop · Mito vs Realidad V4",
+      "caption": "Mito vs. Realidad en un apagón en Maracaibo ⚡📡 (guárdalo antes del próximo bajón)\n\n• Regleta Protectora 6 Tomas + 4 USB: $14\n• Mini UPS Fibra Óptica (hasta 8 horas): $36\n• Combo Anti-Apagón Pro (Mini UPS + Ventilador): $45 (llevas $48 por $45)\n• Inversor 200W para carro / Starlink: $35\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta LUZ y te enviamos precios y stock hoy directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #zulia #antiapagon #miniups #mangostoremcbo"
     },
     {
       "id": "v21-2027-01-01-30_19_x_x_x-st21_conf_04_catalogo_69",
@@ -979,7 +1057,7 @@
       "vet_time": "3:30 PM VET",
       "type": "STORY",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_conf_04_catalogo_69.jpg"
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_conf_04_catalogo_69.jpg"
     },
     {
       "id": "v2-2027-01-01-reel-v62t_05_llaves_tracker8_kit6",
@@ -1004,11 +1082,21 @@
       "vet_time": "7:30 PM VET",
       "type": "STORY",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_conf_05_garantia_dm.jpg"
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_conf_05_garantia_dm.jpg"
+    },
+    {
+      "id": "v21-2027-01-02-30_13_x_x_x-st21_enc_02_ps5_cual",
+      "enabled": true,
+      "date_utc": "2027-01-02",
+      "cron": "30 13 * * *",
+      "vet_time": "9:30 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_enc_02_ps5_cual.jpg"
     },
     {
       "id": "v22-2027-01-02-c09_cuanto_cuesta_armar_kit_mcbo",
-      "enabled": false,
+      "enabled": true,
       "date_utc": "2027-01-02",
       "cron": "0 15 * * *",
       "vet_time": "11:00 AM VET",
@@ -1016,60 +1104,62 @@
       "is_ai_generated": false,
       "dm_keyword": "COMBO",
       "image_urls": [
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c09_cuanto_cuesta_armar_kit_mcbo/slide_01.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c09_cuanto_cuesta_armar_kit_mcbo/slide_02.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c09_cuanto_cuesta_armar_kit_mcbo/slide_03.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c09_cuanto_cuesta_armar_kit_mcbo/slide_04.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c09_cuanto_cuesta_armar_kit_mcbo/slide_05.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c09_cuanto_cuesta_armar_kit_mcbo/slide_06.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c09_cuanto_cuesta_armar_kit_mcbo/slide_07.jpg"
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c09_cuanto_cuesta_armar_kit_mcbo/slide_01.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c09_cuanto_cuesta_armar_kit_mcbo/slide_02.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c09_cuanto_cuesta_armar_kit_mcbo/slide_03.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c09_cuanto_cuesta_armar_kit_mcbo/slide_04.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c09_cuanto_cuesta_armar_kit_mcbo/slide_05.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c09_cuanto_cuesta_armar_kit_mcbo/slide_06.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c09_cuanto_cuesta_armar_kit_mcbo/slide_07.jpg"
       ],
-      "caption": "Guarda esta tabla de 5 presupuestos reales en Maracaibo (todos con ahorro verificado sobre nuestros precios individuales) 📊🔥\n\n• Presupuesto $19 → Kit Moto Segura 2 en 1 (llevas $21 por $19)\n• Presupuesto $28 → Kit Creador Aro + 2 Mics (llevas $31 por $28)\n• Presupuesto $39 → Kit Casa Práctica 3 en 1 (llevas $42 por $39)\n• Presupuesto $46 → Kit Setup Gamer RGB 3 en 1 (llevas $50 por $46)\n• Presupuesto $81 → Kit Wi-Fi 6 Linksys + Roku 4K+ (llevas $85 por $81)\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta COMBO y te enviamos la lista completa directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #tecnologiavenezuela #combos #presupuesto #mangostoremcbo",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
-    },
-    {
-      "id": "v21-2027-01-02-0_17_x_x_x-st21_cb_04_antiapagon",
-      "enabled": false,
-      "date_utc": "2027-01-02",
-      "cron": "0 17 * * *",
-      "vet_time": "1:00 PM VET",
-      "type": "STORY",
-      "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_cb_04_antiapagon.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
-    },
-    {
-      "id": "v21-2027-01-02-30_13_x_x_x-st21_enc_02_ps5_cual",
-      "enabled": false,
-      "date_utc": "2027-01-02",
-      "cron": "30 13 * * *",
-      "vet_time": "9:30 AM VET",
-      "type": "STORY",
-      "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_enc_02_ps5_cual.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
+      "caption": "Guarda esta tabla de 5 presupuestos reales en Maracaibo (todos con ahorro verificado sobre nuestros precios individuales) 📊🔥\n\n• Presupuesto $19 → Kit Moto Segura 2 en 1 (llevas $21 por $19)\n• Presupuesto $28 → Kit Creador Aro + 2 Mics (llevas $31 por $28)\n• Presupuesto $39 → Kit Casa Práctica 3 en 1 (llevas $42 por $39)\n• Presupuesto $46 → Kit Setup Gamer RGB 3 en 1 (llevas $50 por $46)\n• Presupuesto $81 → Kit Wi-Fi 6 Linksys + Roku 4K+ (llevas $85 por $81)\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta COMBO y te enviamos la lista completa directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #tecnologiavenezuela #combos #presupuesto #mangostoremcbo"
     },
     {
       "id": "v21-2027-01-02-0_15_x_x_x-st21_cb_01_alexa",
-      "enabled": false,
+      "enabled": true,
       "date_utc": "2027-01-02",
       "cron": "30 15 * * *",
       "vet_time": "11:30 AM VET",
       "type": "STORY",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_cb_01_alexa.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_cb_01_alexa.jpg"
+    },
+    {
+      "id": "v21-2027-01-02-0_17_x_x_x-st21_cb_04_antiapagon",
+      "enabled": true,
+      "date_utc": "2027-01-02",
+      "cron": "0 17 * * *",
+      "vet_time": "1:00 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_cb_04_antiapagon.jpg"
+    },
+    {
+      "id": "v24-2027-01-02-trial-tl6_v2_modem_editorial_crema",
+      "enabled": true,
+      "date_utc": "2027-01-02",
+      "cron": "0 18 * * *",
+      "vet_time": "2:00 PM VET",
+      "type": "TRIAL_REEL",
+      "graduation_strategy": "MANUAL",
+      "is_ai_generated": false,
+      "content_origin": "editorial_no_ai",
+      "dm_keyword": "LUZ",
+      "note": "Trial Loop 6s v1.7.1 · V2 Editorial Crema (0 % IA)",
+      "video_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/trial_loop_6s/tl6_v2_modem_editorial_crema.mp4",
+      "cover_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/trial_loop_6s/tl6_v2_modem_editorial_crema_cover.jpg",
+      "audio_name": "MangoStore Loop · 5 Errores Módem V2",
+      "caption": "Envíaselo a quien todavía conecta el módem directo a la pared en Maracaibo 📡⚠️\n\nEvita estos 5 errores en cada bajón:\n• Regleta Protectora 6 Tomas + 4 USB: $14\n• Mini UPS Fibra Óptica (hasta 8 horas): $36\n• Inversor 200W para carro / Starlink: $35\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta LUZ y te enviamos precios y enlace directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #internetvenezuela #antiapagon #miniups #mangostoremcbo"
     },
     {
       "id": "v21-2027-01-02-30_19_x_x_x-st21_cb_07_gamer_rgb",
-      "enabled": false,
+      "enabled": true,
       "date_utc": "2027-01-02",
       "cron": "30 19 * * *",
       "vet_time": "3:30 PM VET",
       "type": "STORY",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_cb_07_gamer_rgb.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_cb_07_gamer_rgb.jpg"
     },
     {
       "id": "v2-2027-01-02-reel-v62t_06_wifi_ups29_linksys36",
@@ -1088,18 +1178,27 @@
     },
     {
       "id": "v21-2027-01-02-30_23_x_x_x-st21_prod_01_sony_dualsense",
-      "enabled": false,
+      "enabled": true,
       "date_utc": "2027-01-02",
       "cron": "30 23 * * *",
       "vet_time": "7:30 PM VET",
       "type": "STORY",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_prod_01_sony_dualsense.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_prod_01_sony_dualsense.jpg"
+    },
+    {
+      "id": "v21-2027-01-03-30_13_x_x_x-st21_enc_04_apagon_prioridad",
+      "enabled": true,
+      "date_utc": "2027-01-03",
+      "cron": "30 13 * * *",
+      "vet_time": "9:30 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_enc_04_apagon_prioridad.jpg"
     },
     {
       "id": "v22-2027-01-03-c10_guia_cargador_original_vs_falso",
-      "enabled": false,
+      "enabled": true,
       "date_utc": "2027-01-03",
       "cron": "0 15 * * *",
       "vet_time": "11:00 AM VET",
@@ -1107,38 +1206,15 @@
       "is_ai_generated": false,
       "dm_keyword": "CARGADOR",
       "image_urls": [
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c10_guia_cargador_original_vs_falso/slide_01.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c10_guia_cargador_original_vs_falso/slide_02.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c10_guia_cargador_original_vs_falso/slide_03.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c10_guia_cargador_original_vs_falso/slide_04.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c10_guia_cargador_original_vs_falso/slide_05.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c10_guia_cargador_original_vs_falso/slide_06.jpg",
-        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/carousels/c10_guia_cargador_original_vs_falso/slide_07.jpg"
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c10_guia_cargador_original_vs_falso/slide_01.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c10_guia_cargador_original_vs_falso/slide_02.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c10_guia_cargador_original_vs_falso/slide_03.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c10_guia_cargador_original_vs_falso/slide_04.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c10_guia_cargador_original_vs_falso/slide_05.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c10_guia_cargador_original_vs_falso/slide_06.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c10_guia_cargador_original_vs_falso/slide_07.jpg"
       ],
-      "caption": "Envíaselo a quien todavía carga el teléfono con un cubo que quema o un cable pelado 🔋⚠️\n\n3 señales de alerta real: cubo que hierve/zumba, carga eterna o pantalla táctil loca al enchufar.\n\nOpciones seguras y originales en stock hoy:\n• Cargador Samsung 25W Original USB-C: $21 (con cable $31)\n• Cargador Philips 60W GaN Original + Cable 2 m: $22\n• Cargador Apple 20W USB-C Original: $24\n• Combo Carga Apple Original (Cubo + Cable 1 m): $46 (llevas $49 por $46)\n• Power Bank MagSafe 10.000 mAh: $23 · Power Bank 20.000 mAh: $25\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta CARGADOR y recibe precios y enlace directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #cargadororiginal #iphonevenezuela #samsungvenezuela #mangostoremcbo",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
-    },
-    {
-      "id": "v21-2027-01-03-0_17_x_x_x-st21_cb_07_gamer_rgb",
-      "enabled": false,
-      "date_utc": "2027-01-03",
-      "cron": "0 17 * * *",
-      "vet_time": "1:00 PM VET",
-      "type": "STORY",
-      "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_cb_07_gamer_rgb.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
-    },
-    {
-      "id": "v21-2027-01-03-30_13_x_x_x-st21_enc_04_apagon_prioridad",
-      "enabled": false,
-      "date_utc": "2027-01-03",
-      "cron": "30 13 * * *",
-      "vet_time": "9:30 AM VET",
-      "type": "STORY",
-      "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_enc_04_apagon_prioridad.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
+      "caption": "Envíaselo a quien todavía carga el teléfono con un cubo que quema o un cable pelado 🔋⚠️\n\n3 señales de alerta real: cubo que hierve/zumba, carga eterna o pantalla táctil loca al enchufar.\n\nOpciones seguras y originales en stock hoy:\n• Cargador Samsung 25W Original USB-C: $21 (con cable $31)\n• Cargador Philips 60W GaN Original + Cable 2 m: $22\n• Cargador Apple 20W USB-C Original: $24\n• Combo Carga Apple Original (Cubo + Cable 1 m): $46 (llevas $49 por $46)\n• Power Bank MagSafe 10.000 mAh: $23 · Power Bank 20.000 mAh: $25\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta CARGADOR y recibe precios y enlace directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #cargadororiginal #iphonevenezuela #samsungvenezuela #mangostoremcbo"
     },
     {
       "id": "v21-2027-01-03-0_15_x_x_x-st21_prod_04_r36s_retro",
@@ -1148,18 +1224,27 @@
       "vet_time": "11:30 AM VET",
       "type": "STORY",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_prod_04_r36s_retro.jpg"
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_prod_04_r36s_retro.jpg"
+    },
+    {
+      "id": "v21-2027-01-03-0_17_x_x_x-st21_cb_07_gamer_rgb",
+      "enabled": true,
+      "date_utc": "2027-01-03",
+      "cron": "0 17 * * *",
+      "vet_time": "1:00 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_cb_07_gamer_rgb.jpg"
     },
     {
       "id": "v21-2027-01-03-30_19_x_x_x-st21_prod_06_jbl_grip",
-      "enabled": false,
+      "enabled": true,
       "date_utc": "2027-01-03",
       "cron": "30 19 * * *",
       "vet_time": "3:30 PM VET",
       "type": "STORY",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_prod_06_jbl_grip.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_prod_06_jbl_grip.jpg"
     },
     {
       "id": "v2-2027-01-03-reel-v62t_01_creador_cb06_28",
@@ -1177,14 +1262,438 @@
     },
     {
       "id": "v21-2027-01-03-30_23_x_x_x-st21_cb_02_casa_practica",
-      "enabled": false,
+      "enabled": true,
       "date_utc": "2027-01-03",
       "cron": "30 23 * * *",
       "vet_time": "7:30 PM VET",
       "type": "STORY",
       "is_ai_generated": false,
-      "image_url": "https://mangostore.net/media/v2_turbo/stories/st21_cb_02_casa_practica.jpg",
-      "disabled_reason": "precio_quemado_pre_v171_proteccion_margen"
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_cb_02_casa_practica.jpg"
+    },
+    {
+      "id": "s3-2027-01-04-st21_enc_04_apagon_prioridad",
+      "enabled": true,
+      "date_utc": "2027-01-04",
+      "cron": "30 13 * * *",
+      "vet_time": "9:30 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_enc_04_apagon_prioridad.jpg"
+    },
+    {
+      "id": "s3-2027-01-04-c01_anti_apagon_vzla",
+      "enabled": true,
+      "date_utc": "2027-01-04",
+      "cron": "0 15 * * *",
+      "vet_time": "11:00 AM VET",
+      "type": "CAROUSEL",
+      "is_ai_generated": false,
+      "dm_keyword": "LUZ",
+      "image_urls": [
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c01_anti_apagon_vzla/slide_01.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c01_anti_apagon_vzla/slide_02.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c01_anti_apagon_vzla/slide_03.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c01_anti_apagon_vzla/slide_04.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c01_anti_apagon_vzla/slide_05.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c01_anti_apagon_vzla/slide_06.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c01_anti_apagon_vzla/slide_07.jpg"
+      ],
+      "caption": "Guarda esta guía anti-apagón con precios oficiales en Venezuela ⚡🔋\n\n• Mini UPS Fibra Óptica (hasta 8 horas): $36\n• Combo Anti-Apagón Pro (Mini UPS + Ventilador): $45 (llevas $48 por $45)\n• Inversor 200W para carro / Starlink: $35\n• Power Bank 20.000 mAh: $25\n• Lámpara LED Emergencia 30W: $11\n• Regleta Protectora 6 Tomas + 4 USB: $14\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta LUZ y te enviamos disponibilidad hoy por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #zulia #miniups #antiapagon #mangostoremcbo"
+    },
+    {
+      "id": "s3-2027-01-04-st21_cb_04_antiapagon",
+      "enabled": true,
+      "date_utc": "2027-01-04",
+      "cron": "0 17 * * *",
+      "vet_time": "1:00 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_cb_04_antiapagon.jpg"
+    },
+    {
+      "id": "s3-2027-01-04-reel-tl6_v3_wifi_contraste_dorado",
+      "enabled": true,
+      "date_utc": "2027-01-04",
+      "cron": "30 23 * * *",
+      "vet_time": "7:30 PM VET",
+      "type": "REEL",
+      "is_ai_generated": false,
+      "content_origin": "editorial_no_ai",
+      "dm_keyword": "LUZ",
+      "note": "Trial Loop 6s v1.7.1 · V3 Contraste Dorado (0 % IA)",
+      "video_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/trial_loop_6s/tl6_v3_wifi_contraste_dorado.mp4",
+      "cover_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/trial_loop_6s/tl6_v3_wifi_contraste_dorado_cover.jpg",
+      "audio_name": "MangoStore Loop · Checklist Wi-Fi V3",
+      "caption": "Guarda este checklist real para que el próximo apagón no te tumbe el Wi-Fi ni el trabajo 🔋⚡\n\n• Regleta Protectora 6 Tomas + 4 USB: $14\n• Mini UPS Fibra Óptica (hasta 8 horas): $36\n• Combo Anti-Apagón Pro (Mini UPS + Ventilador): $45 (llevas $48 por $45)\n• Inversor 200W para carro / Starlink: $35\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta LUZ y te pasamos disponibilidad hoy directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #zulia #comboantiapagon #tecnologiavenezuela #mangostoremcbo"
+    },
+    {
+      "id": "s3-2027-01-04-st21_conf_03_pagos_bs_usd",
+      "enabled": true,
+      "date_utc": "2027-01-04",
+      "cron": "30 23 * * *",
+      "vet_time": "7:30 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_conf_03_pagos_bs_usd.jpg"
+    },
+    {
+      "id": "s3-2027-01-05-st21_enc_01_tv_viejo",
+      "enabled": true,
+      "date_utc": "2027-01-05",
+      "cron": "30 13 * * *",
+      "vet_time": "9:30 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_enc_01_tv_viejo.jpg"
+    },
+    {
+      "id": "s3-2027-01-05-c02_combos_ahorro_real",
+      "enabled": true,
+      "date_utc": "2027-01-05",
+      "cron": "0 15 * * *",
+      "vet_time": "11:00 AM VET",
+      "type": "CAROUSEL",
+      "is_ai_generated": false,
+      "dm_keyword": "COMBO",
+      "image_urls": [
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c02_combos_ahorro_real/slide_01.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c02_combos_ahorro_real/slide_02.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c02_combos_ahorro_real/slide_03.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c02_combos_ahorro_real/slide_04.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c02_combos_ahorro_real/slide_05.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c02_combos_ahorro_real/slide_06.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c02_combos_ahorro_real/slide_07.jpg"
+      ],
+      "caption": "Guarda nuestros 5 combos oficiales más pedidos (todos con ahorro real sobre precios individuales) 🔥📦\n\n• Combo Moto Segura 2 en 1: $19 ($21 → $19)\n• Combo Creador (Aro LED + 2 Mics): $28 ($31 → $28)\n• Combo Casa Práctica 3 en 1: $39 ($42 → $39)\n• Combo Anti-Apagón Pro: $45 ($48 → $45)\n• Combo Setup Gamer RGB 3 en 1: $46 ($50 → $46)\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta COMBO y te pasamos el enlace directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #combos #tecnologiavenezuela #enviosnacionales #mangostoremcbo"
+    },
+    {
+      "id": "s3-2027-01-05-st21_prod_02_roku_4k",
+      "enabled": true,
+      "date_utc": "2027-01-05",
+      "cron": "0 17 * * *",
+      "vet_time": "1:00 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_prod_02_roku_4k.jpg"
+    },
+    {
+      "id": "s3-2027-01-05-trial-tl6_v1_modem_nocturno",
+      "enabled": true,
+      "date_utc": "2027-01-05",
+      "cron": "0 18 * * *",
+      "vet_time": "2:00 PM VET",
+      "type": "TRIAL_REEL",
+      "graduation_strategy": "MANUAL",
+      "is_ai_generated": false,
+      "content_origin": "editorial_no_ai",
+      "dm_keyword": "LUZ",
+      "note": "Trial Loop 6s v1.7.1 · V1 Nocturno Esmeralda (0 % IA)",
+      "video_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/trial_loop_6s/tl6_v1_modem_nocturno.mp4",
+      "cover_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/trial_loop_6s/tl6_v1_modem_nocturno_cover.jpg",
+      "audio_name": "MangoStore Loop · Guía Anti-Bajón V1",
+      "caption": "Guarda estos 5 pasos antes del próximo bajón en Maracaibo ⚡📡\n\n• Regleta Protectora 6 Tomas + 4 USB: $14\n• Mini UPS Fibra Óptica (hasta 8 horas): $36\n• Combo Anti-Apagón Pro (Mini UPS + Ventilador): $45 (llevas $48 por $45)\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta LUZ y te enviamos precios y stock hoy directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #zulia #miniups #fibraoptica #mangostoremcbo"
+    },
+    {
+      "id": "s3-2027-01-05-st21_cb_08_fibra_roku",
+      "enabled": true,
+      "date_utc": "2027-01-05",
+      "cron": "30 23 * * *",
+      "vet_time": "7:30 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_cb_08_fibra_roku.jpg"
+    },
+    {
+      "id": "s3-2027-01-06-st21_enc_03_cargador_muere",
+      "enabled": true,
+      "date_utc": "2027-01-06",
+      "cron": "30 13 * * *",
+      "vet_time": "9:30 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_enc_03_cargador_muere.jpg"
+    },
+    {
+      "id": "s3-2027-01-06-st2_d6_01_combo_apple",
+      "enabled": true,
+      "date_utc": "2027-01-06",
+      "cron": "0 17 * * *",
+      "vet_time": "1:00 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st2_d6_01_combo_apple.jpg"
+    },
+    {
+      "id": "s3-2027-01-06-trial-tl6_v2_modem_editorial_crema",
+      "enabled": true,
+      "date_utc": "2027-01-06",
+      "cron": "0 18 * * *",
+      "vet_time": "2:00 PM VET",
+      "type": "TRIAL_REEL",
+      "graduation_strategy": "MANUAL",
+      "is_ai_generated": false,
+      "content_origin": "editorial_no_ai",
+      "dm_keyword": "LUZ",
+      "note": "Trial Loop 6s v1.7.1 · V2 Editorial Crema (0 % IA)",
+      "video_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/trial_loop_6s/tl6_v2_modem_editorial_crema.mp4",
+      "cover_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/trial_loop_6s/tl6_v2_modem_editorial_crema_cover.jpg",
+      "audio_name": "MangoStore Loop · 5 Errores Módem V2",
+      "caption": "Envíaselo a quien todavía conecta el módem directo a la pared en Maracaibo 📡⚠️\n\nEvita estos 5 errores en cada bajón:\n• Regleta Protectora 6 Tomas + 4 USB: $14\n• Mini UPS Fibra Óptica (hasta 8 horas): $36\n• Inversor 200W para carro / Starlink: $35\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta LUZ y te enviamos precios y enlace directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #internetvenezuela #antiapagon #miniups #mangostoremcbo"
+    },
+    {
+      "id": "s3-2027-01-06-st21_conf_04_catalogo_69",
+      "enabled": true,
+      "date_utc": "2027-01-06",
+      "cron": "30 19 * * *",
+      "vet_time": "3:30 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_conf_04_catalogo_69.jpg"
+    },
+    {
+      "id": "s3-2027-01-07-st21_enc_02_ps5_cual",
+      "enabled": true,
+      "date_utc": "2027-01-07",
+      "cron": "30 13 * * *",
+      "vet_time": "9:30 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_enc_02_ps5_cual.jpg"
+    },
+    {
+      "id": "s3-2027-01-07-c04_zona_gaming_2026",
+      "enabled": true,
+      "date_utc": "2027-01-07",
+      "cron": "0 15 * * *",
+      "vet_time": "11:00 AM VET",
+      "type": "CAROUSEL",
+      "is_ai_generated": false,
+      "dm_keyword": "REGALO",
+      "image_urls": [
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c04_zona_gaming_2026/slide_01.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c04_zona_gaming_2026/slide_02.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c04_zona_gaming_2026/slide_03.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c04_zona_gaming_2026/slide_04.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c04_zona_gaming_2026/slide_05.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c04_zona_gaming_2026/slide_06.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c04_zona_gaming_2026/slide_07.jpg"
+      ],
+      "caption": "Envíale este carrusel a tu pana gamer o guárdalo para armar tu escritorio 🎮🔥\n\n• Consola Portátil Retro R36S (+15.000 juegos): $45\n• Control Nintendo Switch 2 PowerA Advantage: $29\n• Combo Setup Gamer RGB 3 en 1: $46 (llevas $50 por $46)\n• Base Cargadora Doble PS5 LED: $19\n• Game Stick 4K Retro + 2 Controles: $31\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta REGALO y te mandamos el enlace directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #gamersvenezuela #r36s #ps5venezuela #mangostoremcbo"
+    },
+    {
+      "id": "s3-2027-01-07-st21_prod_01_sony_dualsense",
+      "enabled": true,
+      "date_utc": "2027-01-07",
+      "cron": "0 17 * * *",
+      "vet_time": "1:00 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_prod_01_sony_dualsense.jpg"
+    },
+    {
+      "id": "s3-2027-01-07-trial-v62t_08_cuello_masajeador18_g63",
+      "enabled": true,
+      "date_utc": "2027-01-07",
+      "cron": "0 18 * * *",
+      "vet_time": "2:00 PM VET",
+      "type": "TRIAL_REEL",
+      "graduation_strategy": "MANUAL",
+      "is_ai_generated": true,
+      "dm_keyword": "CATALOGO",
+      "note": "Audición en frío v1.7.1 — Cuello hecho piedra Masajeador $18 (IA etiquetada)",
+      "video_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/reels/v62t_08_cuello_masajeador18_g63.mp4",
+      "cover_url": "https://mangostore.net/media/v2_turbo/covers/v62t_08_cuello_masajeador18_g63_cover.jpg",
+      "audio_name": "MangoStore Turbo · BIENESTAR · $18",
+      "caption": "Envíaselo a quien termina cada jornada con el cuello tieso frente a la pantalla 💆‍♂️💻\n\n• Masajeador Eléctrico de Cuello y Hombros con Calor USB-C: $18\n• Lámpara Corneta Inteligente G63: $17\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta CATALOGO y te mandamos el enlace directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nCatálogo: https://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #oficinaencasa #bienestar #regalosvenezuela #mangostoremcbo"
+    },
+    {
+      "id": "s3-2027-01-07-st21_cb_07_gamer_rgb",
+      "enabled": true,
+      "date_utc": "2027-01-07",
+      "cron": "30 23 * * *",
+      "vet_time": "7:30 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_cb_07_gamer_rgb.jpg"
+    },
+    {
+      "id": "s3-2027-01-08-st2_d2_02_inversor_carro",
+      "enabled": true,
+      "date_utc": "2027-01-08",
+      "cron": "30 13 * * *",
+      "vet_time": "9:30 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st2_d2_02_inversor_carro.jpg"
+    },
+    {
+      "id": "s3-2027-01-08-c07_carros_motos_sin_colas",
+      "enabled": true,
+      "date_utc": "2027-01-08",
+      "cron": "0 15 * * *",
+      "vet_time": "11:00 AM VET",
+      "type": "CAROUSEL",
+      "is_ai_generated": false,
+      "dm_keyword": "CARRO",
+      "image_urls": [
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c07_carros_motos_sin_colas/slide_01.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c07_carros_motos_sin_colas/slide_02.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c07_carros_motos_sin_colas/slide_03.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c07_carros_motos_sin_colas/slide_04.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c07_carros_motos_sin_colas/slide_05.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c07_carros_motos_sin_colas/slide_06.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c07_carros_motos_sin_colas/slide_07.jpg"
+      ],
+      "caption": "Todo lo práctico para tu carro o moto con envío a toda Venezuela 🚗🏍️🔥\n\n• Hidrojet Portátil Inalámbrico con Espumero: $39\n• Aspiradora Inalámbrica 2 en 1: $16\n• Combo Moto Segura 2 en 1: $19 ($21 → $19)\n• Intercomunicador Bluetooth para Casco: $29\n• Transmisor FM Bluetooth + Carga Rápida: $9\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta CARRO y te enviamos el enlace directo por privado.\nDelivery Maracaibo · Envíos MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #carrosvenezuela #motosvenezuela #hidrojet #mangostoremcbo"
+    },
+    {
+      "id": "s3-2027-01-08-st2_d7_01_encuesta_hidrojet",
+      "enabled": true,
+      "date_utc": "2027-01-08",
+      "cron": "0 17 * * *",
+      "vet_time": "1:00 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st2_d7_01_encuesta_hidrojet.jpg"
+    },
+    {
+      "id": "s3-2027-01-08-reel-tl6_v4_mito_vs_realidad",
+      "enabled": true,
+      "date_utc": "2027-01-08",
+      "cron": "30 23 * * *",
+      "vet_time": "7:30 PM VET",
+      "type": "REEL",
+      "is_ai_generated": false,
+      "content_origin": "editorial_no_ai",
+      "dm_keyword": "LUZ",
+      "note": "Trial Loop 6s v1.7.1 · V4 Mito vs Realidad 2 Col (0 % IA)",
+      "video_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/trial_loop_6s/tl6_v4_mito_vs_realidad.mp4",
+      "cover_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/trial_loop_6s/tl6_v4_mito_vs_realidad_cover.jpg",
+      "audio_name": "MangoStore Loop · Mito vs Realidad V4",
+      "caption": "Mito vs. Realidad en un apagón en Maracaibo ⚡📡 (guárdalo antes del próximo bajón)\n\n• Regleta Protectora 6 Tomas + 4 USB: $14\n• Mini UPS Fibra Óptica (hasta 8 horas): $36\n• Combo Anti-Apagón Pro (Mini UPS + Ventilador): $45 (llevas $48 por $45)\n• Inversor 200W para carro / Starlink: $35\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta LUZ y te enviamos precios y stock hoy directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #zulia #antiapagon #miniups #mangostoremcbo"
+    },
+    {
+      "id": "s3-2027-01-08-st2_d7_02_combo_moto",
+      "enabled": true,
+      "date_utc": "2027-01-08",
+      "cron": "30 23 * * *",
+      "vet_time": "7:30 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st2_d7_02_combo_moto.jpg"
+    },
+    {
+      "id": "s3-2027-01-09-st21_prod_06_jbl_grip",
+      "enabled": true,
+      "date_utc": "2027-01-09",
+      "cron": "30 13 * * *",
+      "vet_time": "9:30 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_prod_06_jbl_grip.jpg"
+    },
+    {
+      "id": "s3-2027-01-09-st2_d2_01_creador_cb06",
+      "enabled": true,
+      "date_utc": "2027-01-09",
+      "cron": "0 17 * * *",
+      "vet_time": "1:00 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st2_d2_01_creador_cb06.jpg"
+    },
+    {
+      "id": "s3-2027-01-09-trial-v62t_01_creador_cb06_28",
+      "enabled": true,
+      "date_utc": "2027-01-09",
+      "cron": "0 18 * * *",
+      "vet_time": "2:00 PM VET",
+      "type": "TRIAL_REEL",
+      "graduation_strategy": "MANUAL",
+      "is_ai_generated": true,
+      "dm_keyword": "COMBO",
+      "note": "Audición en frío v1.7.1 — Combo Creador $28 (IA etiquetada)",
+      "video_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v2_turbo/reels/v62t_01_creador_cb06_28.mp4",
+      "cover_url": "https://mangostore.net/media/v2_turbo/covers/v62t_01_creador_cb06_28_cover.jpg",
+      "audio_name": "MangoStore Turbo · COMBO CREADOR · $28",
+      "caption": "Si grabas Reels o vendes por redes, la luz y el audio venden antes que tú 🎙️✨\n\n• Aro de Luz LED 26 cm con trípode: $16\n• Micrófonos Inalámbricos Solapa Dual: $15\n• Combo Creador Completo: $28 (llevas $31 por $28 — ahorras $3 reales)\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta COMBO y te enviamos el enlace directo por privado.\nDelivery hoy en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nCatálogo: https://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #creadoresdecontenido #gadgetsvenezuela #emprendedoresvenezuela #mangostoremcbo"
+    },
+    {
+      "id": "s3-2027-01-09-st21_conf_02_delivery_mcbo",
+      "enabled": true,
+      "date_utc": "2027-01-09",
+      "cron": "30 23 * * *",
+      "vet_time": "7:30 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_conf_02_delivery_mcbo.jpg"
+    },
+    {
+      "id": "s3-2027-01-10-st21_cb_01_alexa",
+      "enabled": true,
+      "date_utc": "2027-01-10",
+      "cron": "30 13 * * *",
+      "vet_time": "9:30 AM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_cb_01_alexa.jpg"
+    },
+    {
+      "id": "s3-2027-01-10-c05_hogar_smart_sin_tecnicos",
+      "enabled": true,
+      "date_utc": "2027-01-10",
+      "cron": "0 15 * * *",
+      "vet_time": "11:00 AM VET",
+      "type": "CAROUSEL",
+      "is_ai_generated": false,
+      "dm_keyword": "COMBO",
+      "image_urls": [
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c05_hogar_smart_sin_tecnicos/slide_01.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c05_hogar_smart_sin_tecnicos/slide_02.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c05_hogar_smart_sin_tecnicos/slide_03.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c05_hogar_smart_sin_tecnicos/slide_04.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c05_hogar_smart_sin_tecnicos/slide_05.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c05_hogar_smart_sin_tecnicos/slide_06.jpg",
+        "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/carousels/c05_hogar_smart_sin_tecnicos/slide_07.jpg"
+      ],
+      "caption": "No necesitas electricista para modernizar y vigilar tu casa desde el celular 🏠💡\n\n• Combo Casa Smart Alexa (Echo Pop + Bombillo): $58 ($61 → $58)\n• Cámara Bombillo Wi-Fi 360°: $25\n• Cámara Exterior Giratoria Full HD: $29\n• Reflector Solar Exterior con Sensor: $15\n• Combo Casa Práctica 3 en 1: $39 ($42 → $39)\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta COMBO y te enviamos el enlace directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #casainteligente #seguridadhogar #alexa #mangostoremcbo"
+    },
+    {
+      "id": "s3-2027-01-10-st21_prod_08_camara_ext",
+      "enabled": true,
+      "date_utc": "2027-01-10",
+      "cron": "0 17 * * *",
+      "vet_time": "1:00 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_prod_08_camara_ext.jpg"
+    },
+    {
+      "id": "s3-2027-01-10-trial-tl6_v3_wifi_contraste_dorado",
+      "enabled": true,
+      "date_utc": "2027-01-10",
+      "cron": "0 18 * * *",
+      "vet_time": "2:00 PM VET",
+      "type": "TRIAL_REEL",
+      "graduation_strategy": "MANUAL",
+      "is_ai_generated": false,
+      "content_origin": "editorial_no_ai",
+      "dm_keyword": "LUZ",
+      "note": "Trial Loop 6s v1.7.1 · V3 Contraste Dorado (0 % IA)",
+      "video_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/trial_loop_6s/tl6_v3_wifi_contraste_dorado.mp4",
+      "cover_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/trial_loop_6s/tl6_v3_wifi_contraste_dorado_cover.jpg",
+      "audio_name": "MangoStore Loop · Checklist Wi-Fi V3",
+      "caption": "Guarda este checklist real para que el próximo apagón no te tumbe el Wi-Fi ni el trabajo 🔋⚡\n\n• Regleta Protectora 6 Tomas + 4 USB: $14\n• Mini UPS Fibra Óptica (hasta 8 horas): $36\n• Combo Anti-Apagón Pro (Mini UPS + Ventilador): $45 (llevas $48 por $45)\n• Inversor 200W para carro / Starlink: $35\n\nOferta en divisas · Pago Móvil a tasa BCV en mangostore.net\nComenta LUZ y te pasamos disponibilidad hoy directo por privado.\nDelivery en Maracaibo · Envíos nacionales MRW, Zoom y Tealca.\nhttps://mangostore.net/ | WhatsApp: +58 414-6470072\n\n#maracaibo #zulia #comboantiapagon #tecnologiavenezuela #mangostoremcbo"
+    },
+    {
+      "id": "s3-2027-01-10-st21_conf_05_garantia_dm",
+      "enabled": true,
+      "date_utc": "2027-01-10",
+      "cron": "30 23 * * *",
+      "vet_time": "7:30 PM VET",
+      "type": "STORY",
+      "is_ai_generated": false,
+      "image_url": "https://pub-55651f74256e4f8fb23473dbefe17b1e.r2.dev/scheduled/v171/stories/st21_conf_05_garantia_dm.jpg"
     }
   ]
 }
