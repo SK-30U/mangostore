@@ -45,7 +45,7 @@ let COMBOS = [
       "Ahorro real ($85 → $81) · Internet Wi-Fi 6 estable y TV 4K sin lag"
     ],
     "inStock": true,
-    "priceVerification": "mayorista_confirmado",
+    "priceVerification": "verificado",
     "internalSum": 85
   },
   {
@@ -112,7 +112,7 @@ let COMBOS = [
       "Ahorro real ($49 → $46) · Protege la salud de tu batería con carga original"
     ],
     "inStock": true,
-    "priceVerification": "mayorista_confirmado",
+    "priceVerification": "verificado",
     "internalSum": 49
   },
   {
@@ -276,12 +276,650 @@ let PRODUCTS = [
   }
 ];
 
+const SEARCH_STOPWORDS = new Set([
+  "de", "del", "la", "el", "los", "las", "un", "una", "unos", "unas",
+  "para", "por", "con", "sin", "que", "se", "me", "mi", "en", "al",
+  "y", "o", "fue", "va", "hay", "tienen", "tienes", "precio", "cuanto",
+  "cuesta", "vale", "quiero", "busco", "necesito", "hola", "buenas", "porfa"
+]);
+
+const SEARCH_PHRASE_RULES = [
+  {
+    match: ["se fue la luz", "sin luz", "corte de luz", "falla de luz", "anti apagon", "antiapagon"],
+    inject: ["mini ups", "ups", "apagon", "emergencia", "ventilador", "regleta", "power bank", "solar"]
+  },
+  {
+    match: ["smart tv", "volver smart", "hacer smart", "tv 4k"],
+    inject: ["smart tv", "fire tv", "roku", "android tv", "streaming"]
+  },
+  {
+    match: ["power bank", "bateria portatil"],
+    inject: ["power bank", "bateria"]
+  },
+  {
+    match: ["game stick"],
+    inject: ["game stick", "retro"]
+  },
+  {
+    match: ["play 5", "playstation 5"],
+    inject: ["ps5", "dualsense"]
+  },
+  {
+    match: ["play 4", "playstation 4"],
+    inject: ["ps4", "dualshock"]
+  },
+  {
+    match: ["wi fi"],
+    inject: ["wifi"]
+  },
+  {
+    match: ["usb c", "tipo c"],
+    inject: ["usbc"]
+  },
+  {
+    match: ["manos libres"],
+    inject: ["audifonos"]
+  },
+  {
+    match: ["aro de luz"],
+    inject: ["aro", "creador"]
+  },
+  {
+    match: ["disco duro", "disco solido"],
+    inject: ["ssd"]
+  }
+];
+
+const SEARCH_SYNONYMS = {
+  apagon: {
+    primary: ["mini ups", "ups", "emergencia", "regleta", "ventilador", "power bank", "solar", "inversor", "luz-apagones"],
+    secondary: ["fibra", "router", "modem", "magsafe", "recargable"]
+  },
+  apagones: {
+    primary: ["mini ups", "ups", "emergencia", "regleta", "ventilador", "power bank", "solar", "inversor", "luz-apagones"],
+    secondary: ["fibra", "router", "modem", "magsafe"]
+  },
+  bajon: {
+    primary: ["regleta", "mini ups", "ups", "protectora", "voltaje", "bajones", "picos", "inversor"],
+    secondary: ["emergencia", "ventilador", "power bank", "solar", "fibra"]
+  },
+  bajones: {
+    primary: ["regleta", "mini ups", "ups", "protectora", "voltaje", "bajones", "picos", "inversor"],
+    secondary: ["emergencia", "ventilador", "power bank", "solar"]
+  },
+  electricidad: {
+    primary: ["mini ups", "ups", "regleta", "inversor", "emergencia", "solar", "power bank"],
+    secondary: ["ventilador", "luz-apagones"]
+  },
+  corriente: {
+    primary: ["inversor", "regleta", "mini ups", "ups", "voltaje", "emergencia"],
+    secondary: ["power bank", "solar"]
+  },
+  corneta: {
+    primary: ["corneta", "jbl", "echo", "g63"],
+    secondary: ["karaoke", "bluetooth", "alexa"]
+  },
+  cornetas: {
+    primary: ["corneta", "jbl", "echo", "g63"],
+    secondary: ["karaoke", "bluetooth", "alexa"]
+  },
+  parlante: {
+    primary: ["corneta", "corneta portatil", "jbl", "echo", "g63"],
+    secondary: ["karaoke", "alexa"]
+  },
+  parlantes: {
+    primary: ["corneta", "corneta portatil", "jbl", "echo", "g63"],
+    secondary: ["karaoke", "alexa"]
+  },
+  bocina: {
+    primary: ["corneta", "corneta portatil", "jbl", "echo", "g63"],
+    secondary: ["karaoke", "alexa"]
+  },
+  speaker: {
+    primary: ["corneta", "corneta portatil", "jbl", "echo", "g63"],
+    secondary: ["bluetooth"]
+  },
+  sonido: {
+    primary: ["corneta", "jbl", "echo", "audifonos", "karaoke", "microfono"],
+    secondary: ["audio-relojes"]
+  },
+  musica: {
+    primary: ["corneta", "jbl", "audifonos", "echo", "karaoke", "transmisor fm"],
+    secondary: ["audio-relojes"]
+  },
+  tele: {
+    primary: ["fire tv", "roku", "android tv", "televisor", "smart tv", "streaming", "hdmi"],
+    secondary: ["game stick", "cinta"]
+  },
+  tv: {
+    primary: ["fire tv", "roku", "android tv", "televisor", "smart tv", "streaming", "hdmi"],
+    secondary: ["game stick", "cinta"]
+  },
+  televisor: {
+    primary: ["fire tv", "roku", "android tv", "televisor", "smart tv", "streaming", "hdmi"],
+    secondary: ["game stick", "cinta"]
+  },
+  smarttv: {
+    primary: ["fire tv", "roku", "android tv", "smart tv", "streaming", "televisor"],
+    secondary: ["router"]
+  },
+  streaming: {
+    primary: ["fire tv", "roku", "android tv", "streaming", "netflix"],
+    secondary: ["router"]
+  },
+  netflix: {
+    primary: ["fire tv", "roku", "android tv", "netflix", "streaming"],
+    secondary: ["tablet"]
+  },
+  peliculas: {
+    primary: ["fire tv", "roku", "android tv", "streaming", "netflix"],
+    secondary: ["tablet"]
+  },
+  play: {
+    primary: ["ps5", "ps4", "dualsense", "dualshock", "playstation"],
+    secondary: ["base cargadora", "audifonos diadema gamer"]
+  },
+  playstation: {
+    primary: ["ps5", "ps4", "dualsense", "dualshock", "playstation"],
+    secondary: ["base cargadora", "audifonos diadema gamer"]
+  },
+  ps5: {
+    primary: ["ps5", "dualsense", "playstation 5"],
+    secondary: ["base cargadora"]
+  },
+  ps4: {
+    primary: ["ps4", "dualshock", "playstation 4"],
+    secondary: ["audifonos diadema gamer"]
+  },
+  control: {
+    primary: ["control inalambrico", "control sony", "control nintendo", "dualsense", "dualshock", "xbox", "switch", "ps5", "ps4"],
+    secondary: ["game stick", "r36s", "base cargadora"]
+  },
+  controles: {
+    primary: ["control inalambrico", "control sony", "control nintendo", "dualsense", "dualshock", "xbox", "switch", "ps5", "ps4"],
+    secondary: ["game stick", "r36s", "base cargadora"]
+  },
+  mando: {
+    primary: ["control inalambrico", "control sony", "control nintendo", "dualsense", "dualshock", "xbox", "switch"],
+    secondary: ["game stick", "r36s"]
+  },
+  joystick: {
+    primary: ["control inalambrico", "control sony", "control nintendo", "r36s", "game stick"],
+    secondary: ["xbox", "ps5", "ps4"]
+  },
+  audifonos: {
+    primary: ["audifonos", "diadema", "p9", "open ear", "buds"],
+    secondary: ["intercomunicador", "limpiador"]
+  },
+  auriculares: {
+    primary: ["audifonos", "diadema", "p9", "open ear", "buds"],
+    secondary: ["intercomunicador"]
+  },
+  cascos: {
+    primary: ["audifonos", "diadema", "p9", "gamer"],
+    secondary: ["casco", "intercomunicador"]
+  },
+  casco: {
+    primary: ["casco", "intercomunicador", "moto"],
+    secondary: ["audifonos", "diadema"]
+  },
+  cargar: {
+    primary: ["cargador", "cable", "carga", "power bank", "magsafe", "base cargadora"],
+    secondary: ["apple", "samsung", "philips", "motorola", "regleta", "g63"]
+  },
+  cargador: {
+    primary: ["cargador", "adaptador", "cubo", "cable", "base cargadora", "power bank", "magsafe"],
+    secondary: ["apple", "samsung", "philips", "motorola", "gan", "turbopower"]
+  },
+  cargadores: {
+    primary: ["cargador", "adaptador", "cubo", "cable", "base cargadora", "power bank", "magsafe"],
+    secondary: ["apple", "samsung", "philips", "motorola", "gan", "turbopower"]
+  },
+  cubo: {
+    primary: ["cargador", "adaptador", "cubo", "apple", "samsung", "philips", "motorola"],
+    secondary: ["cable", "usb c"]
+  },
+  cable: {
+    primary: ["cable", "lightning", "usb c", "cargador"],
+    secondary: ["apple", "samsung", "philips", "motorola"]
+  },
+  usbc: {
+    primary: ["usb c", "tipo c", "cargador", "cable", "kingston"],
+    secondary: ["power bank", "regleta"]
+  },
+  bateria: {
+    primary: ["bateria portatil", "power bank", "magsafe", "ups", "20 000", "10 000"],
+    secondary: ["recargable", "cargador", "inversor"]
+  },
+  powerbank: {
+    primary: ["power bank", "bateria portatil", "magsafe", "20 000", "10 000"],
+    secondary: ["ups", "cargador"]
+  },
+  calor: {
+    primary: ["mini ventilador", "ventilador", "ventiladores", "base enfriadora", "enfriadora", "turbo"],
+    secondary: ["masajeador", "ups"]
+  },
+  ventilador: {
+    primary: ["mini ventilador", "ventilador", "ventiladores", "enfriadora", "turbo"],
+    secondary: ["enchufe"]
+  },
+  abanico: {
+    primary: ["mini ventilador", "ventilador", "ventiladores", "enfriadora", "turbo"],
+    secondary: ["ups"]
+  },
+  camara: {
+    primary: ["camara", "360", "exterior", "vigila", "seguridad"],
+    secondary: ["microsd", "reflector"]
+  },
+  camaras: {
+    primary: ["camara", "360", "exterior", "vigila", "seguridad"],
+    secondary: ["microsd", "reflector"]
+  },
+  seguridad: {
+    primary: ["camara", "candado", "alarma", "reflector", "rastreador"],
+    secondary: ["vigila", "exterior"]
+  },
+  wifi: {
+    primary: ["router", "wi fi", "wifi", "fibra", "ups", "mesh", "modem", "starlink"],
+    secondary: ["camara", "enchufe", "bombillo", "fire tv"]
+  },
+  internet: {
+    primary: ["router", "fibra", "ups", "wi fi", "mesh", "modem", "starlink", "inversor"],
+    secondary: ["fire tv", "roku"]
+  },
+  fibra: {
+    primary: ["ups", "router", "fibra", "mesh", "wi fi"],
+    secondary: ["inversor"]
+  },
+  agua: {
+    primary: ["dispensador", "botellon", "agua"],
+    secondary: ["hidrojet", "resistente al agua"]
+  },
+  botellon: {
+    primary: ["dispensador", "botellon", "agua"],
+    secondary: []
+  },
+  regalo: {
+    primary: ["gadgets regalos", "astronauta", "g63", "masajeador", "air tracker", "r36s", "game stick", "smartwatch", "reloj"],
+    secondary: ["selfie", "dispensador", "corneta", "audifonos", "cinta"]
+  },
+  regalos: {
+    primary: ["gadgets regalos", "astronauta", "g63", "masajeador", "air tracker", "r36s", "game stick", "smartwatch", "reloj"],
+    secondary: ["selfie", "dispensador", "corneta", "audifonos", "cinta"]
+  },
+  ninos: {
+    primary: ["ninos", "kids", "tareas", "tablet", "game stick", "r36s", "astronauta"],
+    secondary: ["retro", "consola", "cinta"]
+  },
+  chamos: {
+    primary: ["ninos", "kids", "tareas", "tablet", "game stick", "r36s", "astronauta"],
+    secondary: ["retro", "consola"]
+  },
+  carro: {
+    primary: ["carro", "inversor", "aspiradora", "hidrojet", "transmisor fm"],
+    secondary: ["carros motos", "air tracker"]
+  },
+  auto: {
+    primary: ["carro", "inversor", "aspiradora", "hidrojet", "transmisor fm"],
+    secondary: ["carros motos"]
+  },
+  moto: {
+    primary: ["moto", "soporte antivibracion", "intercomunicador", "candado", "casco"],
+    secondary: ["hidrojet", "carros motos", "air tracker"]
+  },
+  motos: {
+    primary: ["moto", "soporte antivibracion", "intercomunicador", "candado", "casco"],
+    secondary: ["hidrojet", "carros motos"]
+  },
+  microfono: {
+    primary: ["microfono", "microfonos", "solapa", "karaoke"],
+    secondary: ["aro de luz", "audifonos diadema gamer", "selfie"]
+  },
+  microfonos: {
+    primary: ["microfono", "microfonos", "solapa", "karaoke"],
+    secondary: ["aro de luz", "audifonos diadema gamer"]
+  },
+  luz: {
+    primary: ["lampara", "luz", "luces", "bombillo", "reflector", "aro de luz", "emergencia", "led"],
+    secondary: ["ups", "cinta", "astronauta", "g63"]
+  },
+  luces: {
+    primary: ["cinta", "luces", "bombillo", "lampara", "aro de luz", "reflector", "rgb", "led"],
+    secondary: ["astronauta", "g63"]
+  },
+  rgb: {
+    primary: ["rgb", "cinta", "bombillo", "teclado", "mousepad", "enfriadora", "audifonos diadema gamer"],
+    secondary: ["led", "gamer", "g63"]
+  },
+  gamer: {
+    primary: ["gamer", "ps5", "ps4", "xbox", "switch", "r36s", "game stick", "rgb", "dualsense", "dualshock"],
+    secondary: ["oficina gamer", "teclado", "mousepad", "enfriadora", "base cargadora"]
+  },
+  gaming: {
+    primary: ["gamer", "ps5", "ps4", "xbox", "switch", "r36s", "game stick", "rgb", "dualsense", "dualshock"],
+    secondary: ["oficina gamer", "teclado", "mousepad", "enfriadora", "base cargadora"]
+  },
+  consola: {
+    primary: ["consola", "r36s", "game stick", "retro", "ps5", "ps4", "xbox", "switch"],
+    secondary: ["control", "gamer"]
+  },
+  creador: {
+    primary: ["aro de luz", "solapa", "microfonos", "selfie", "tripode", "reels"],
+    secondary: ["cinta", "g63", "power bank"]
+  },
+  pc: {
+    primary: ["ssd", "adata", "kingston", "pendrive", "microsd", "mouse", "teclado", "enfriadora", "limpiador", "laptop"],
+    secondary: ["oficina gamer", "inversor", "philips 60w"]
+  },
+  laptop: {
+    primary: ["laptop", "ssd", "enfriadora", "philips 60w", "inversor", "mouse", "pendrive"],
+    secondary: ["oficina gamer", "motorola 68w", "limpiador"]
+  },
+  alexa: {
+    primary: ["alexa", "echo", "enchufe", "bombillo", "fire tv"],
+    secondary: ["alexa smart", "camara"]
+  },
+  iphone: {
+    primary: ["apple", "iphone", "magsafe", "lightning", "air tracker", "find my"],
+    secondary: ["cargador", "cable"]
+  },
+  apple: {
+    primary: ["apple", "iphone", "magsafe", "lightning", "air tracker", "find my"],
+    secondary: ["cargador", "cable"]
+  },
+  reloj: {
+    primary: ["reloj", "smartwatch"],
+    secondary: ["audifonos"]
+  },
+  smartwatch: {
+    primary: ["reloj", "smartwatch"],
+    secondary: ["audifonos"]
+  },
+  llaves: {
+    primary: ["llavero", "rastreador", "air tracker", "find my"],
+    secondary: ["candado"]
+  },
+  masajeador: {
+    primary: ["masajeador", "cuello", "hombros", "shiatsu"],
+    secondary: []
+  }
+};
+
+const SEARCH_SYNONYM_KEYS = Object.keys(SEARCH_SYNONYMS);
+
+function normalizeSearchText(str) {
+  return String(str || "")
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9\s-]/g, " ")
+    .replace(/-/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function phoneticEs(word) {
+  const w = normalizeSearchText(word).replace(/\s+/g, "");
+  if (w.length < 3) return w;
+  return w
+    .replace(/h/g, "")
+    .replace(/v/g, "b")
+    .replace(/z/g, "s")
+    .replace(/c(?=[ei])/g, "s")
+    .replace(/qu/g, "c")
+    .replace(/k/g, "c")
+    .replace(/ll/g, "y")
+    .replace(/w/g, "u");
+}
+
+function levenshtein(a, b) {
+  if (a === b) return 0;
+  const al = a.length;
+  const bl = b.length;
+  if (Math.abs(al - bl) > 2) return 3;
+  const prev = new Array(bl + 1);
+  const curr = new Array(bl + 1);
+  for (let j = 0; j <= bl; j++) prev[j] = j;
+  for (let i = 1; i <= al; i++) {
+    curr[0] = i;
+    let rowMin = i;
+    for (let j = 1; j <= bl; j++) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+      curr[j] = Math.min(prev[j] + 1, curr[j - 1] + 1, prev[j - 1] + cost);
+      if (curr[j] < rowMin) rowMin = curr[j];
+    }
+    if (rowMin > 2) return 3;
+    for (let j = 0; j <= bl; j++) prev[j] = curr[j];
+  }
+  return prev[bl];
+}
+
+function isFuzzyWordMatch(queryWord, targetWord) {
+  if (!queryWord || !targetWord) return false;
+  if (queryWord.length < 4 || targetWord.length < 4) return false;
+  const pQ = phoneticEs(queryWord);
+  const pT = phoneticEs(targetWord);
+  if (pQ === pT) return true;
+  const maxDist = Math.max(queryWord.length, targetWord.length) >= 7 ? 2 : 1;
+  if (Math.abs(pQ.length - pT.length) > maxDist) return false;
+  if (pQ[0] !== pT[0] && maxDist === 1 && queryWord.length < 5) return false;
+  return levenshtein(pQ, pT) <= maxDist;
+}
+
+function containsTerm(haystack, term) {
+  if (!haystack || !term) return false;
+  if (term.includes(" ")) {
+    return ` ${haystack} `.includes(` ${term} `);
+  }
+  if (term.length <= 4) {
+    return ` ${haystack} `.includes(` ${term} `) || ` ${haystack} `.includes(` ${term}s `) || ` ${haystack} `.includes(` ${term}es `);
+  }
+  return ` ${haystack} `.includes(` ${term}`);
+}
+
+const PRODUCT_SEARCH_INDEX = new Map();
+const COMBO_SEARCH_INDEX = new Map();
+
+function buildSearchIndex() {
+  PRODUCT_SEARCH_INDEX.clear();
+  PRODUCTS.forEach((p, idx) => {
+    const skuNorm = normalizeSearchText(p.sku);
+    const skuCompact = skuNorm.replace(/\s+/g, "");
+    const nameNorm = normalizeSearchText(p.name);
+    const catNorm = normalizeSearchText(`${p.category} ${p.categoryLabel}`);
+    const bodyNorm = normalizeSearchText(`${p.summary} ${(p.points || []).join(" ")}`);
+    const fullNorm = `${skuNorm} ${nameNorm} ${catNorm} ${bodyNorm}`;
+    const titleWords = Array.from(new Set(nameNorm.split(" ").filter((w) => w.length >= 3)));
+    const allWords = Array.from(new Set(fullNorm.split(" ").filter((w) => w.length >= 3)));
+    PRODUCT_SEARCH_INDEX.set(p.id, {
+      order: idx,
+      skuNorm,
+      skuCompact,
+      nameNorm,
+      catNorm,
+      bodyNorm,
+      fullNorm,
+      titleWords,
+      allWords
+    });
+  });
+
+  COMBO_SEARCH_INDEX.clear();
+  COMBOS.forEach((c, idx) => {
+    const skuNorm = normalizeSearchText(c.sku);
+    const skuCompact = skuNorm.replace(/\s+/g, "");
+    const nameNorm = normalizeSearchText(c.name);
+    const bodyNorm = normalizeSearchText(`${c.badge || ""} ${(c.items || []).join(" ")}`);
+    const fullNorm = `${skuNorm} ${nameNorm} ${bodyNorm}`;
+    const titleWords = Array.from(new Set(nameNorm.split(" ").filter((w) => w.length >= 3)));
+    const allWords = Array.from(new Set(fullNorm.split(" ").filter((w) => w.length >= 3)));
+    COMBO_SEARCH_INDEX.set(c.id, {
+      order: idx,
+      skuNorm,
+      skuCompact,
+      nameNorm,
+      catNorm: "combos",
+      bodyNorm,
+      fullNorm,
+      titleWords,
+      allWords
+    });
+  });
+}
+
+function expandQueryIntent(rawQuery) {
+  const qNorm = normalizeSearchText(rawQuery);
+  const qCompact = qNorm.replace(/\s+/g, "");
+  if (!qNorm) return null;
+
+  const isSkuPattern = /^(ms|cb)\s*\d{1,3}$/.test(qNorm);
+  const rawTokens = qNorm.split(" ").filter((t) => t.length >= 2);
+  let tokens = rawTokens.filter((t) => !SEARCH_STOPWORDS.has(t));
+  if (tokens.length === 0) tokens = rawTokens;
+
+  const phraseTerms = new Set();
+  for (const rule of SEARCH_PHRASE_RULES) {
+    if (rule.match.some((ph) => qNorm.includes(ph))) {
+      rule.inject.forEach((term) => phraseTerms.add(term));
+    }
+  }
+
+  const primaryTerms = new Set();
+  const secondaryTerms = new Set();
+  const seedKeys = new Set([...tokens, ...phraseTerms]);
+
+  for (const tok of seedKeys) {
+    let matchedKey = SEARCH_SYNONYMS[tok] ? tok : null;
+    if (!matchedKey && tok.length >= 4) {
+      matchedKey = SEARCH_SYNONYM_KEYS.find((k) => isFuzzyWordMatch(tok, k)) || null;
+    }
+    if (matchedKey) {
+      const entry = SEARCH_SYNONYMS[matchedKey];
+      entry.primary.forEach((t) => primaryTerms.add(normalizeSearchText(t)));
+      entry.secondary.forEach((t) => secondaryTerms.add(normalizeSearchText(t)));
+      if (matchedKey !== tok) primaryTerms.add(normalizeSearchText(matchedKey));
+    }
+  }
+
+  // Limpiar duplicados entre niveles
+  tokens.forEach((t) => {
+    primaryTerms.delete(t);
+    secondaryTerms.delete(t);
+  });
+  primaryTerms.forEach((t) => secondaryTerms.delete(t));
+
+  return {
+    qNorm,
+    qCompact,
+    isSkuPattern,
+    tokens,
+    phraseTerms: Array.from(phraseTerms).map(normalizeSearchText),
+    primaryTerms: Array.from(primaryTerms),
+    secondaryTerms: Array.from(secondaryTerms)
+  };
+}
+
+function scoreIndexedItem(idxItem, intent) {
+  if (!idxItem || !intent) return 0;
+  let score = 0;
+
+  // 1) Coincidencia exacta de SKU (ej. MS-13, MS13, CB-04)
+  if (idxItem.skuNorm === intent.qNorm || idxItem.skuCompact === intent.qCompact) {
+    return 1000;
+  }
+  if (intent.isSkuPattern) {
+    return 0;
+  }
+
+  // 2) Frase completa en título o texto (con límites de palabra)
+  if (intent.qNorm.length >= 3) {
+    if (containsTerm(idxItem.nameNorm, intent.qNorm)) score += 85;
+    else if (containsTerm(idxItem.fullNorm, intent.qNorm)) score += 32;
+  }
+
+  // 3) Tokens directos del usuario (con soporte de acentos y errores tipográficos)
+  for (const tok of intent.tokens) {
+    if (idxItem.skuNorm === tok || idxItem.skuCompact === tok) {
+      score += 85;
+    } else if (containsTerm(idxItem.nameNorm, tok)) {
+      score += 48;
+    } else if (containsTerm(idxItem.catNorm, tok)) {
+      score += 24;
+    } else if (containsTerm(idxItem.bodyNorm, tok)) {
+      score += 18;
+    } else if (tok.length >= 4) {
+      if (idxItem.titleWords.some((w) => isFuzzyWordMatch(tok, w))) {
+        score += 32;
+      } else if (idxItem.allWords.some((w) => isFuzzyWordMatch(tok, w))) {
+        score += 12;
+      }
+    }
+  }
+
+  // 4) Frases locales inyectadas (ej. "se fue la luz")
+  for (const term of intent.phraseTerms) {
+    if (!term) continue;
+    if (containsTerm(idxItem.nameNorm, term)) score += 38;
+    else if (containsTerm(idxItem.catNorm, term) || containsTerm(idxItem.bodyNorm, term)) score += 18;
+  }
+
+  // 5) Sinónimos primarios maracuchos
+  let primaryHits = 0;
+  for (const syn of intent.primaryTerms) {
+    if (!syn) continue;
+    if (containsTerm(idxItem.nameNorm, syn)) {
+      score += 36;
+      primaryHits++;
+    } else if (containsTerm(idxItem.catNorm, syn)) {
+      score += 20;
+      primaryHits++;
+    } else if (containsTerm(idxItem.bodyNorm, syn)) {
+      score += 14;
+      primaryHits++;
+    }
+    if (primaryHits >= 4) break;
+  }
+
+  // 6) Sinónimos secundarios relacionados
+  let secondaryHits = 0;
+  for (const syn of intent.secondaryTerms) {
+    if (!syn) continue;
+    if (containsTerm(idxItem.nameNorm, syn)) {
+      score += 9;
+      secondaryHits++;
+    } else if (containsTerm(idxItem.catNorm, syn) || containsTerm(idxItem.bodyNorm, syn)) {
+      score += 5;
+      secondaryHits++;
+    }
+    if (secondaryHits >= 3) break;
+  }
+
+  return score;
+}
+
+function findMatchingCombos(rawQuery, limit = 2) {
+  const intent = expandQueryIntent(rawQuery);
+  if (!intent) return [];
+  const scored = [];
+  for (const combo of COMBOS) {
+    if (combo.inStock === false) continue;
+    const idxItem = COMBO_SEARCH_INDEX.get(combo.id);
+    const sc = scoreIndexedItem(idxItem, intent);
+    if (sc >= 22) {
+      scored.push({ combo, score: sc, order: idxItem ? idxItem.order : 99 });
+    }
+  }
+  scored.sort((a, b) => b.score - a.score || a.order - b.order);
+  return scored.slice(0, limit).map((x) => x.combo);
+}
+
 let ALL_ITEMS = [];
 function rebuildAllItems() {
   ALL_ITEMS = [
     ...COMBOS.map((c) => ({ id: c.id, sku: c.sku, name: c.name, price: c.price, isCombo: true, inStock: c.inStock !== false })),
     ...PRODUCTS.map((p) => ({ id: p.id, sku: p.sku, name: p.name, price: p.price, isCombo: false, inStock: p.inStock !== false }))
   ];
+  buildSearchIndex();
 }
 rebuildAllItems();
 
@@ -542,39 +1180,65 @@ function addToCart(id, delta = 1, notify = true) {
   if (state.quickViewId) {
     renderQuickViewBody(state.quickViewId);
   }
-  if (delta > 0 && notify) {
+  const drawerOpen = document.getElementById("cartDrawer")?.classList.contains("is-open");
+  if (delta > 0 && notify && !drawerOpen) {
     bumpCartButton();
     const shortName = item.name.length > 34 ? item.name.slice(0, 33) + "…" : item.name;
     showCartToast(`✓ Agregado: ${shortName}`);
   }
 }
 
-function buildWhatsAppUrl(entries, subtotal) {
+function clearCart() {
+  if (Object.keys(state.cart).length === 0) return;
+  state.cart = {};
+  persistState();
+  renderAll();
+  if (state.quickViewId) {
+    renderQuickViewBody(state.quickViewId);
+  }
+  showCartToast("Pedido vaciado");
+}
+
+function setPaymentMethod(method) {
+  const next = method === "bcv" ? "bcv" : "divisas";
+  state.paymentMethod = next;
+  document.querySelectorAll('input[name="paymentMethod"]').forEach((radio) => {
+    radio.checked = radio.value === next;
+    const pill = radio.closest(".radio-pill");
+    if (pill) pill.classList.toggle("is-selected", radio.checked);
+  });
+  persistState();
+  renderCartUI();
+}
+
+function buildWhatsAppUrl(entries) {
   const isBcv = state.paymentMethod === "bcv";
   const lines = [
-    "Hola MangoStore, vengo del Catálogo Web (mangostore.net) y quiero consultar/pedir:"
+    "Hola MangoStore, armé mi pedido en mangostore.net:"
   ];
   if (entries.length > 0) {
+    const totalDivisas = entries.reduce((sum, item) => sum + item.price * item.qty, 0);
+    const totalBcvUsd = entries.reduce((sum, item) => sum + getBcvUsd(item.price) * item.qty, 0);
+    const totalBs = Math.round(totalBcvUsd * FX_STATE.bcv);
+
     lines.push("");
     entries.forEach((item) => {
-      const unit = isBcv ? getBcvUsd(item.price) : item.price;
-      lines.push(`• ${item.qty}x [${item.sku}] ${item.name} ($${unit * item.qty}${isBcv ? " BCV" : " divisas"})`);
+      const subDiv = item.price * item.qty;
+      const subBcv = getBcvUsd(item.price) * item.qty;
+      lines.push(`• ${item.qty}x [${item.sku}] ${item.name} — $${subDiv} divisas (Ref. $${subBcv} BCV)`);
     });
     lines.push("");
-    if (isBcv) {
-      const totalBs = Math.round(subtotal * FX_STATE.bcv);
-      lines.push(`Método de pago: Bolívares — Pago Móvil / Transferencia (Tasa BCV)`);
-      lines.push(`Total BCV estimado: $${subtotal} (${formatBs(totalBs)})`);
-    } else {
-      lines.push(`Método de pago: Oferta en Divisas (Efectivo USD o Binance)`);
-      lines.push(`Total Oferta en Divisas: $${subtotal}`);
-    }
+    lines.push(
+      isBcv
+        ? "Método de pago preferido: Pago Móvil / Transferencia (Tasa oficial BCV)"
+        : "Método de pago preferido: Oferta en Divisas (Efectivo USD / Binance)"
+    );
+    lines.push(`Total Oferta en Divisas: $${totalDivisas}`);
+    lines.push(`Total Pago Móvil (Tasa BCV): $${totalBcvUsd} BCV (aprox. ${formatBs(totalBs)})`);
     lines.push(`Modalidad: ${state.delivery}`);
-    if (state.city.trim()) {
-      lines.push(`Ciudad / Zona: ${state.city.trim()}`);
-    }
+    lines.push(`Zona / Ciudad de entrega: ${state.city.trim() || "Por indicar"}`);
     lines.push("");
-    lines.push("¿Me confirman disponibilidad para concretar el pago?");
+    lines.push("¿Me confirman disponibilidad para concretar el pedido?");
   } else {
     lines.push("Quisiera información de los productos y combos disponibles.");
   }
@@ -584,8 +1248,7 @@ function buildWhatsAppUrl(entries, subtotal) {
 function quickWhatsAppItem(itemId) {
   const item = getItemById(itemId);
   if (!item) return;
-  const unit = getActiveUnitPrice(item.price);
-  const url = buildWhatsAppUrl([{ ...item, qty: 1 }], unit);
+  const url = buildWhatsAppUrl([{ ...item, qty: 1 }]);
   window.open(url, "_blank", "noopener,noreferrer");
 }
 
@@ -627,7 +1290,7 @@ function renderHeroShowcase() {
              <span>${qty}</span>
              <button type="button" data-action="inc" data-id="${current.id}" aria-label="Sumar">+</button>
            </div>`
-        : `<button type="button" class="btn btn--primary btn--sm" data-action="inc" data-id="${current.id}">+ Agregar</button>`;
+        : `<button type="button" class="btn btn--primary btn--sm" data-action="inc" data-id="${current.id}">+ Agregar al pedido</button>`;
 
     activeWrap.innerHTML = `
       <div class="stage-card__img-wrap" data-action="quick-view" data-id="${current.id}" role="button" tabindex="0" aria-label="Ver detalles de ${current.label}">
@@ -726,7 +1389,7 @@ function renderCombos() {
              <span>${qty}</span>
              <button type="button" data-action="inc" data-id="${combo.id}" aria-label="Sumar">+</button>
            </div>`
-        : `<button type="button" class="btn btn--primary btn--sm" data-action="inc" data-id="${combo.id}">+ Agregar</button>`;
+        : `<button type="button" class="btn btn--primary btn--sm" data-action="inc" data-id="${combo.id}">+ Agregar al pedido</button>`;
 
     const sepTotal = combo.internalSum || combo.oldPrice;
     const savings = sepTotal - combo.price;
@@ -765,6 +1428,71 @@ function renderCombos() {
   }).join("");
 }
 
+function escapeHtml(str) {
+  return String(str || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+function syncSearchSuggestionChips() {
+  const qNorm = normalizeSearchText(state.query);
+  document.querySelectorAll("#searchSuggestions .search-chip").forEach((chip) => {
+    const chipQuery = normalizeSearchText(chip.dataset.query || "");
+    chip.classList.toggle("is-active", Boolean(qNorm) && qNorm === chipQuery);
+  });
+}
+
+function renderSearchComboHint(rawQuery) {
+  const wrap = document.getElementById("searchComboHint");
+  if (!wrap) return;
+  const trimmed = String(rawQuery || "").trim();
+  if (!trimmed) {
+    wrap.innerHTML = "";
+    wrap.hidden = true;
+    return;
+  }
+  const matches = findMatchingCombos(trimmed, 1);
+  if (matches.length === 0) {
+    wrap.innerHTML = "";
+    wrap.hidden = true;
+    return;
+  }
+  wrap.hidden = false;
+  wrap.innerHTML = matches
+    .map((cb) => {
+      const qty = state.cart[cb.id] || 0;
+      const sepTotal = cb.internalSum || cb.oldPrice || cb.price;
+      const savings = sepTotal - cb.price;
+      const actionCtrl =
+        qty > 0
+          ? `<div class="qty-stepper" aria-label="Cantidad de ${cb.name}">
+               <button type="button" data-action="dec" data-id="${cb.id}" aria-label="Restar">−</button>
+               <span>${qty}</span>
+               <button type="button" data-action="inc" data-id="${cb.id}" aria-label="Sumar">+</button>
+             </div>`
+          : `<button type="button" class="btn btn--primary btn--sm" data-action="inc" data-id="${cb.id}">+ Agregar al pedido</button>`;
+      return `
+        <div class="search-combo-hint__card">
+          <div class="search-combo-hint__info">
+            <img class="search-combo-hint__thumb" src="${cb.images[0]}" alt="${cb.name}" width="48" height="48" loading="lazy" decoding="async" />
+            <div>
+              <span class="search-combo-hint__kicker">Combo oficial recomendado${savings > 0 ? ` · Ahorras $${savings}` : ""}</span>
+              <h3 class="search-combo-hint__title">[${cb.sku}] ${cb.name}</h3>
+              <span class="search-combo-hint__meta">$${cb.price} divisas · Pago Móvil BCV: $${getBcvUsd(cb.price)}</span>
+            </div>
+          </div>
+          <div class="search-combo-hint__actions">
+            ${actionCtrl}
+          </div>
+        </div>
+      `;
+    })
+    .join("");
+}
+
 function matchesPriceBand(price, band) {
   if (band === "under15") return price <= 15;
   if (band === "15to40") return price > 15 && price <= 40;
@@ -775,37 +1503,56 @@ function matchesPriceBand(price, band) {
 function renderProducts() {
   const grid = document.getElementById("productsGrid");
   if (!grid) return;
-  const q = state.query.trim().toLowerCase();
+  const rawQuery = state.query.trim();
+  const intent = expandQueryIntent(rawQuery);
+  syncSearchSuggestionChips();
+  renderSearchComboHint(rawQuery);
 
-  let filtered = PRODUCTS.filter((p) => {
+  let scoredEntries = [];
+  let globalMatchesCount = 0;
+
+  PRODUCTS.forEach((p, idx) => {
     const matchCat = state.category === "all" || p.category === state.category;
     const matchPrice = matchesPriceBand(p.price, state.priceBand);
-    const matchQuery =
-      !q ||
-      p.name.toLowerCase().includes(q) ||
-      p.sku.toLowerCase().includes(q) ||
-      p.summary.toLowerCase().includes(q) ||
-      p.categoryLabel.toLowerCase().includes(q);
-    return matchCat && matchPrice && matchQuery;
+    const relevance = intent ? scoreIndexedItem(PRODUCT_SEARCH_INDEX.get(p.id), intent) : 1;
+    if (relevance > 0) {
+      globalMatchesCount++;
+      if (matchCat && matchPrice) {
+        scoredEntries.push({ product: p, relevance, order: idx });
+      }
+    }
   });
 
   if (state.sort === "price-asc") {
-    filtered = [...filtered].sort((a, b) => a.price - b.price);
+    scoredEntries.sort((a, b) => a.product.price - b.product.price || b.relevance - a.relevance);
   } else if (state.sort === "price-desc") {
-    filtered = [...filtered].sort((a, b) => b.price - a.price);
+    scoredEntries.sort((a, b) => b.product.price - a.product.price || b.relevance - a.relevance);
+  } else if (intent) {
+    scoredEntries.sort((a, b) => b.relevance - a.relevance || a.order - b.order);
   }
 
+  const filtered = scoredEntries.map((entry) => entry.product);
 
   const counterEl = document.getElementById("catalogResultCount");
   if (counterEl) {
-    counterEl.textContent = `Mostrando ${filtered.length} de ${PRODUCTS.length} productos`;
+    counterEl.textContent = rawQuery
+      ? `Mostrando ${filtered.length} ${filtered.length === 1 ? "resultado" : "resultados"} para "${rawQuery}"`
+      : `Mostrando ${filtered.length} de ${PRODUCTS.length} productos`;
   }
 
   if (filtered.length === 0) {
+    const safeQ = escapeHtml(rawQuery);
+    const expandBtn =
+      rawQuery && globalMatchesCount > 0 && (state.category !== "all" || state.priceBand !== "all")
+        ? `<button type="button" class="btn btn--gold btn--sm" data-action="search-all-catalog">Buscar "${safeQ}" en todo el catálogo (${globalMatchesCount})</button> `
+        : "";
     grid.innerHTML = `
       <div class="empty-state">
-        <div>No encontramos productos con esos filtros${state.query ? ` ("${state.query}")` : ""}.</div>
-        <button type="button" class="btn btn--primary btn--sm" data-action="reset-filters">Ver los ${PRODUCTS.length} productos</button>
+        <div>No encontramos productos con esos filtros${rawQuery ? ` ("${safeQ}")` : ""}.</div>
+        <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px">
+          ${expandBtn}
+          <button type="button" class="btn btn--primary btn--sm" style="margin-top:0" data-action="reset-filters">Ver los ${PRODUCTS.length} productos</button>
+        </div>
       </div>
     `;
     return;
@@ -824,7 +1571,7 @@ function renderProducts() {
                <span>${qty}</span>
                <button type="button" data-action="inc" data-id="${p.id}" aria-label="Sumar">+</button>
              </div>`
-          : `<button type="button" class="btn btn--primary btn--sm" data-action="inc" data-id="${p.id}">+ Agregar</button>`;
+          : `<button type="button" class="btn btn--primary btn--sm product-card__add-btn" data-action="inc" data-id="${p.id}">+ Agregar al pedido</button>`;
 
       return `
         <article class="product-card"${agotado ? ' style="opacity:.72"' : ""}>
@@ -874,7 +1621,7 @@ function renderQuickViewBody(productId) {
            <span style="min-width:44px;font-size:1rem">${qty}</span>
            <button type="button" data-action="inc" data-id="${p.id}" style="width:44px;height:40px">+</button>
          </div>`
-      : `<button type="button" class="btn btn--lime btn--full" data-action="inc" data-id="${p.id}">+ Agregar ($${p.price})</button>`;
+      : `<button type="button" class="btn btn--lime btn--full" data-action="inc" data-id="${p.id}">+ Agregar al pedido ($${p.price})</button>`;
 
   content.innerHTML = `
     <div class="qv-media">
@@ -941,19 +1688,24 @@ function renderCartUI() {
   const floatingBar = document.getElementById("floatingBar");
   document.getElementById("floatingCount").textContent =
     count === 1 ? "1 artículo en tu pedido" : `${count} artículos en tu pedido`;
-  document.getElementById("floatingTotal").textContent = isBcv ? `$${subtotal} BCV` : `$${subtotal}`;
+  document.getElementById("floatingTotal").textContent = `$${subtotalDivisas} Divisas`;
+  const floatingBcvEl = document.getElementById("floatingBcv");
+  if (floatingBcvEl) {
+    floatingBcvEl.textContent =
+      count > 0 ? `· BCV: $${subtotalBcv} (${formatBs(subtotalBs)})` : "";
+  }
   floatingBar.classList.toggle("is-visible", count > 0);
 
   const meter = document.getElementById("comboMeter");
-  const pct = Math.min(100, Math.round((subtotal / 25) * 100));
-  if (subtotal >= 25) {
+  const pct = Math.min(100, Math.round((subtotalDivisas / 25) * 100));
+  if (subtotalDivisas >= 25) {
     meter.className = "combo-meter is-reached";
     meter.innerHTML = `
       <strong>¡Pedido óptimo desde $25!</strong> Aprovechas al máximo tu delivery en Maracaibo o envío nacional.
       <div class="combo-meter__bar"><div class="combo-meter__fill" style="width:100%"></div></div>
     `;
   } else {
-    const missing = 25 - subtotal;
+    const missing = 25 - subtotalDivisas;
     meter.className = "combo-meter";
     meter.innerHTML = `
       Te faltan <strong>$${missing}</strong> para llegar a <strong>$25</strong> y aprovechar mejor el costo de envío.
@@ -961,17 +1713,31 @@ function renderCartUI() {
     `;
   }
 
+  const itemsBar = document.getElementById("cartItemsBar");
+  const itemsSummary = document.getElementById("cartItemsSummary");
+  if (itemsBar) {
+    itemsBar.hidden = entries.length === 0;
+    if (itemsSummary) {
+      itemsSummary.textContent =
+        count === 1 ? "1 artículo en tu pedido" : `${count} artículos en tu pedido`;
+    }
+  }
+
   const list = document.getElementById("cartItemsList");
   if (entries.length === 0) {
-    list.innerHTML = `<div class="cart-empty">Tu carrito está vacío. Agrega un combo o elige cualquiera de nuestros artículos disponibles.</div>`;
+    list.innerHTML = `<div class="cart-empty">Tu pedido está vacío. Toca "+ Agregar al pedido" en cualquier producto o combo para armar tu lista.</div>`;
   } else {
     list.innerHTML = entries
-      .map(
-        (item) => `
+      .map((item) => {
+        const subDiv = item.price * item.qty;
+        const unitBcv = getBcvUsd(item.price);
+        const subBcv = unitBcv * item.qty;
+        return `
       <div class="cart-item">
         <div class="cart-item__info">
           <p class="cart-item__name">[${item.sku}] ${item.name}</p>
-          <span class="cart-item__price">$${isBcv ? getBcvUsd(item.price) : item.price} c/u · Subtotal: $${(isBcv ? getBcvUsd(item.price) : item.price) * item.qty}${isBcv ? " BCV" : " divisas"}</span>
+          <span class="cart-item__price">$${item.price} c/u · Subtotal: $${subDiv} divisas</span>
+          <span class="cart-item__bcv">Pago Móvil BCV: $${subBcv} (${formatBs(Math.round(subBcv * FX_STATE.bcv))})</span>
         </div>
         <div class="qty-stepper">
           <button type="button" data-action="dec" data-id="${item.id}" aria-label="Restar">−</button>
@@ -979,34 +1745,37 @@ function renderCartUI() {
           <button type="button" data-action="inc" data-id="${item.id}" aria-label="Sumar">+</button>
         </div>
       </div>
-    `
-      )
+    `;
+      })
       .join("");
   }
 
-  const totalLbl = document.getElementById("drawerTotalLabel");
-  if (totalLbl) totalLbl.textContent = isBcv ? "Total Pago Móvil (BCV)" : "Total Oferta en Divisas";
   const payNote = document.getElementById("paymentMethodNote");
   if (payNote) {
     payNote.textContent = isBcv
-      ? `Equivalente estimado a tasa oficial BCV vigente (Bs. ${FX_STATE.bcv.toFixed(2)}).`
-      : "Precio Oferta en Divisas: Efectivo USD o Binance.";
+      ? `Seleccionado: Pago Móvil / Transferencia a tasa oficial BCV (Bs. ${FX_STATE.bcv.toFixed(2)}).`
+      : "Seleccionado: Oferta en Divisas (Efectivo USD o Binance).";
   }
-  document.getElementById("drawerSubtotal").textContent = isBcv ? `$${subtotalBcv} BCV` : `$${subtotalDivisas}`;
-  const bsEl = document.getElementById("drawerSubtotalBs");
-  if (bsEl) {
-    if (isBcv && entries.length > 0) {
-      bsEl.textContent = `Aprox. ${formatBs(subtotalBs)}`;
-      bsEl.hidden = false;
-    } else {
-      bsEl.hidden = true;
-    }
-  }
+
+  const divEl = document.getElementById("drawerTotalDivisas");
+  const bsEl = document.getElementById("drawerTotalBs");
+  const bcvUsdEl = document.getElementById("drawerTotalBcvUsd");
+  const bcvNoteEl = document.getElementById("drawerBcvRateNote");
+  const optDiv = document.getElementById("totalOptionDivisas");
+  const optBcv = document.getElementById("totalOptionBcv");
+
+  if (divEl) divEl.textContent = `$${subtotalDivisas}`;
+  if (bsEl) bsEl.textContent = formatBs(subtotalBs);
+  if (bcvUsdEl) bcvUsdEl.textContent = `Ref. $${subtotalBcv} BCV`;
+  if (bcvNoteEl) bcvNoteEl.textContent = `Tasa BCV: Bs. ${FX_STATE.bcv.toFixed(2)}`;
+  if (optDiv) optDiv.classList.toggle("is-active", !isBcv);
+  if (optBcv) optBcv.classList.toggle("is-active", isBcv);
+
   const waBtn = document.getElementById("drawerWhatsAppBtn");
-  waBtn.href = buildWhatsAppUrl(entries, subtotal);
+  waBtn.href = buildWhatsAppUrl(entries);
   waBtn.textContent =
     entries.length > 0
-      ? (isBcv ? `Enviar pedido ($${subtotalBcv} BCV) por WhatsApp` : `Enviar pedido ($${subtotalDivisas} divisas) por WhatsApp`)
+      ? "Pedir todo por WhatsApp"
       : "Consultar disponibilidad por WhatsApp";
 }
 
@@ -1310,6 +2079,9 @@ document.addEventListener("DOMContentLoaded", () => {
     renderHeroShowcase();
   });
 
+  const searchInput = document.getElementById("searchInput");
+  const clearBtn = document.getElementById("clearSearchBtn");
+
   document.body.addEventListener("click", (e) => {
     if (!e.target.closest(".nav-dropdown")) {
       closeDesktopDropdowns();
@@ -1355,6 +2127,32 @@ document.addEventListener("DOMContentLoaded", () => {
     } else if (action === "shortcut-savings") {
       closeAllHeaderMenus();
       document.getElementById("combos")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    } else if (action === "search-suggest") {
+      const nextQ = btn.dataset.query || "";
+      const isAlready = normalizeSearchText(state.query) === normalizeSearchText(nextQ);
+      state.query = isAlready ? "" : nextQ;
+      state.category = "all";
+      state.priceBand = "all";
+      state.sort = "featured";
+      if (searchInput) searchInput.value = state.query;
+      if (clearBtn) clearBtn.hidden = !state.query.trim();
+      const sortEl = document.getElementById("sortSelect");
+      if (sortEl) sortEl.value = "featured";
+      document.querySelectorAll(".price-chip").forEach((el) => {
+        el.classList.toggle("is-active", el.dataset.price === "all");
+      });
+      updateDynamicCounters();
+      renderProducts();
+    } else if (action === "search-all-catalog") {
+      state.category = "all";
+      state.priceBand = "all";
+      document.querySelectorAll(".price-chip").forEach((el) => {
+        el.classList.toggle("is-active", el.dataset.price === "all");
+      });
+      updateDynamicCounters();
+      renderProducts();
+    } else if (action === "select-payment") {
+      setPaymentMethod(btn.dataset.pay || "divisas");
     } else if (action === "reset-filters") {
       closeAllHeaderMenus();
       jumpToCategory("all");
@@ -1379,8 +2177,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  const searchInput = document.getElementById("searchInput");
-  const clearBtn = document.getElementById("clearSearchBtn");
   searchInput.addEventListener("input", (e) => {
     state.query = e.target.value;
     clearBtn.hidden = !state.query.trim();
@@ -1407,12 +2203,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   document.querySelectorAll('input[name="paymentMethod"]').forEach((radio) => {
     radio.addEventListener("change", (e) => {
-      state.paymentMethod = e.target.value === "bcv" ? "bcv" : "divisas";
-      document.querySelectorAll('.payment-box .radio-pill').forEach((pill) => {
-        pill.classList.toggle("is-selected", pill.querySelector("input").checked);
-      });
-      persistState();
-      renderCartUI();
+      setPaymentMethod(e.target.value);
     });
   });
 
@@ -1433,6 +2224,7 @@ document.addEventListener("DOMContentLoaded", () => {
     renderCartUI();
   });
 
+  document.getElementById("clearCartBtn")?.addEventListener("click", clearCart);
   document.getElementById("headerCartBtn").addEventListener("click", openDrawer);
   document.getElementById("floatingOpenBtn").addEventListener("click", openDrawer);
   document.getElementById("cartToastBtn").addEventListener("click", openDrawer);

@@ -2732,7 +2732,7 @@ a {
   margin: -4px 0 10px;
 }
 
-/* === Dispatch priority pills (v1.7.1: 32 verified 911 first, 26 on-request at end) === */
+/* === Dispatch priority pills (v1.7.1: local verified stock first, on-request at end) === */
 .dispatch-pill {
   display: inline-block;
   font-size: 0.66rem;
@@ -2752,3 +2752,506 @@ a {
   color: #92400e;
   border: 1px solid #fcd34d;
 }
+
+/* =========================================================
+   17. BUSCADOR MARACUCHO: SUGERENCIAS RÁPIDAS + COMBO HINT
+   ========================================================= */
+.search-suggestions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding-top: 10px;
+  border-top: 1px dashed rgba(232, 221, 168, 0.9);
+}
+
+.search-suggestions__label {
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ms-ink-muted);
+  margin-right: 2px;
+}
+
+.search-chip {
+  background-color: var(--ms-cream-soft);
+  color: var(--ms-maroon);
+  border: 1.5px solid var(--ms-border);
+  border-radius: var(--radius-pill);
+  padding: 5px 12px;
+  font-size: 0.76rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease, transform 0.16s ease;
+}
+
+.search-chip:hover {
+  background-color: var(--ms-orange-soft);
+  border-color: var(--ms-orange);
+  color: var(--ms-maroon-dark);
+  transform: translateY(-1px);
+}
+
+.search-chip.is-active {
+  background-color: var(--ms-orange);
+  border-color: var(--ms-orange-deep);
+  color: #150B09;
+  box-shadow: 0 4px 12px rgba(255, 151, 0, 0.28);
+}
+
+.search-combo-hint {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.search-combo-hint[hidden] {
+  display: none;
+}
+
+.search-combo-hint__card {
+  background: linear-gradient(135deg, var(--ms-yellow-soft) 0%, var(--ms-orange-soft) 100%);
+  border: 1.5px solid var(--ms-orange);
+  border-radius: var(--radius-md);
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  box-shadow: var(--shadow-sm);
+}
+
+.search-combo-hint__info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  flex: 1 1 240px;
+}
+
+.search-combo-hint__thumb {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  object-fit: cover;
+  background-color: var(--ms-cream);
+  border: 1.5px solid rgba(132, 16, 0, 0.14);
+  flex-shrink: 0;
+}
+
+.search-combo-hint__kicker {
+  display: inline-block;
+  font-size: 0.66rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #150B09;
+  background-color: var(--ms-yellow);
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  margin-bottom: 3px;
+}
+
+.search-combo-hint__title {
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: var(--ms-maroon);
+  line-height: 1.25;
+}
+
+.search-combo-hint__meta {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--ms-ink);
+}
+
+.search-combo-hint__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+/* =========================================================
+   18. ARMADOR RÁPIDO DE PEDIDO (TARJETAS, BARRA Y GAVETA)
+   ========================================================= */
+.product-card__footer {
+  flex-wrap: wrap;
+  row-gap: 10px;
+}
+
+.product-card__add-btn {
+  padding: 8px 13px;
+  font-size: 0.78rem;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.floating-bar__bcv {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: rgba(254, 251, 226, 0.92);
+  font-variant-numeric: tabular-nums;
+}
+
+.floating-bar__prices {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cart-drawer {
+  height: 100vh;
+  height: 100dvh;
+}
+
+.cart-items-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 2px 2px 0;
+}
+
+.cart-items-bar[hidden] {
+  display: none;
+}
+
+.cart-items-bar__label {
+  font-size: 0.77rem;
+  font-weight: 800;
+  color: var(--ms-maroon);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.cart-clear-btn {
+  border: 1.5px solid rgba(132, 16, 0, 0.28);
+  background-color: transparent;
+  color: var(--ms-maroon);
+  border-radius: var(--radius-pill);
+  padding: 4px 11px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+
+.cart-clear-btn:hover {
+  background-color: var(--ms-maroon);
+  border-color: var(--ms-maroon);
+  color: var(--ms-cream);
+}
+
+#cartItemsList {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.cart-item__bcv {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--ms-ink-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.payment-box {
+  margin-top: 0;
+  background-color: var(--ms-surface);
+  border: 1.5px solid var(--ms-border);
+  border-radius: var(--radius-md);
+  padding: 13px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.payment-box label.box-label {
+  font-size: 0.77rem;
+  font-weight: 800;
+  color: var(--ms-maroon);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.payment-note {
+  margin: 0;
+}
+
+.drawer-totals {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.drawer-total-option {
+  width: 100%;
+  text-align: left;
+  background-color: var(--ms-cream-soft);
+  border: 1.5px solid var(--ms-border);
+  border-radius: var(--radius-sm);
+  padding: 9px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  cursor: pointer;
+  transition: border-color 0.16s ease, background-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.drawer-total-option__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+.drawer-total-option__title {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--ms-maroon);
+  line-height: 1.2;
+}
+
+.drawer-total-option__sub {
+  font-size: 0.71rem;
+  font-weight: 600;
+  color: var(--ms-ink-muted);
+  line-height: 1.2;
+}
+
+.drawer-total-option__val {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  line-height: 1.15;
+  flex-shrink: 0;
+}
+
+.drawer-total-option__val strong {
+  font-size: 1.18rem;
+  font-weight: 900;
+  color: var(--ms-red-deep);
+  font-variant-numeric: tabular-nums;
+}
+
+.drawer-total-option__val small {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--ms-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.drawer-total-option--divisas.is-active {
+  background-color: var(--ms-green-soft);
+  border-color: var(--ms-green-dark);
+  box-shadow: 0 0 0 2px rgba(69, 117, 18, 0.14);
+}
+
+.drawer-total-option--divisas.is-active .drawer-total-option__title {
+  color: var(--ms-green-deep);
+}
+
+.drawer-total-option--bcv.is-active {
+  background-color: var(--ms-yellow-soft);
+  border-color: var(--ms-orange-deep);
+  box-shadow: 0 0 0 2px rgba(255, 151, 0, 0.2);
+}
+
+.drawer-total-option--bcv.is-active .drawer-total-option__title {
+  color: #150B09;
+}
+
+/* =========================================================
+   19. SECCIÓN DE PREGUNTAS FRECUENTES (FAQ ACORDEÓN)
+   ========================================================= */
+.section--faq {
+  background-color: var(--ms-cream-soft);
+  border-top: 2px solid rgba(232, 221, 168, 0.9);
+}
+
+.faq-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  align-items: start;
+}
+
+.faq-item {
+  background-color: var(--ms-surface);
+  border: 1.5px solid var(--ms-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.faq-item:hover {
+  border-color: var(--ms-orange);
+}
+
+.faq-item[open] {
+  border-color: var(--ms-orange);
+  box-shadow: var(--shadow-card);
+}
+
+.faq-item__q {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px 16px;
+  cursor: pointer;
+  user-select: none;
+  font-size: 0.93rem;
+  font-weight: 800;
+  color: var(--ms-maroon);
+  line-height: 1.32;
+}
+
+.faq-item__q::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item__q-left {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+}
+
+.faq-item__num {
+  flex-shrink: 0;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 0.58rem;
+  line-height: 1;
+  padding: 6px 7px;
+  border-radius: 8px;
+  background-color: var(--ms-cream);
+  border: 1.5px solid var(--ms-border);
+  color: var(--ms-maroon);
+}
+
+.faq-item[open] .faq-item__num {
+  background-color: var(--ms-yellow);
+  border-color: var(--ms-orange-deep);
+  color: #150B09;
+}
+
+.faq-item__icon {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: var(--ms-orange-soft);
+  color: var(--ms-maroon);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  font-weight: 900;
+  line-height: 1;
+  transition: transform 0.22s var(--ease-spring), background-color 0.2s ease, color 0.2s ease;
+}
+
+.faq-item[open] .faq-item__icon {
+  background-color: var(--ms-orange);
+  color: #150B09;
+  transform: rotate(45deg);
+}
+
+.faq-item__a {
+  padding: 0 16px 16px 16px;
+  border-top: 1px dashed rgba(232, 221, 168, 0.9);
+  margin: 0 16px;
+  padding: 12px 0 16px;
+  font-size: 0.86rem;
+  color: var(--ms-ink);
+  line-height: 1.62;
+}
+
+.faq-item__a p {
+  margin: 0;
+}
+
+.faq-footer {
+  margin-top: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  background-color: var(--ms-cream);
+  border: 1.5px solid var(--ms-border);
+  border-radius: var(--radius-md);
+  padding: 14px 18px;
+}
+
+.faq-footer p {
+  margin: 0;
+  font-size: 0.87rem;
+  font-weight: 600;
+  color: var(--ms-ink);
+}
+
+@media (min-width: 960px) {
+  .faq-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+}
+
+@media (max-width: 440px) {
+  .floating-bar {
+    padding: 9px 10px 9px 15px;
+    gap: 8px;
+  }
+
+  .floating-bar__total {
+    font-size: 1.08rem;
+  }
+
+  .floating-bar__bcv {
+    font-size: 0.68rem;
+  }
+
+  .cart-drawer__body {
+    padding: 14px 14px;
+    gap: 11px;
+  }
+
+  .cart-drawer__footer {
+    padding: 12px 14px 16px;
+    gap: 9px;
+  }
+
+  .drawer-total-option {
+    padding: 8px 10px;
+  }
+
+  .drawer-total-option__val strong {
+    font-size: 1.05rem;
+  }
+
+  .cart-toast {
+    left: 14px;
+    right: 14px;
+    justify-content: space-between;
+    padding: 9px 10px 9px 14px;
+    gap: 10px;
+  }
+
+  .cart-toast button {
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+}
+
